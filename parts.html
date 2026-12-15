@@ -34,7 +34,7 @@ for (const c of Object.keys(CAT)) {
   const tb = document.createElement('tbody');
   for (const p of ps) {
     const tr = document.createElement('tr');
-    const dl = `<a class="btn" href="${m.base + p.file}" download="${p.file.split('/').pop()}">STL (${(p.size_bytes/1024).toFixed(0)} KB)</a>` +
+    const dl = `<a class="btn" href="${m.base + (p.orig || p.file)}" download="${p.file.split('/').pop()}">STL${p.orig ? ' 원본' : ''} (${(p.size_bytes/1024).toFixed(0)} KB)</a>` +
       (p.step ? `<a class="btn sec" href="${m.base + p.step}" download="${p.step.split('/').pop()}">STEP</a>` : '');
     tr.innerHTML = `<td data-l="">${p.name}${p.note ? ` <span class="dim">· ${p.note}</span>` : ''}</td>
       <td class="num" data-l="치수">${p.size.map(fmt).join(' × ')}</td>

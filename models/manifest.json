@@ -1,15 +1,127 @@
 {
-  "generated": "2026-12-15T21:22:36",
+  "generated": "2026-12-15T22:23:51",
   "unit": "mm",
   "parts": [
     {
-      "id": "06_bracket/RevC/T3/B02-P",
+      "id": "06_bracket/RevD/T3/B00-S",
+      "name": "B00-S · 3T",
+      "file": "06_bracket/RevD/T3/B00-S.stl",
+      "step": "06_bracket/RevD/T3/B00-S.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        -16.0,
+        -52.0,
+        0.0
+      ],
+      "bbox_max": [
+        16.0,
+        52.0,
+        3.0
+      ],
+      "size": [
+        32.0,
+        104.0,
+        3.0
+      ],
+      "triangles": 528,
+      "size_bytes": 26484
+    },
+    {
+      "id": "06_bracket/RevD/T6/B00-S",
+      "name": "B00-S · 6T",
+      "file": "06_bracket/RevD/T6/B00-S.stl",
+      "step": "06_bracket/RevD/T6/B00-S.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        -16.0,
+        -52.0,
+        0.0
+      ],
+      "bbox_max": [
+        16.0,
+        52.0,
+        3.0
+      ],
+      "size": [
+        32.0,
+        104.0,
+        3.0
+      ],
+      "triangles": 528,
+      "size_bytes": 26484
+    },
+    {
+      "id": "06_bracket/RevD/T3/B02-K",
+      "name": "B02-K · 3T",
+      "file": "06_bracket/RevD/T3/B02-K.stl",
+      "step": "06_bracket/RevD/T3/B02-K.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        -28.0,
+        -58.0,
+        0.0
+      ],
+      "bbox_max": [
+        28.0,
+        58.0,
+        16.0
+      ],
+      "size": [
+        56.0,
+        116.0,
+        16.0
+      ],
+      "triangles": 1040,
+      "size_bytes": 52084
+    },
+    {
+      "id": "06_bracket/RevD/T6/B02-K",
+      "name": "B02-K · 6T",
+      "file": "06_bracket/RevD/T6/B02-K.stl",
+      "step": "06_bracket/RevD/T6/B02-K.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        -28.0,
+        -58.0,
+        0.0
+      ],
+      "bbox_max": [
+        28.0,
+        58.0,
+        16.0
+      ],
+      "size": [
+        56.0,
+        116.0,
+        16.0
+      ],
+      "triangles": 1040,
+      "size_bytes": 52084
+    },
+    {
+      "id": "06_bracket/RevD/T3/B02-P",
       "name": "B02-P · 3T",
-      "file": "06_bracket/RevC/T3/B02-P.stl",
-      "step": "06_bracket/RevC/T3/B02-P.step",
+      "file": "06_bracket/RevD/T3/B02-P.stl",
+      "step": "06_bracket/RevD/T3/B02-P.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -31,13 +143,13 @@
       "size_bytes": 129284
     },
     {
-      "id": "06_bracket/RevC/T6/B02-P",
+      "id": "06_bracket/RevD/T6/B02-P",
       "name": "B02-P · 6T",
-      "file": "06_bracket/RevC/T6/B02-P.stl",
-      "step": "06_bracket/RevC/T6/B02-P.step",
+      "file": "06_bracket/RevD/T6/B02-P.stl",
+      "step": "06_bracket/RevD/T6/B02-P.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -59,125 +171,237 @@
       "size_bytes": 129284
     },
     {
-      "id": "06_bracket/RevC/T3/B02L",
+      "id": "06_bracket/RevD/T3/B02L",
       "name": "B02L · 3T",
-      "file": "06_bracket/RevC/T3/B02L.stl",
-      "step": "06_bracket/RevC/T3/B02L.step",
+      "file": "06_bracket/RevD/T3/B02L.stl",
+      "step": "06_bracket/RevD/T3/B02L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
-        -210.0,
-        -220.0,
+        -249.0,
+        -240.0,
         0.0
       ],
       "bbox_max": [
-        365.0,
-        310.0,
-        35.0
+        349.0,
+        340.0,
+        3.0
       ],
       "size": [
-        575.0,
-        530.0,
-        35.0
+        598.0,
+        580.0,
+        3.0
       ],
-      "triangles": 6632,
-      "size_bytes": 331684
+      "triangles": 4616,
+      "size_bytes": 230884
     },
     {
-      "id": "06_bracket/RevC/T6/B02L",
+      "id": "06_bracket/RevD/T6/B02L",
       "name": "B02L · 6T",
-      "file": "06_bracket/RevC/T6/B02L.stl",
-      "step": "06_bracket/RevC/T6/B02L.step",
+      "file": "06_bracket/RevD/T6/B02L.stl",
+      "step": "06_bracket/RevD/T6/B02L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        -210.0,
-        -220.0,
+        -249.0,
+        -240.0,
         0.0
       ],
       "bbox_max": [
-        365.0,
-        310.0,
-        38.0
+        349.0,
+        340.0,
+        6.0
       ],
       "size": [
-        575.0,
-        530.0,
-        38.0
+        598.0,
+        580.0,
+        6.0
       ],
-      "triangles": 6632,
-      "size_bytes": 331684
+      "triangles": 4616,
+      "size_bytes": 230884
     },
     {
-      "id": "06_bracket/RevC/T3/B02R",
+      "id": "06_bracket/RevD/T3/B02L_carrier",
+      "name": "B02L_carrier · 3T",
+      "file": "06_bracket/RevD/T3/B02L_carrier.stl",
+      "step": "06_bracket/RevD/T3/B02L_carrier.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        -249.0,
+        -240.0,
+        0.0
+      ],
+      "bbox_max": [
+        349.0,
+        340.0,
+        19.0
+      ],
+      "size": [
+        598.0,
+        580.0,
+        19.0
+      ],
+      "triangles": 6728,
+      "size_bytes": 336484
+    },
+    {
+      "id": "06_bracket/RevD/T6/B02L_carrier",
+      "name": "B02L_carrier · 6T",
+      "file": "06_bracket/RevD/T6/B02L_carrier.stl",
+      "step": "06_bracket/RevD/T6/B02L_carrier.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        -249.0,
+        -240.0,
+        0.0
+      ],
+      "bbox_max": [
+        349.0,
+        340.0,
+        22.0
+      ],
+      "size": [
+        598.0,
+        580.0,
+        22.0
+      ],
+      "triangles": 6728,
+      "size_bytes": 336484
+    },
+    {
+      "id": "06_bracket/RevD/T3/B02R",
       "name": "B02R · 3T",
-      "file": "06_bracket/RevC/T3/B02R.stl",
-      "step": "06_bracket/RevC/T3/B02R.step",
+      "file": "06_bracket/RevD/T3/B02R.stl",
+      "step": "06_bracket/RevD/T3/B02R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
-        -210.0,
-        -310.0,
+        -249.0,
+        -340.0,
         0.0
       ],
       "bbox_max": [
-        365.0,
-        220.0,
-        35.0
+        349.0,
+        240.0,
+        3.0
       ],
       "size": [
-        575.0,
-        530.0,
-        35.0
+        598.0,
+        580.0,
+        3.0
       ],
-      "triangles": 6632,
-      "size_bytes": 331684
+      "triangles": 4616,
+      "size_bytes": 230884
     },
     {
-      "id": "06_bracket/RevC/T6/B02R",
+      "id": "06_bracket/RevD/T6/B02R",
       "name": "B02R · 6T",
-      "file": "06_bracket/RevC/T6/B02R.stl",
-      "step": "06_bracket/RevC/T6/B02R.step",
+      "file": "06_bracket/RevD/T6/B02R.stl",
+      "step": "06_bracket/RevD/T6/B02R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        -210.0,
-        -310.0,
+        -249.0,
+        -340.0,
         0.0
       ],
       "bbox_max": [
-        365.0,
-        220.0,
-        38.0
+        349.0,
+        240.0,
+        6.0
       ],
       "size": [
-        575.0,
-        530.0,
-        38.0
+        598.0,
+        580.0,
+        6.0
       ],
-      "triangles": 6632,
-      "size_bytes": 331684
+      "triangles": 4616,
+      "size_bytes": 230884
     },
     {
-      "id": "06_bracket/RevC/T3/B03-A",
+      "id": "06_bracket/RevD/T3/B02R_carrier",
+      "name": "B02R_carrier · 3T",
+      "file": "06_bracket/RevD/T3/B02R_carrier.stl",
+      "step": "06_bracket/RevD/T3/B02R_carrier.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        -249.0,
+        -340.0,
+        0.0
+      ],
+      "bbox_max": [
+        349.0,
+        240.0,
+        19.0
+      ],
+      "size": [
+        598.0,
+        580.0,
+        19.0
+      ],
+      "triangles": 6728,
+      "size_bytes": 336484
+    },
+    {
+      "id": "06_bracket/RevD/T6/B02R_carrier",
+      "name": "B02R_carrier · 6T",
+      "file": "06_bracket/RevD/T6/B02R_carrier.stl",
+      "step": "06_bracket/RevD/T6/B02R_carrier.step",
+      "category": "bracket",
+      "hidden": true,
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        -249.0,
+        -340.0,
+        0.0
+      ],
+      "bbox_max": [
+        349.0,
+        240.0,
+        22.0
+      ],
+      "size": [
+        598.0,
+        580.0,
+        22.0
+      ],
+      "triangles": 6728,
+      "size_bytes": 336484
+    },
+    {
+      "id": "06_bracket/RevD/T3/B03-A",
       "name": "B03-A · 3T",
-      "file": "06_bracket/RevC/T3/B03-A.stl",
-      "step": "06_bracket/RevC/T3/B03-A.step",
+      "file": "06_bracket/RevD/T3/B03-A.stl",
+      "step": "06_bracket/RevD/T3/B03-A.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -199,13 +423,13 @@
       "size_bytes": 102284
     },
     {
-      "id": "06_bracket/RevC/T6/B03-A",
+      "id": "06_bracket/RevD/T6/B03-A",
       "name": "B03-A · 6T",
-      "file": "06_bracket/RevC/T6/B03-A.stl",
-      "step": "06_bracket/RevC/T6/B03-A.step",
+      "file": "06_bracket/RevD/T6/B03-A.stl",
+      "step": "06_bracket/RevD/T6/B03-A.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -227,13 +451,13 @@
       "size_bytes": 102284
     },
     {
-      "id": "06_bracket/RevC/T3/B03-B",
+      "id": "06_bracket/RevD/T3/B03-B",
       "name": "B03-B · 3T",
-      "file": "06_bracket/RevC/T3/B03-B.stl",
-      "step": "06_bracket/RevC/T3/B03-B.step",
+      "file": "06_bracket/RevD/T3/B03-B.stl",
+      "step": "06_bracket/RevD/T3/B03-B.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -255,13 +479,13 @@
       "size_bytes": 102284
     },
     {
-      "id": "06_bracket/RevC/T6/B03-B",
+      "id": "06_bracket/RevD/T6/B03-B",
       "name": "B03-B · 6T",
-      "file": "06_bracket/RevC/T6/B03-B.stl",
-      "step": "06_bracket/RevC/T6/B03-B.step",
+      "file": "06_bracket/RevD/T6/B03-B.stl",
+      "step": "06_bracket/RevD/T6/B03-B.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -283,125 +507,125 @@
       "size_bytes": 102284
     },
     {
-      "id": "06_bracket/RevC/T3/B03L",
+      "id": "06_bracket/RevD/T3/B03L",
       "name": "B03L · 3T",
-      "file": "06_bracket/RevC/T3/B03L.stl",
-      "step": "06_bracket/RevC/T3/B03L.step",
+      "file": "06_bracket/RevD/T3/B03L.stl",
+      "step": "06_bracket/RevD/T3/B03L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
         -225.0,
-        -215.0,
+        -224.0,
         0.0
       ],
       "bbox_max": [
         245.0,
-        280.0,
-        35.0
+        295.0,
+        3.0
       ],
       "size": [
         470.0,
-        495.0,
-        35.0
+        519.0,
+        3.0
       ],
-      "triangles": 6124,
-      "size_bytes": 306284
+      "triangles": 6140,
+      "size_bytes": 307084
     },
     {
-      "id": "06_bracket/RevC/T6/B03L",
+      "id": "06_bracket/RevD/T6/B03L",
       "name": "B03L · 6T",
-      "file": "06_bracket/RevC/T6/B03L.stl",
-      "step": "06_bracket/RevC/T6/B03L.step",
+      "file": "06_bracket/RevD/T6/B03L.stl",
+      "step": "06_bracket/RevD/T6/B03L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
         -225.0,
-        -215.0,
+        -224.0,
         0.0
       ],
       "bbox_max": [
         245.0,
-        280.0,
-        38.0
+        295.0,
+        6.0
       ],
       "size": [
         470.0,
-        495.0,
-        38.0
+        519.0,
+        6.0
       ],
-      "triangles": 6124,
-      "size_bytes": 306284
+      "triangles": 6140,
+      "size_bytes": 307084
     },
     {
-      "id": "06_bracket/RevC/T3/B03R",
+      "id": "06_bracket/RevD/T3/B03R",
       "name": "B03R · 3T",
-      "file": "06_bracket/RevC/T3/B03R.stl",
-      "step": "06_bracket/RevC/T3/B03R.step",
+      "file": "06_bracket/RevD/T3/B03R.stl",
+      "step": "06_bracket/RevD/T3/B03R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
         -225.0,
-        -280.0,
+        -295.0,
         0.0
       ],
       "bbox_max": [
         245.0,
-        215.0,
-        35.0
+        224.0,
+        3.0
       ],
       "size": [
         470.0,
-        495.0,
-        35.0
+        519.0,
+        3.0
       ],
-      "triangles": 6124,
-      "size_bytes": 306284
+      "triangles": 6140,
+      "size_bytes": 307084
     },
     {
-      "id": "06_bracket/RevC/T6/B03R",
+      "id": "06_bracket/RevD/T6/B03R",
       "name": "B03R · 6T",
-      "file": "06_bracket/RevC/T6/B03R.stl",
-      "step": "06_bracket/RevC/T6/B03R.step",
+      "file": "06_bracket/RevD/T6/B03R.stl",
+      "step": "06_bracket/RevD/T6/B03R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
         -225.0,
-        -280.0,
+        -295.0,
         0.0
       ],
       "bbox_max": [
         245.0,
-        215.0,
-        38.0
+        224.0,
+        6.0
       ],
       "size": [
         470.0,
-        495.0,
-        38.0
+        519.0,
+        6.0
       ],
-      "triangles": 6124,
-      "size_bytes": 306284
+      "triangles": 6140,
+      "size_bytes": 307084
     },
     {
-      "id": "06_bracket/RevC/T3/lower_front",
+      "id": "06_bracket/RevD/T3/lower_front",
       "name": "lower_front · 3T",
-      "file": "06_bracket/RevC/T3/lower_front.stl",
-      "step": "06_bracket/RevC/T3/lower_front.step",
+      "file": "06_bracket/RevD/T3/lower_front.stl",
+      "step": "06_bracket/RevD/T3/lower_front.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -423,13 +647,13 @@
       "size_bytes": 154484
     },
     {
-      "id": "06_bracket/RevC/T6/lower_front",
+      "id": "06_bracket/RevD/T6/lower_front",
       "name": "lower_front · 6T",
-      "file": "06_bracket/RevC/T6/lower_front.stl",
-      "step": "06_bracket/RevC/T6/lower_front.step",
+      "file": "06_bracket/RevD/T6/lower_front.stl",
+      "step": "06_bracket/RevD/T6/lower_front.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -451,13 +675,13 @@
       "size_bytes": 154484
     },
     {
-      "id": "06_bracket/RevC/T3/lower_rear",
+      "id": "06_bracket/RevD/T3/lower_rear",
       "name": "lower_rear · 3T",
-      "file": "06_bracket/RevC/T3/lower_rear.stl",
-      "step": "06_bracket/RevC/T3/lower_rear.step",
+      "file": "06_bracket/RevD/T3/lower_rear.stl",
+      "step": "06_bracket/RevD/T3/lower_rear.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -479,13 +703,13 @@
       "size_bytes": 206084
     },
     {
-      "id": "06_bracket/RevC/T6/lower_rear",
+      "id": "06_bracket/RevD/T6/lower_rear",
       "name": "lower_rear · 6T",
-      "file": "06_bracket/RevC/T6/lower_rear.stl",
-      "step": "06_bracket/RevC/T6/lower_rear.step",
+      "file": "06_bracket/RevD/T6/lower_rear.stl",
+      "step": "06_bracket/RevD/T6/lower_rear.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -507,228 +731,228 @@
       "size_bytes": 206084
     },
     {
-      "id": "06_bracket/RevC/T3/seat1_lower",
+      "id": "06_bracket/RevD/T3/seat1_lower",
       "name": "seat1_lower · 3T",
-      "file": "06_bracket/RevC/T3/seat1_lower.stl",
-      "step": "06_bracket/RevC/T3/seat1_lower.step",
+      "file": "06_bracket/RevD/T3/seat1_lower.stl",
+      "step": "06_bracket/RevD/T3/seat1_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 1,
       "bbox_min": [
         1666.0,
-        200.0,
-        42.0
+        180.0,
+        55.0
       ],
       "bbox_max": [
-        2280.0,
-        730.0,
+        2264.0,
+        760.0,
         114.0
       ],
       "size": [
-        614.0,
-        530.0,
-        72.0
+        598.0,
+        580.0,
+        59.0
       ],
-      "triangles": 9784,
-      "size_bytes": 489284
+      "triangles": 9338,
+      "size_bytes": 466984
     },
     {
-      "id": "06_bracket/RevC/T6/seat1_lower",
+      "id": "06_bracket/RevD/T6/seat1_lower",
       "name": "seat1_lower · 6T",
-      "file": "06_bracket/RevC/T6/seat1_lower.stl",
-      "step": "06_bracket/RevC/T6/seat1_lower.step",
+      "file": "06_bracket/RevD/T6/seat1_lower.stl",
+      "step": "06_bracket/RevD/T6/seat1_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 1,
       "bbox_min": [
         1666.0,
-        200.0,
-        42.0
+        180.0,
+        55.0
       ],
       "bbox_max": [
-        2280.0,
-        730.0,
+        2264.0,
+        760.0,
         117.0
       ],
       "size": [
-        614.0,
-        530.0,
-        75.0
+        598.0,
+        580.0,
+        62.0
       ],
-      "triangles": 9784,
-      "size_bytes": 489284
+      "triangles": 9338,
+      "size_bytes": 466984
     },
     {
-      "id": "06_bracket/RevC/T3/seat2_lower",
+      "id": "06_bracket/RevD/T3/seat2_lower",
       "name": "seat2_lower · 3T",
-      "file": "06_bracket/RevC/T3/seat2_lower.stl",
-      "step": "06_bracket/RevC/T3/seat2_lower.step",
+      "file": "06_bracket/RevD/T3/seat2_lower.stl",
+      "step": "06_bracket/RevD/T3/seat2_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 2,
       "bbox_min": [
         1666.0,
-        -730.0,
-        42.0
+        -760.0,
+        55.0
       ],
       "bbox_max": [
-        2280.0,
-        -200.0,
+        2264.0,
+        -180.0,
         114.0
       ],
       "size": [
-        614.0,
-        530.0,
-        72.0
+        598.0,
+        580.0,
+        59.0
       ],
-      "triangles": 9784,
-      "size_bytes": 489284
+      "triangles": 9338,
+      "size_bytes": 466984
     },
     {
-      "id": "06_bracket/RevC/T6/seat2_lower",
+      "id": "06_bracket/RevD/T6/seat2_lower",
       "name": "seat2_lower · 6T",
-      "file": "06_bracket/RevC/T6/seat2_lower.stl",
-      "step": "06_bracket/RevC/T6/seat2_lower.step",
+      "file": "06_bracket/RevD/T6/seat2_lower.stl",
+      "step": "06_bracket/RevD/T6/seat2_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 2,
       "bbox_min": [
         1666.0,
-        -730.0,
-        42.0
+        -760.0,
+        55.0
       ],
       "bbox_max": [
-        2280.0,
-        -200.0,
+        2264.0,
+        -180.0,
         117.0
       ],
       "size": [
-        614.0,
-        530.0,
-        75.0
+        598.0,
+        580.0,
+        62.0
       ],
-      "triangles": 9784,
-      "size_bytes": 489284
+      "triangles": 9338,
+      "size_bytes": 466984
     },
     {
-      "id": "06_bracket/RevC/T3/seat3_lower",
+      "id": "06_bracket/RevD/T3/seat3_lower",
       "name": "seat3_lower · 3T",
-      "file": "06_bracket/RevC/T3/seat3_lower.stl",
-      "step": "06_bracket/RevC/T3/seat3_lower.step",
+      "file": "06_bracket/RevD/T3/seat3_lower.stl",
+      "step": "06_bracket/RevD/T3/seat3_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 3,
       "bbox_min": [
         600.0,
-        99.0,
-        42.0
+        91.0,
+        55.0
       ],
       "bbox_max": [
         1070.0,
-        595.0,
-        114.0
+        610.0,
+        98.0
       ],
       "size": [
         470.0,
-        496.0,
-        72.0
+        519.0,
+        43.0
       ],
-      "triangles": 8232,
-      "size_bytes": 411684
+      "triangles": 6244,
+      "size_bytes": 312284
     },
     {
-      "id": "06_bracket/RevC/T6/seat3_lower",
+      "id": "06_bracket/RevD/T6/seat3_lower",
       "name": "seat3_lower · 6T",
-      "file": "06_bracket/RevC/T6/seat3_lower.stl",
-      "step": "06_bracket/RevC/T6/seat3_lower.step",
+      "file": "06_bracket/RevD/T6/seat3_lower.stl",
+      "step": "06_bracket/RevD/T6/seat3_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 3,
       "bbox_min": [
         600.0,
-        99.0,
-        42.0
+        91.0,
+        55.0
       ],
       "bbox_max": [
         1070.0,
-        595.0,
-        117.0
+        610.0,
+        101.0
       ],
       "size": [
         470.0,
-        496.0,
-        75.0
+        519.0,
+        46.0
       ],
-      "triangles": 8232,
-      "size_bytes": 411684
+      "triangles": 6244,
+      "size_bytes": 312284
     },
     {
-      "id": "06_bracket/RevC/T3/seat4_lower",
+      "id": "06_bracket/RevD/T3/seat4_lower",
       "name": "seat4_lower · 3T",
-      "file": "06_bracket/RevC/T3/seat4_lower.stl",
-      "step": "06_bracket/RevC/T3/seat4_lower.step",
+      "file": "06_bracket/RevD/T3/seat4_lower.stl",
+      "step": "06_bracket/RevD/T3/seat4_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 4,
       "bbox_min": [
         600.0,
-        -595.0,
-        42.0
+        -610.0,
+        55.0
       ],
       "bbox_max": [
         1070.0,
-        -99.0,
-        114.0
+        -91.0,
+        98.0
       ],
       "size": [
         470.0,
-        496.0,
-        72.0
+        519.0,
+        43.0
       ],
-      "triangles": 8232,
-      "size_bytes": 411684
+      "triangles": 6244,
+      "size_bytes": 312284
     },
     {
-      "id": "06_bracket/RevC/T6/seat4_lower",
+      "id": "06_bracket/RevD/T6/seat4_lower",
       "name": "seat4_lower · 6T",
-      "file": "06_bracket/RevC/T6/seat4_lower.stl",
-      "step": "06_bracket/RevC/T6/seat4_lower.step",
+      "file": "06_bracket/RevD/T6/seat4_lower.stl",
+      "step": "06_bracket/RevD/T6/seat4_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 4,
       "bbox_min": [
         600.0,
-        -595.0,
-        42.0
+        -610.0,
+        55.0
       ],
       "bbox_max": [
         1070.0,
-        -99.0,
-        117.0
+        -91.0,
+        101.0
       ],
       "size": [
         470.0,
-        496.0,
-        75.0
+        519.0,
+        46.0
       ],
-      "triangles": 8232,
-      "size_bytes": 411684
+      "triangles": 6244,
+      "size_bytes": 312284
     },
     {
       "id": "03_rails/rail_fixed_unused",
@@ -742,21 +966,24 @@
       "seat": null,
       "bbox_min": [
         83.0,
-        -577.0,
+        -603.5,
         25.0
       ],
       "bbox_max": [
         509.0,
-        577.0,
-        42.0
+        603.5,
+        58.0
       ],
       "size": [
         426.0,
-        1154.0,
-        17.0
+        1207.0,
+        33.0
       ],
-      "triangles": 4208,
-      "size_bytes": 210484
+      "triangles": 113972,
+      "size_bytes": 5698684,
+      "display_triangles": 23428,
+      "orig": "orig/03_rails/rail_fixed_unused.stl",
+      "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본"
     },
     {
       "id": "03_rails/rail_fixed_used",
@@ -770,21 +997,24 @@
       "seat": null,
       "bbox_min": [
         626.0,
-        -712.0,
+        -796.0,
         25.0
       ],
       "bbox_max": [
         2269.0,
-        712.0,
-        42.0
+        796.0,
+        58.0
       ],
       "size": [
         1643.0,
-        1424.0,
-        17.0
+        1592.0,
+        33.0
       ],
-      "triangles": 8416,
-      "size_bytes": 420884
+      "triangles": 228656,
+      "size_bytes": 11432884,
+      "display_triangles": 45496,
+      "orig": "orig/03_rails/rail_fixed_used.stl",
+      "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본"
     },
     {
       "id": "02_interior/interior_carpet",
@@ -797,78 +1027,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -196.56,
+        -172.31,
         -800.0,
         -18.0
       ],
       "bbox_max": [
-        2787.7,
+        2608.66,
         800.0,
         0.0
       ],
       "size": [
-        2984.26,
+        2780.97,
         1600.0,
         18.0
       ],
       "triangles": 2924,
       "size_bytes": 146284
-    },
-    {
-      "id": "02_interior/interior_door_closed_L",
-      "name": "interior_door_closed_L",
-      "file": "02_interior/interior_door_closed_L.stl",
-      "step": "02_interior/interior_door_closed_L.step",
-      "category": "interior",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        1401.5,
-        858.0,
-        -0.0
-      ],
-      "bbox_max": [
-        2468.5,
-        969.0,
-        693.0
-      ],
-      "size": [
-        1067.0,
-        111.0,
-        693.0
-      ],
-      "triangles": 7052,
-      "size_bytes": 352684
-    },
-    {
-      "id": "02_interior/interior_door_closed_R",
-      "name": "interior_door_closed_R",
-      "file": "02_interior/interior_door_closed_R.stl",
-      "step": "02_interior/interior_door_closed_R.step",
-      "category": "interior",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        1401.5,
-        -969.0,
-        -0.0
-      ],
-      "bbox_max": [
-        2468.5,
-        -858.0,
-        693.0
-      ],
-      "size": [
-        1067.0,
-        111.0,
-        693.0
-      ],
-      "triangles": 7052,
-      "size_bytes": 352684
     },
     {
       "id": "02_interior/interior_door_header_L",
@@ -881,17 +1055,17 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1400.0,
-        758.0,
-        1211.0
+        1302.0,
+        698.0,
+        1119.0
       ],
       "bbox_max": [
-        2470.0,
-        850.0,
-        1301.0
+        2296.0,
+        790.0,
+        1209.0
       ],
       "size": [
-        1070.0,
+        994.0,
         92.0,
         90.0
       ],
@@ -909,17 +1083,17 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1400.0,
-        -850.0,
-        1211.0
+        1302.0,
+        -790.0,
+        1119.0
       ],
       "bbox_max": [
-        2470.0,
-        -758.0,
-        1301.0
+        2296.0,
+        -698.0,
+        1209.0
       ],
       "size": [
-        1070.0,
+        994.0,
         92.0,
         90.0
       ],
@@ -937,22 +1111,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        2397.7,
-        171.0,
-        110.0
+        2196.0,
+        170.0,
+        102.0
       ],
       "bbox_max": [
-        2655.2,
-        699.0,
-        1142.0
+        2572.0,
+        662.0,
+        1063.0
       ],
       "size": [
-        257.5,
-        528.0,
-        1032.0
+        376.0,
+        492.0,
+        961.0
       ],
-      "triangles": 2688,
-      "size_bytes": 134484
+      "triangles": 3478,
+      "size_bytes": 173984
     },
     {
       "id": "02_interior/interior_front_backrest_R",
@@ -965,22 +1139,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        2397.7,
-        -699.0,
-        110.0
+        2196.0,
+        -662.0,
+        102.0
       ],
       "bbox_max": [
-        2655.2,
-        -171.0,
-        1142.0
+        2572.0,
+        -170.0,
+        1063.0
       ],
       "size": [
-        257.5,
-        528.0,
-        1032.0
+        376.0,
+        492.0,
+        961.0
       ],
-      "triangles": 2688,
-      "size_bytes": 134484
+      "triangles": 3478,
+      "size_bytes": 173984
     },
     {
       "id": "02_interior/interior_front_console",
@@ -993,19 +1167,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        2482.7,
-        -167.5,
+        2313.66,
+        -159.0,
         0.0
       ],
       "bbox_max": [
-        2752.7,
-        167.5,
-        435.0
+        2563.66,
+        159.0,
+        405.0
       ],
       "size": [
-        270.0,
-        335.0,
-        435.0
+        250.0,
+        318.0,
+        405.0
       ],
       "triangles": 524,
       "size_bytes": 26284
@@ -1021,19 +1195,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1304.56,
-        315.18,
+        1209.62,
+        291.48,
         -14.0
       ],
       "bbox_max": [
-        1414.56,
-        465.18,
-        2.0
+        1319.62,
+        441.48,
+        0.0
       ],
       "size": [
         110.0,
         150.0,
-        16.0
+        14.0
       ],
       "triangles": 5844,
       "size_bytes": 292284
@@ -1049,19 +1223,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1304.56,
-        -465.18,
+        1209.62,
+        -441.48,
         -14.0
       ],
       "bbox_max": [
-        1414.56,
-        -315.18,
-        2.0
+        1319.62,
+        -291.48,
+        0.0
       ],
       "size": [
         110.0,
         150.0,
-        16.0
+        14.0
       ],
       "triangles": 5844,
       "size_bytes": 292284
@@ -1077,19 +1251,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        502.07,
-        316.87,
+        461.19,
+        293.47,
         -14.0
       ],
       "bbox_max": [
-        612.07,
-        466.87,
-        2.0
+        571.19,
+        443.47,
+        0.0
       ],
       "size": [
         110.0,
         150.0,
-        16.0
+        14.0
       ],
       "triangles": 5844,
       "size_bytes": 292284
@@ -1105,19 +1279,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        502.07,
-        -466.87,
+        461.19,
+        -443.47,
         -14.0
       ],
       "bbox_max": [
-        612.07,
-        -316.87,
-        2.0
+        571.19,
+        -293.47,
+        0.0
       ],
       "size": [
         110.0,
         150.0,
-        16.0
+        14.0
       ],
       "triangles": 5844,
       "size_bytes": 292284
@@ -1133,22 +1307,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -196.56,
-        -850.0,
-        1301.0
+        -172.31,
+        -790.0,
+        1209.0
       ],
       "bbox_max": [
-        2787.7,
-        850.0,
-        1473.95
+        2608.66,
+        790.0,
+        1371.95
       ],
       "size": [
-        2984.26,
-        1700.0,
-        172.95
+        2780.97,
+        1580.0,
+        162.95
       ],
-      "triangles": 4004,
-      "size_bytes": 200284
+      "triangles": 3988,
+      "size_bytes": 199484
     },
     {
       "id": "02_interior/interior_inspection",
@@ -1161,12 +1335,12 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1819.62,
+        1673.46,
         -145.0,
         -9.0
       ],
       "bbox_max": [
-        2149.62,
+        2003.46,
         145.0,
         0.0
       ],
@@ -1189,19 +1363,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        2470.0,
-        738.0,
+        2296.0,
+        686.0,
         0.0
       ],
       "bbox_max": [
-        2625.0,
-        926.0,
-        1301.0
+        2440.0,
+        861.0,
+        1209.0
       ],
       "size": [
-        155.0,
-        188.0,
-        1301.0
+        144.0,
+        175.0,
+        1209.0
       ],
       "triangles": 788,
       "size_bytes": 39484
@@ -1217,19 +1391,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        2470.0,
-        -926.0,
+        2296.0,
+        -861.0,
         0.0
       ],
       "bbox_max": [
-        2625.0,
-        -738.0,
-        1301.0
+        2440.0,
+        -686.0,
+        1209.0
       ],
       "size": [
-        155.0,
-        188.0,
-        1301.0
+        144.0,
+        175.0,
+        1209.0
       ],
       "triangles": 788,
       "size_bytes": 39484
@@ -1245,19 +1419,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1220.0,
-        705.0,
+        1135.0,
+        655.0,
         0.0
       ],
       "bbox_max": [
-        1400.0,
-        893.0,
-        1301.0
+        1302.0,
+        830.0,
+        1209.0
       ],
       "size": [
-        180.0,
-        188.0,
-        1301.0
+        167.0,
+        175.0,
+        1209.0
       ],
       "triangles": 788,
       "size_bytes": 39484
@@ -1273,19 +1447,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1220.0,
-        -893.0,
+        1135.0,
+        -830.0,
         0.0
       ],
       "bbox_max": [
-        1400.0,
-        -705.0,
-        1301.0
+        1302.0,
+        -655.0,
+        1209.0
       ],
       "size": [
-        180.0,
-        188.0,
-        1301.0
+        167.0,
+        175.0,
+        1209.0
       ],
       "triangles": 788,
       "size_bytes": 39484
@@ -1301,19 +1475,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -116.5,
-        602.0,
+        -108.0,
+        560.0,
         0.0
       ],
       "bbox_max": [
-        38.5,
-        790.0,
-        1301.0
+        36.0,
+        735.0,
+        1209.0
       ],
       "size": [
-        155.0,
-        188.0,
-        1301.0
+        144.0,
+        175.0,
+        1209.0
       ],
       "triangles": 788,
       "size_bytes": 39484
@@ -1329,19 +1503,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -116.5,
-        -790.0,
+        -108.0,
+        -735.0,
         0.0
       ],
       "bbox_max": [
-        38.5,
-        -602.0,
-        1301.0
+        36.0,
+        -560.0,
+        1209.0
       ],
       "size": [
-        155.0,
-        188.0,
-        1301.0
+        144.0,
+        175.0,
+        1209.0
       ],
       "triangles": 788,
       "size_bytes": 39484
@@ -1357,19 +1531,19 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        55.0,
-        776.0,
+        51.0,
+        723.0,
         0.0
       ],
       "bbox_max": [
-        1220.0,
-        905.0,
-        658.0
+        1135.0,
+        852.0,
+        612.0
       ],
       "size": [
-        1165.0,
+        1084.0,
         129.0,
-        658.0
+        612.0
       ],
       "triangles": 9524,
       "size_bytes": 476284
@@ -1385,78 +1559,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        55.0,
-        -905.0,
+        51.0,
+        -852.0,
         0.0
       ],
       "bbox_max": [
-        1220.0,
-        -776.0,
-        658.0
+        1135.0,
+        -723.0,
+        612.0
       ],
       "size": [
-        1165.0,
+        1084.0,
         129.0,
-        658.0
+        612.0
       ],
       "triangles": 9524,
       "size_bytes": 476284
-    },
-    {
-      "id": "02_interior/interior_step_L",
-      "name": "interior_step_L",
-      "file": "02_interior/interior_step_L.stl",
-      "step": "02_interior/interior_step_L.step",
-      "category": "interior",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        1400.0,
-        800.0,
-        -115.0
-      ],
-      "bbox_max": [
-        2470.0,
-        952.0,
-        -93.0
-      ],
-      "size": [
-        1070.0,
-        152.0,
-        22.0
-      ],
-      "triangles": 620,
-      "size_bytes": 31084
-    },
-    {
-      "id": "02_interior/interior_step_R",
-      "name": "interior_step_R",
-      "file": "02_interior/interior_step_R.stl",
-      "step": "02_interior/interior_step_R.step",
-      "category": "interior",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        1400.0,
-        -952.0,
-        -115.0
-      ],
-      "bbox_max": [
-        2470.0,
-        -800.0,
-        -93.0
-      ],
-      "size": [
-        1070.0,
-        152.0,
-        22.0
-      ],
-      "triangles": 620,
-      "size_bytes": 31084
     },
     {
       "id": "02_interior/interior_tail_scuff",
@@ -1469,22 +1587,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -361.56,
-        -692.0,
+        -325.31,
+        -643.0,
         -18.0
       ],
       "bbox_max": [
-        -196.56,
-        692.0,
-        2.0
+        -172.31,
+        643.0,
+        0.0
       ],
       "size": [
-        165.0,
-        1384.0,
-        20.0
+        153.0,
+        1286.0,
+        18.0
       ],
-      "triangles": 1404,
-      "size_bytes": 70284
+      "triangles": 1372,
+      "size_bytes": 68684
     },
     {
       "id": "02_interior/interior_wheelhouse_L",
@@ -1497,22 +1615,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        188.29,
-        630.0,
-        -0.0
+        217.0,
+        603.28,
+        0.0
       ],
       "bbox_max": [
-        1234.19,
-        776.0,
-        350.39
+        1169.19,
+        723.0,
+        315.0
       ],
       "size": [
-        1045.9,
-        146.0,
-        350.39
+        952.19,
+        119.72,
+        315.0
       ],
-      "triangles": 6962,
-      "size_bytes": 348184
+      "triangles": 21556,
+      "size_bytes": 1077884
     },
     {
       "id": "02_interior/interior_wheelhouse_R",
@@ -1525,22 +1643,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        188.29,
-        -776.0,
-        -0.0
+        217.0,
+        -723.0,
+        0.0
       ],
       "bbox_max": [
-        1234.19,
-        -630.0,
-        350.39
+        1169.19,
+        -603.28,
+        315.0
       ],
       "size": [
-        1045.9,
-        146.0,
-        350.39
+        952.19,
+        119.72,
+        315.0
       ],
-      "triangles": 6962,
-      "size_bytes": 348184
+      "triangles": 21556,
+      "size_bytes": 1077884
     },
     {
       "id": "03_rails/rail_caps",
@@ -1554,21 +1672,21 @@
       "seat": null,
       "bbox_min": [
         -0.0,
-        -585.0,
+        -595.0,
         0.0
       ],
       "bbox_max": [
         2350.0,
-        585.0,
-        40.0
+        595.0,
+        28.0
       ],
       "size": [
         2350.0,
-        1170.0,
-        40.0
+        1190.0,
+        28.0
       ],
-      "triangles": 7232,
-      "size_bytes": 361684
+      "triangles": 2976,
+      "size_bytes": 148884
     },
     {
       "id": "03_rails/rail_channel",
@@ -1583,7 +1701,7 @@
       "bbox_min": [
         44.0,
         -595.0,
-        0.0
+        -0.0
       ],
       "bbox_max": [
         2306.0,
@@ -1595,8 +1713,8 @@
         1190.0,
         25.0
       ],
-      "triangles": 10736,
-      "size_bytes": 536884
+      "triangles": 22672,
+      "size_bytes": 1133684
     },
     {
       "id": "03_rails/rail_small_caps",
@@ -1610,21 +1728,21 @@
       "seat": null,
       "bbox_min": [
         1500.0,
-        -720.0,
+        -730.0,
         0.0
       ],
       "bbox_max": [
         2350.0,
-        720.0,
-        40.0
+        730.0,
+        28.0
       ],
       "size": [
         850.0,
-        1440.0,
-        40.0
+        1460.0,
+        28.0
       ],
-      "triangles": 3616,
-      "size_bytes": 180884
+      "triangles": 1488,
+      "size_bytes": 74484
     },
     {
       "id": "03_rails/rail_small_channel",
@@ -1639,7 +1757,7 @@
       "bbox_min": [
         1544.0,
         -730.0,
-        0.0
+        -0.0
       ],
       "bbox_max": [
         2306.0,
@@ -1651,17 +1769,17 @@
         1460.0,
         25.0
       ],
-      "triangles": 2200,
-      "size_bytes": 110084
+      "triangles": 5432,
+      "size_bytes": 271684
     },
     {
-      "id": "06_bracket/RevC/T3/seat1_upper",
+      "id": "06_bracket/RevD/T3/seat1_upper",
       "name": "seat1_upper · 3T",
-      "file": "06_bracket/RevC/T3/seat1_upper.stl",
+      "file": "06_bracket/RevD/T3/seat1_upper.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 1,
       "bbox_min": [
@@ -1683,13 +1801,13 @@
       "size_bytes": 4154084
     },
     {
-      "id": "06_bracket/RevC/T3/seat2_upper",
+      "id": "06_bracket/RevD/T3/seat2_upper",
       "name": "seat2_upper · 3T",
-      "file": "06_bracket/RevC/T3/seat2_upper.stl",
+      "file": "06_bracket/RevD/T3/seat2_upper.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 2,
       "bbox_min": [
@@ -1711,24 +1829,24 @@
       "size_bytes": 4154084
     },
     {
-      "id": "06_bracket/RevC/T3/seat3_upper",
+      "id": "06_bracket/RevD/T3/seat3_upper",
       "name": "seat3_upper · 3T",
-      "file": "06_bracket/RevC/T3/seat3_upper.stl",
+      "file": "06_bracket/RevD/T3/seat3_upper.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 3,
       "bbox_min": [
         540.0,
         5.0,
-        114.0
+        98.0
       ],
       "bbox_max": [
         1110.0,
         625.0,
-        959.0
+        943.0
       ],
       "size": [
         570.0,
@@ -1739,24 +1857,24 @@
       "size_bytes": 4154084
     },
     {
-      "id": "06_bracket/RevC/T3/seat4_upper",
+      "id": "06_bracket/RevD/T3/seat4_upper",
       "name": "seat4_upper · 3T",
-      "file": "06_bracket/RevC/T3/seat4_upper.stl",
+      "file": "06_bracket/RevD/T3/seat4_upper.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
       "variant": "T3",
       "seat": 4,
       "bbox_min": [
         540.0,
         -625.0,
-        114.0
+        98.0
       ],
       "bbox_max": [
         1110.0,
         -5.0,
-        959.0
+        943.0
       ],
       "size": [
         570.0,
@@ -1823,13 +1941,13 @@
       "size_bytes": 4154084
     },
     {
-      "id": "sweep/RevC1/T3/L_front",
+      "id": "sweep/RevD/T3/L_front",
       "name": "L_front · 3T",
-      "file": "sweep/RevC1/T3/L_front.stl",
+      "file": "sweep/RevD/T3/L_front.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -1851,13 +1969,13 @@
       "size_bytes": 817634
     },
     {
-      "id": "sweep/RevC1/T6/L_front",
+      "id": "sweep/RevD/T6/L_front",
       "name": "L_front · 6T",
-      "file": "sweep/RevC1/T6/L_front.stl",
+      "file": "sweep/RevD/T6/L_front.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -1879,13 +1997,13 @@
       "size_bytes": 844684
     },
     {
-      "id": "sweep/RevC1/T3/L_neutral",
+      "id": "sweep/RevD/T3/L_neutral",
       "name": "L_neutral · 3T",
-      "file": "sweep/RevC1/T3/L_neutral.stl",
+      "file": "sweep/RevD/T3/L_neutral.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -1907,13 +2025,13 @@
       "size_bytes": 647234
     },
     {
-      "id": "sweep/RevC1/T6/L_neutral",
+      "id": "sweep/RevD/T6/L_neutral",
       "name": "L_neutral · 6T",
-      "file": "sweep/RevC1/T6/L_neutral.stl",
+      "file": "sweep/RevD/T6/L_neutral.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -1935,13 +2053,13 @@
       "size_bytes": 641834
     },
     {
-      "id": "sweep/RevC1/T3/L_rear",
+      "id": "sweep/RevD/T3/L_rear",
       "name": "L_rear · 3T",
-      "file": "sweep/RevC1/T3/L_rear.stl",
+      "file": "sweep/RevD/T3/L_rear.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -1963,13 +2081,13 @@
       "size_bytes": 734584
     },
     {
-      "id": "sweep/RevC1/T6/L_rear",
+      "id": "sweep/RevD/T6/L_rear",
       "name": "L_rear · 6T",
-      "file": "sweep/RevC1/T6/L_rear.stl",
+      "file": "sweep/RevD/T6/L_rear.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -1991,13 +2109,13 @@
       "size_bytes": 711884
     },
     {
-      "id": "sweep/RevC1/T3/R_front",
+      "id": "sweep/RevD/T3/R_front",
       "name": "R_front · 3T",
-      "file": "sweep/RevC1/T3/R_front.stl",
+      "file": "sweep/RevD/T3/R_front.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -2019,13 +2137,13 @@
       "size_bytes": 817634
     },
     {
-      "id": "sweep/RevC1/T6/R_front",
+      "id": "sweep/RevD/T6/R_front",
       "name": "R_front · 6T",
-      "file": "sweep/RevC1/T6/R_front.stl",
+      "file": "sweep/RevD/T6/R_front.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -2047,13 +2165,13 @@
       "size_bytes": 844684
     },
     {
-      "id": "sweep/RevC1/T3/R_neutral",
+      "id": "sweep/RevD/T3/R_neutral",
       "name": "R_neutral · 3T",
-      "file": "sweep/RevC1/T3/R_neutral.stl",
+      "file": "sweep/RevD/T3/R_neutral.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -2075,13 +2193,13 @@
       "size_bytes": 647234
     },
     {
-      "id": "sweep/RevC1/T6/R_neutral",
+      "id": "sweep/RevD/T6/R_neutral",
       "name": "R_neutral · 6T",
-      "file": "sweep/RevC1/T6/R_neutral.stl",
+      "file": "sweep/RevD/T6/R_neutral.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -2103,13 +2221,13 @@
       "size_bytes": 641834
     },
     {
-      "id": "sweep/RevC1/T3/R_rear",
+      "id": "sweep/RevD/T3/R_rear",
       "name": "R_rear · 3T",
-      "file": "sweep/RevC1/T3/R_rear.stl",
+      "file": "sweep/RevD/T3/R_rear.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 3T 안",
       "variant": "T3",
       "seat": null,
       "bbox_min": [
@@ -2131,13 +2249,13 @@
       "size_bytes": 734584
     },
     {
-      "id": "sweep/RevC1/T6/R_rear",
+      "id": "sweep/RevD/T6/R_rear",
       "name": "R_rear · 6T",
-      "file": "sweep/RevC1/T6/R_rear.stl",
+      "file": "sweep/RevD/T6/R_rear.stl",
       "step": null,
       "category": "sweep",
       "hidden": true,
-      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev D · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
@@ -2161,184 +2279,232 @@
   ],
   "drawings": [
     {
-      "name": "06_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/06_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 383310
+      "name": "06_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/06_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 462143
     },
     {
-      "name": "B02-P_RevC1_T3.dxf",
-      "file": "drawings/RevC1/T3/B02-P_RevC1_T3.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 112348
+      "name": "B00-S_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B00-S_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 51170
     },
     {
-      "name": "B02-P_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/B02-P_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 52128
+      "name": "B00-S_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B00-S_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 47886
     },
     {
-      "name": "B02L_RevC1_T3.dxf",
-      "file": "drawings/RevC1/T3/B02L_RevC1_T3.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 222571
+      "name": "B02-K_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B02-K_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 70142
     },
     {
-      "name": "B02L_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/B02L_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 59524
+      "name": "B02-K_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B02-K_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 50526
     },
     {
-      "name": "B02R_RevC1_T3.dxf",
-      "file": "drawings/RevC1/T3/B02R_RevC1_T3.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 221798
+      "name": "B02-P_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B02-P_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 112361
     },
     {
-      "name": "B02R_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/B02R_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 59479
+      "name": "B02-P_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B02-P_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 51633
     },
     {
-      "name": "B03-A_RevC1_T3.dxf",
-      "file": "drawings/RevC1/T3/B03-A_RevC1_T3.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 71934
+      "name": "B02L_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B02L_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 162738
     },
     {
-      "name": "B03-A_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/B03-A_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 50162
+      "name": "B02L_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B02L_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 54828
     },
     {
-      "name": "B03-B_RevC1_T3.dxf",
-      "file": "drawings/RevC1/T3/B03-B_RevC1_T3.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 71990
+      "name": "B02R_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B02R_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 162715
     },
     {
-      "name": "B03-B_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/B03-B_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 50193
+      "name": "B02R_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B02R_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 54820
     },
     {
-      "name": "B03L_RevC1_T3.dxf",
-      "file": "drawings/RevC1/T3/B03L_RevC1_T3.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 212517
+      "name": "B03-A_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B03-A_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 71947
     },
     {
-      "name": "B03L_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/B03L_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 58957
+      "name": "B03-A_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B03-A_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 49739
     },
     {
-      "name": "B03R_RevC1_T3.dxf",
-      "file": "drawings/RevC1/T3/B03R_RevC1_T3.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 212476
+      "name": "B03-B_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B03-B_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 72003
     },
     {
-      "name": "B03R_RevC1_T3.pdf",
-      "file": "drawings/RevC1/T3/B03R_RevC1_T3.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 58893
+      "name": "B03-B_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B03-B_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 49763
     },
     {
-      "name": "06_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/06_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 383280
+      "name": "B03L_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B03L_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 181046
     },
     {
-      "name": "B02-P_RevC1_T6.dxf",
-      "file": "drawings/RevC1/T6/B02-P_RevC1_T6.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 112348
+      "name": "B03L_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B03L_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 55385
     },
     {
-      "name": "B02-P_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/B02-P_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 52127
+      "name": "B03R_RevD_T3.dxf",
+      "file": "drawings/RevD/T3/B03R_RevD_T3.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 180909
     },
     {
-      "name": "B02L_RevC1_T6.dxf",
-      "file": "drawings/RevC1/T6/B02L_RevC1_T6.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 222629
+      "name": "B03R_RevD_T3.pdf",
+      "file": "drawings/RevD/T3/B03R_RevD_T3.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 3T 안",
+      "size_bytes": 55383
     },
     {
-      "name": "B02L_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/B02L_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 59492
+      "name": "06_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/06_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 462126
     },
     {
-      "name": "B02R_RevC1_T6.dxf",
-      "file": "drawings/RevC1/T6/B02R_RevC1_T6.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 221840
+      "name": "B00-S_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B00-S_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 51172
     },
     {
-      "name": "B02R_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/B02R_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 59478
+      "name": "B00-S_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B00-S_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 47886
     },
     {
-      "name": "B03-A_RevC1_T6.dxf",
-      "file": "drawings/RevC1/T6/B03-A_RevC1_T6.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 71934
+      "name": "B02-K_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B02-K_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 70144
     },
     {
-      "name": "B03-A_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/B03-A_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 50160
+      "name": "B02-K_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B02-K_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 50522
     },
     {
-      "name": "B03-B_RevC1_T6.dxf",
-      "file": "drawings/RevC1/T6/B03-B_RevC1_T6.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 71990
+      "name": "B02-P_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B02-P_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 112363
     },
     {
-      "name": "B03-B_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/B03-B_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 50192
+      "name": "B02-P_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B02-P_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 51632
     },
     {
-      "name": "B03L_RevC1_T6.dxf",
-      "file": "drawings/RevC1/T6/B03L_RevC1_T6.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 212821
+      "name": "B02L_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B02L_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 162690
     },
     {
-      "name": "B03L_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/B03L_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 58920
+      "name": "B02L_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B02L_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 54871
     },
     {
-      "name": "B03R_RevC1_T6.dxf",
-      "file": "drawings/RevC1/T6/B03R_RevC1_T6.dxf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 212848
+      "name": "B02R_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B02R_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 162985
     },
     {
-      "name": "B03R_RevC1_T6.pdf",
-      "file": "drawings/RevC1/T6/B03R_RevC1_T6.pdf",
-      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 58937
+      "name": "B02R_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B02R_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 54816
+    },
+    {
+      "name": "B03-A_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B03-A_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 71949
+    },
+    {
+      "name": "B03-A_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B03-A_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 49737
+    },
+    {
+      "name": "B03-B_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B03-B_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 72005
+    },
+    {
+      "name": "B03-B_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B03-B_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 49761
+    },
+    {
+      "name": "B03L_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B03L_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 181311
+    },
+    {
+      "name": "B03L_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B03L_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 55370
+    },
+    {
+      "name": "B03R_RevD_T6.dxf",
+      "file": "drawings/RevD/T6/B03R_RevD_T6.dxf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 181039
+    },
+    {
+      "name": "B03R_RevD_T6.pdf",
+      "file": "drawings/RevD/T6/B03R_RevD_T6.pdf",
+      "note": "Rev D · 검토용 (가공 보류) · 지지관 제거·직결 · 6T 안",
+      "size_bytes": 55351
     }
   ],
   "field_sheet": {
