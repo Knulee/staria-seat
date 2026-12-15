@@ -1,0 +1,628 @@
+{
+  "generated": "2026-12-15T20:20:36",
+  "unit": "mm",
+  "parts": [
+    {
+      "id": "02_interior/interior_placeholder",
+      "name": "interior_placeholder",
+      "file": "02_interior/interior_placeholder.stl",
+      "step": "02_interior/interior_placeholder.step",
+      "category": "interior",
+      "seat": null,
+      "bbox_min": [
+        0.0,
+        -850.0,
+        -20.0
+      ],
+      "bbox_max": [
+        2607.0,
+        850.0,
+        1436.0
+      ],
+      "size": [
+        2607.0,
+        1700.0,
+        1456.0
+      ],
+      "triangles": 60,
+      "size_bytes": 3084
+    },
+    {
+      "id": "06_bracket/B02",
+      "name": "B02",
+      "file": "06_bracket/B02.stl",
+      "step": "06_bracket/B02.step",
+      "category": "other",
+      "seat": null,
+      "bbox_min": [
+        -210.0,
+        -215.0,
+        0.0
+      ],
+      "bbox_max": [
+        210.0,
+        215.0,
+        48.0
+      ],
+      "size": [
+        420.0,
+        430.0,
+        48.0
+      ],
+      "triangles": 4648,
+      "size_bytes": 232484
+    },
+    {
+      "id": "06_bracket/B03",
+      "name": "B03",
+      "file": "06_bracket/B03.stl",
+      "step": "06_bracket/B03.step",
+      "category": "other",
+      "seat": null,
+      "bbox_min": [
+        -210.0,
+        -215.0,
+        0.0
+      ],
+      "bbox_max": [
+        210.0,
+        215.0,
+        56.0
+      ],
+      "size": [
+        420.0,
+        430.0,
+        56.0
+      ],
+      "triangles": 4648,
+      "size_bytes": 232484
+    },
+    {
+      "id": "06_bracket/lower_front",
+      "name": "lower_front",
+      "file": "06_bracket/lower_front.stl",
+      "step": "06_bracket/lower_front.step",
+      "category": "other",
+      "seat": null,
+      "bbox_min": [
+        -210.0,
+        -180.0,
+        0.0
+      ],
+      "bbox_max": [
+        210.0,
+        180.0,
+        32.0
+      ],
+      "size": [
+        420.0,
+        360.0,
+        32.0
+      ],
+      "triangles": 3560,
+      "size_bytes": 178084
+    },
+    {
+      "id": "06_bracket/lower_rear",
+      "name": "lower_rear",
+      "file": "06_bracket/lower_rear.stl",
+      "step": "06_bracket/lower_rear.step",
+      "category": "other",
+      "seat": null,
+      "bbox_min": [
+        -210.0,
+        -150.0,
+        0.0
+      ],
+      "bbox_max": [
+        210.0,
+        150.0,
+        24.0
+      ],
+      "size": [
+        420.0,
+        300.0,
+        24.0
+      ],
+      "triangles": 2072,
+      "size_bytes": 103684
+    },
+    {
+      "id": "03_rails/rail_caps",
+      "name": "rail_caps",
+      "file": "03_rails/rail_caps.stl",
+      "step": "03_rails/rail_caps.step",
+      "category": "rail",
+      "seat": null,
+      "bbox_min": [
+        -0.0,
+        -660.0,
+        0.0
+      ],
+      "bbox_max": [
+        1600.0,
+        660.0,
+        40.0
+      ],
+      "size": [
+        1600.0,
+        1320.0,
+        40.0
+      ],
+      "triangles": 7232,
+      "size_bytes": 361684
+    },
+    {
+      "id": "03_rails/rail_channel",
+      "name": "rail_channel",
+      "file": "03_rails/rail_channel.stl",
+      "step": "03_rails/rail_channel.step",
+      "category": "rail",
+      "seat": null,
+      "bbox_min": [
+        44.0,
+        -670.0,
+        0.0
+      ],
+      "bbox_max": [
+        1556.0,
+        670.0,
+        25.0
+      ],
+      "size": [
+        1512.0,
+        1340.0,
+        25.0
+      ],
+      "triangles": 7568,
+      "size_bytes": 378484
+    },
+    {
+      "id": "03_rails/rail_slider",
+      "name": "rail_slider",
+      "file": "03_rails/rail_slider.stl",
+      "step": "03_rails/rail_slider.step",
+      "category": "rail",
+      "seat": null,
+      "bbox_min": [
+        136.0,
+        -665.0,
+        12.0
+      ],
+      "bbox_max": [
+        1434.0,
+        665.0,
+        42.0
+      ],
+      "size": [
+        1298.0,
+        1330.0,
+        30.0
+      ],
+      "triangles": 10720,
+      "size_bytes": 536084
+    },
+    {
+      "id": "03_rails/rail_unused_caps",
+      "name": "rail_unused_caps",
+      "file": "03_rails/rail_unused_caps.stl",
+      "step": "03_rails/rail_unused_caps.step",
+      "category": "rail",
+      "seat": null,
+      "bbox_min": [
+        -0.0,
+        -550.0,
+        0.0
+      ],
+      "bbox_max": [
+        1000.0,
+        550.0,
+        40.0
+      ],
+      "size": [
+        1000.0,
+        1100.0,
+        40.0
+      ],
+      "triangles": 3616,
+      "size_bytes": 180884
+    },
+    {
+      "id": "03_rails/rail_unused_channel",
+      "name": "rail_unused_channel",
+      "file": "03_rails/rail_unused_channel.stl",
+      "step": "03_rails/rail_unused_channel.step",
+      "category": "rail",
+      "seat": null,
+      "bbox_min": [
+        44.0,
+        -560.0,
+        0.0
+      ],
+      "bbox_max": [
+        956.0,
+        560.0,
+        25.0
+      ],
+      "size": [
+        912.0,
+        1120.0,
+        25.0
+      ],
+      "triangles": 2200,
+      "size_bytes": 110084
+    },
+    {
+      "id": "06_bracket/assembly/seat1_assembly",
+      "name": "seat1_assembly",
+      "file": "06_bracket/assembly/seat1_assembly.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 1,
+      "bbox_min": [
+        0.0,
+        175.0,
+        0.0
+      ],
+      "bbox_max": [
+        1600.0,
+        795.0,
+        972.0
+      ],
+      "size": [
+        1600.0,
+        620.0,
+        972.0
+      ],
+      "triangles": 97288,
+      "size_bytes": 4864484
+    },
+    {
+      "id": "06_bracket/seat1_lower",
+      "name": "seat1_lower",
+      "file": "06_bracket/seat1_lower.stl",
+      "step": "06_bracket/seat1_lower.step",
+      "category": "seat",
+      "seat": 1,
+      "bbox_min": [
+        626.0,
+        270.0,
+        42.0
+      ],
+      "bbox_max": [
+        1046.0,
+        700.0,
+        122.0
+      ],
+      "size": [
+        420.0,
+        430.0,
+        80.0
+      ],
+      "triangles": 6184,
+      "size_bytes": 309284
+    },
+    {
+      "id": "06_bracket/seat1_upper",
+      "name": "seat1_upper",
+      "file": "06_bracket/seat1_upper.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 1,
+      "bbox_min": [
+        551.0,
+        175.0,
+        122.0
+      ],
+      "bbox_max": [
+        1121.0,
+        795.0,
+        972.0
+      ],
+      "size": [
+        570.0,
+        620.0,
+        850.0
+      ],
+      "triangles": 83080,
+      "size_bytes": 4154084
+    },
+    {
+      "id": "06_bracket/assembly/seat2_assembly",
+      "name": "seat2_assembly",
+      "file": "06_bracket/assembly/seat2_assembly.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 2,
+      "bbox_min": [
+        0.0,
+        -795.0,
+        0.0
+      ],
+      "bbox_max": [
+        1600.0,
+        -175.0,
+        972.0
+      ],
+      "size": [
+        1600.0,
+        620.0,
+        972.0
+      ],
+      "triangles": 96976,
+      "size_bytes": 4848884
+    },
+    {
+      "id": "06_bracket/seat2_lower",
+      "name": "seat2_lower",
+      "file": "06_bracket/seat2_lower.stl",
+      "step": "06_bracket/seat2_lower.step",
+      "category": "seat",
+      "seat": 2,
+      "bbox_min": [
+        626.0,
+        -700.0,
+        42.0
+      ],
+      "bbox_max": [
+        1046.0,
+        -270.0,
+        122.0
+      ],
+      "size": [
+        420.0,
+        430.0,
+        80.0
+      ],
+      "triangles": 6184,
+      "size_bytes": 309284
+    },
+    {
+      "id": "06_bracket/seat2_upper",
+      "name": "seat2_upper",
+      "file": "06_bracket/seat2_upper.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 2,
+      "bbox_min": [
+        551.0,
+        -795.0,
+        122.0
+      ],
+      "bbox_max": [
+        1121.0,
+        -175.0,
+        972.0
+      ],
+      "size": [
+        570.0,
+        620.0,
+        850.0
+      ],
+      "triangles": 83080,
+      "size_bytes": 4154084
+    },
+    {
+      "id": "06_bracket/assembly/seat3_assembly",
+      "name": "seat3_assembly",
+      "file": "06_bracket/assembly/seat3_assembly.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 3,
+      "bbox_min": [
+        -19.0,
+        175.0,
+        0.0
+      ],
+      "bbox_max": [
+        1600.0,
+        795.0,
+        972.0
+      ],
+      "size": [
+        1619.0,
+        620.0,
+        972.0
+      ],
+      "triangles": 95776,
+      "size_bytes": 4788884
+    },
+    {
+      "id": "06_bracket/seat3_lower",
+      "name": "seat3_lower",
+      "file": "06_bracket/seat3_lower.stl",
+      "step": "06_bracket/seat3_lower.step",
+      "category": "seat",
+      "seat": 3,
+      "bbox_min": [
+        56.0,
+        270.0,
+        42.0
+      ],
+      "bbox_max": [
+        476.0,
+        700.0,
+        122.0
+      ],
+      "size": [
+        420.0,
+        430.0,
+        80.0
+      ],
+      "triangles": 4664,
+      "size_bytes": 233284
+    },
+    {
+      "id": "06_bracket/seat3_upper",
+      "name": "seat3_upper",
+      "file": "06_bracket/seat3_upper.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 3,
+      "bbox_min": [
+        -19.0,
+        175.0,
+        122.0
+      ],
+      "bbox_max": [
+        551.0,
+        795.0,
+        972.0
+      ],
+      "size": [
+        570.0,
+        620.0,
+        850.0
+      ],
+      "triangles": 83080,
+      "size_bytes": 4154084
+    },
+    {
+      "id": "06_bracket/assembly/seat4_assembly",
+      "name": "seat4_assembly",
+      "file": "06_bracket/assembly/seat4_assembly.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 4,
+      "bbox_min": [
+        -19.0,
+        -795.0,
+        0.0
+      ],
+      "bbox_max": [
+        1600.0,
+        -175.0,
+        972.0
+      ],
+      "size": [
+        1619.0,
+        620.0,
+        972.0
+      ],
+      "triangles": 95464,
+      "size_bytes": 4773284
+    },
+    {
+      "id": "06_bracket/seat4_lower",
+      "name": "seat4_lower",
+      "file": "06_bracket/seat4_lower.stl",
+      "step": "06_bracket/seat4_lower.step",
+      "category": "seat",
+      "seat": 4,
+      "bbox_min": [
+        56.0,
+        -700.0,
+        42.0
+      ],
+      "bbox_max": [
+        476.0,
+        -270.0,
+        122.0
+      ],
+      "size": [
+        420.0,
+        430.0,
+        80.0
+      ],
+      "triangles": 4664,
+      "size_bytes": 233284
+    },
+    {
+      "id": "06_bracket/seat4_upper",
+      "name": "seat4_upper",
+      "file": "06_bracket/seat4_upper.stl",
+      "step": null,
+      "category": "seat",
+      "seat": 4,
+      "bbox_min": [
+        -19.0,
+        -795.0,
+        122.0
+      ],
+      "bbox_max": [
+        551.0,
+        -175.0,
+        972.0
+      ],
+      "size": [
+        570.0,
+        620.0,
+        850.0
+      ],
+      "triangles": 83080,
+      "size_bytes": 4154084
+    },
+    {
+      "id": "05_seat_upper/seat_upper_max",
+      "name": "seat_upper_max",
+      "file": "05_seat_upper/seat_upper_max.stl",
+      "step": "05_seat_upper/seat_upper_max.step",
+      "category": "seat",
+      "seat": null,
+      "bbox_min": [
+        -572.3,
+        -310.0,
+        80.0
+      ],
+      "bbox_max": [
+        285.0,
+        310.0,
+        904.74
+      ],
+      "size": [
+        857.3,
+        620.0,
+        824.74
+      ],
+      "triangles": 81826,
+      "size_bytes": 4091384
+    },
+    {
+      "id": "05_seat_upper/seat_upper_upright",
+      "name": "seat_upper_upright",
+      "file": "05_seat_upper/seat_upper_upright.stl",
+      "step": "05_seat_upper/seat_upper_upright.step",
+      "category": "seat",
+      "seat": null,
+      "bbox_min": [
+        -285.0,
+        -310.0,
+        80.0
+      ],
+      "bbox_max": [
+        285.0,
+        310.0,
+        930.0
+      ],
+      "size": [
+        570.0,
+        620.0,
+        850.0
+      ],
+      "triangles": 83080,
+      "size_bytes": 4154084
+    }
+  ],
+  "drawings": [
+    {
+      "name": "B02",
+      "file": "drawings/B02.dxf",
+      "size_bytes": 103414
+    },
+    {
+      "name": "B02",
+      "file": "drawings/B02.pdf",
+      "size_bytes": 44595
+    },
+    {
+      "name": "B03",
+      "file": "drawings/B03.dxf",
+      "size_bytes": 103370
+    },
+    {
+      "name": "B03",
+      "file": "drawings/B03.pdf",
+      "size_bytes": 44392
+    }
+  ]
+}

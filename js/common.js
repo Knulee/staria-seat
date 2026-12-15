@@ -1,0 +1,52 @@
+// 매니페스트 로드: 게시본은 ./models, 개발 중엔 shared/stl 또는 sample 로 대체
+const SOURCES = [
+  { base: './models/', label: '실제 모델', sample: false },
+];
+
+export async function loadManifest() {
+  for (const s of SOURCES) {
+    try {
+      const r = await fetch(s.base + 'manifest.json', { cache: 'no-cache' });
+      if (!r.ok) continue;
+      const m = await r.json();
+      if (m.parts && m.parts.length) return { ...m, ...s };
+    } catch (e) { /* 다음 후보 */ }
+  }
+  return { parts: [], base: '', label: '없음', sample: false };
+}
+
+export const CAT = {
+  interior: { name: '차량 실내', color: 0x9aa7b4 },
+  rail: { name: '레일', color: 0xe0a030 },
+  seat: { name: '시트', color: 0x3f7fd0 },
+  other: { name: '기타', color: 0x8bbf6a },
+};
+export const fmt = (v) => Number(v).toLocaleString('ko-KR', { maximumFractionDigits: 1 });
+export function banner(m) {
+  const el = document.getElementById('banner');
+  if (!el) return;
+  if (!m.parts.length) { el.textContent = 'STL 목록(manifest.json)을 찾지 못했습니다. 로컬 서버로 실행했는지 확인하세요.'; el.hidden = false; }
+  else if (m.sample) { el.textContent = '※ 아직 실제 STL이 없어 샘플 박스를 표시 중입니다.'; el.hidden = false; }
+}
+
+// ---- 공통 화면 요소: 안내 문구 + 테마 전환 ----
+function store(k, v) { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch (e) { return null; } }
+function applyTheme(t) { if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; else delete document.documentElement.dataset.theme; }
+applyTheme(store('theme'));
+export function initChrome() {
+  const h = document.querySelector('header');
+  if (!h || document.getElementById('notice')) return;
+  const b = document.createElement('button'); b.id = 'theme'; b.textContent = '◐ 테마'; b.title = '라이트/다크 전환';
+  b.onclick = () => {
+    const dark = document.documentElement.dataset.theme === 'dark' ||
+      (!document.documentElement.dataset.theme && matchMedia('(prefers-color-scheme: dark)').matches);
+    const t = dark ? 'light' : 'dark'; applyTheme(t); store('theme', t);
+    document.dispatchEvent(new Event('themechange'));
+  };
+  h.appendChild(b);
+  const n = document.createElement('div'); n.id = 'notice';
+  n.textContent = '※ 치수는 실측 전 가정값을 포함합니다.';
+  h.after(n);
+}
+initChrome();
+import('./chat.js').catch(() => { /* 서버 없이 열었을 때 등: 대화창 생략 */ });

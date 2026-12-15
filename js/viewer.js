@@ -1,0 +1,176 @@
+import * as THREE from 'three';
+import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
+import { STLLoader } from 'three/addons/loaders/STLLoader.js';
+import { loadManifest, CAT, fmt, banner } from './common.js';
+
+const $ = (id) => document.getElementById(id);
+const view = $('view');
+const renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.localClippingEnabled = true;
+view.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+const cssBg = () => getComputedStyle(document.body).getPropertyValue('--canvas').trim() || '#14181d';
+scene.background = new THREE.Color(cssBg());
+const refreshBg = () => scene.background.set(cssBg());
+document.addEventListener('themechange', refreshBg);
+matchMedia('(prefers-color-scheme: dark)').addEventListener('change', refreshBg);
+THREE.Object3D.DEFAULT_UP.set(0, 0, 1);
+const camera = new THREE.PerspectiveCamera(45, 1, 10, 100000);
+camera.up.set(0, 0, 1);
+const controls = new OrbitControls(camera, renderer.domElement);
+controls.enableDamping = true;
+scene.add(new THREE.HemisphereLight(0xffffff, 0x445566, 1.0));
+const dl = new THREE.DirectionalLight(0xffffff, 1.4); dl.position.set(1500, -2000, 3000); scene.add(dl);
+const dl2 = new THREE.DirectionalLight(0xffffff, 0.6); dl2.position.set(-2000, 1500, 1000); scene.add(dl2);
+const grid = new THREE.GridHelper(6000, 60, 0x445566, 0x2a323b); grid.rotation.x = Math.PI / 2; grid.position.z = -30; scene.add(grid);
+scene.add(new THREE.AxesHelper(500));
+
+const clipPlane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 0);
+const items = []; // {part, mesh, group, cat}
+const seatGroups = new Map(); // 시트번호 -> Group
+const world = new THREE.Group(); scene.add(world);
+const bounds = new THREE.Box3();
+
+function resize() {
+  const w = view.clientWidth, h = view.clientHeight;
+  renderer.setSize(w, h, false); camera.aspect = w / h; camera.updateProjectionMatrix();
+}
+addEventListener('resize', resize); resize();
+
+function setView(kind) {
+  const c = bounds.getCenter(new THREE.Vector3()); const s = bounds.getSize(new THREE.Vector3());
+  const d = Math.max(s.x, s.y, s.z) * 1.4 || 3000;
+  const dir = { iso: [-0.8, -1, 0.8], top: [0, -0.001, 1], side: [0, -1, 0.15], front: [-1, 0, 0.15] }[kind];
+  camera.position.copy(c).add(new THREE.Vector3(...dir).normalize().multiplyScalar(d));
+  controls.target.copy(c); controls.update();
+}
+document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => setView(b.dataset.v));
+
+// ---------- 로드 ----------
+const man = await loadManifest();
+banner(man);
+const loader = new STLLoader();
+let loaded = 0;
+$('loading').textContent = man.parts.length ? `불러오는 중 0/${man.parts.length}` : '';
+
+function groupFor(p) {
+  if (p.category !== 'seat') return world;
+  const k = p.seat ?? 0;
+  if (!seatGroups.has(k)) { const g = new THREE.Group(); g.userData.baseX = 0; world.add(g); seatGroups.set(k, g); }
+  return seatGroups.get(k);
+}
+
+await Promise.all(man.parts.map(p => new Promise(res => {
+  loader.load(man.base + p.file, geo => {
+    const cat = CAT[p.category] ? p.category : 'other';
+    const mat = new THREE.MeshStandardMaterial({
+      color: CAT[cat].color, metalness: 0.1, roughness: 0.75, side: THREE.DoubleSide,
+      transparent: true, opacity: 1, clippingPlanes: [],
+    });
+    const mesh = new THREE.Mesh(geo, mat);
+    groupFor(p).add(mesh);
+    items.push({ part: p, mesh, cat });
+    mesh.geometry.computeBoundingBox(); bounds.union(mesh.geometry.boundingBox);
+    $('loading').textContent = `불러오는 중 ${++loaded}/${man.parts.length}`; res();
+  }, undefined, () => { $('loading').textContent = `불러오기 실패: ${p.file}`; res(); });
+})));
+$('loading').textContent = '';
+if (bounds.isEmpty()) bounds.set(new THREE.Vector3(0, -750, 0), new THREE.Vector3(3000, 750, 1200));
+setView('iso');
+
+// ---------- 부품 패널 ----------
+const partsEl = $('parts');
+for (const c of Object.keys(CAT)) {
+  const its = items.filter(i => i.cat === c); if (!its.length) continue;
+  const head = document.createElement('div');
+  head.innerHTML = `<div class="row" style="margin-top:6px"><label style="margin:0;flex:1"><input type="checkbox" checked> <span class="sw" style="background:#${CAT[c].color.toString(16)}"></span> <b>${CAT[c].name}</b></label>
+    <input type="range" min="5" max="100" value="100" title="투명도"></div>`;
+  const [chk, rng] = [head.querySelector('input[type=checkbox]'), head.querySelector('input[type=range]')];
+  partsEl.appendChild(head);
+  const subs = [];
+  for (const it of its) {
+    const hideDef = /_max$/i.test(it.part.name); if (hideDef) it.mesh.visible = false;
+    const row = document.createElement('div'); row.className = 'part-row';
+    row.innerHTML = `<input type="checkbox" ${hideDef ? '' : 'checked'}><span class="n" title="${it.part.name}">${it.part.name}${hideDef ? ' (max 자세, 켜서 보기)' : ''}</span><input type="range" min="5" max="100" value="100" style="width:70px" title="투명도">`;
+    const [c1, r1] = row.querySelectorAll('input');
+    c1.onchange = () => it.mesh.visible = c1.checked;
+    r1.oninput = () => it.mesh.material.opacity = r1.value / 100;
+    row.ondblclick = () => { const b = new THREE.Box3().setFromObject(it.mesh); controls.target.copy(b.getCenter(new THREE.Vector3())); };
+    partsEl.appendChild(row); subs.push([c1, r1, it]);
+  }
+  chk.onchange = () => subs.forEach(([c1, , it]) => { c1.checked = chk.checked; it.mesh.visible = chk.checked; });
+  rng.oninput = () => subs.forEach(([, r1, it]) => { r1.value = rng.value; it.mesh.material.opacity = rng.value / 100; });
+}
+if (!items.length) partsEl.innerHTML = '<p class="dim">표시할 부품이 없습니다.</p>';
+
+// ---------- 시트 슬라이드 ----------
+const seatsEl = $('seats');
+const keys = [...seatGroups.keys()].sort();
+if (!keys.length) seatsEl.innerHTML = '<p class="dim">시트 부품이 없습니다.</p>';
+for (const k of keys) {
+  const g = seatGroups.get(k);
+  const row = document.createElement('div');
+  row.innerHTML = `<div class="row"><b style="width:56px">${k ? '시트 ' + k : '시트'}</b><input type="range" min="-1000" max="1000" step="5" value="0"><input type="number" value="0" step="5" style="width:70px" title="mm"></div>`;
+  const [r, n] = row.querySelectorAll('input');
+  const set = (v) => { v = Math.max(-1000, Math.min(1000, +v || 0)); r.value = n.value = v; g.position.x = v; };
+  r.oninput = () => set(r.value); n.onchange = () => set(n.value);
+  seatsEl.appendChild(row);
+}
+if (keys.length) { const b = document.createElement('button'); b.textContent = '모두 0으로'; b.onclick = () => seatsEl.querySelectorAll('input[type=number]').forEach(n => { n.value = 0; n.onchange(); }); seatsEl.appendChild(b); }
+seatsEl.insertAdjacentHTML('beforeend', '<p class="dim">+X = 차량 앞쪽 방향(mm). 시트 상·하부가 함께 이동합니다.</p>');
+
+// ---------- 단면 ----------
+const AX = { x: 0, y: 1, z: 2 };
+function updClip() {
+  const on = $('clipOn').checked, a = $('clipAxis').value, i = AX[a];
+  const w = new THREE.Box3().copy(bounds);
+  $('clipPos').min = Math.floor(w.min.getComponent(i)); $('clipPos').max = Math.ceil(w.max.getComponent(i));
+  const n = new THREE.Vector3(); n.setComponent(i, $('clipFlip').checked ? 1 : -1);
+  clipPlane.normal.copy(n);
+  const v = +$('clipPos').value;
+  // plane: n·p + c = 0 → p_i = v  → c = -n_i * v
+  clipPlane.constant = -n.getComponent(i) * v;
+  $('clipVal').textContent = `${a.toUpperCase()}=${fmt(v)} mm`;
+  items.forEach(it => it.mesh.material.clippingPlanes = on ? [clipPlane] : []);
+}
+$('clipAxis').onchange = () => { const i = AX[$('clipAxis').value]; $('clipPos').min = Math.floor(bounds.min.getComponent(i)); $('clipPos').max = Math.ceil(bounds.max.getComponent(i)); $('clipPos').value = Math.round((+$('clipPos').min + +$('clipPos').max) / 2); updClip(); };
+$('clipOn').onchange = $('clipFlip').onchange = $('clipPos').oninput = updClip;
+$('clipAxis').onchange();
+
+// ---------- 측정 ----------
+let measuring = false, pts = [];
+const mGroup = new THREE.Group(); scene.add(mGroup);
+const ray = new THREE.Raycaster(), ndc = new THREE.Vector2();
+$('measureBtn').onclick = () => { measuring = !measuring; $('measureBtn').classList.toggle('on', measuring); $('measureBtn').textContent = measuring ? '측정 모드 끄기' : '측정 모드 켜기'; renderer.domElement.style.cursor = measuring ? 'crosshair' : ''; if (!measuring) hud(''); else hud('첫 번째 점을 클릭하세요'); };
+$('measureClr').onclick = clearM;
+function hud(t) { $('hud').textContent = t; }
+function clearM() { pts = []; mGroup.clear(); hud(measuring ? '첫 번째 점을 클릭하세요' : ''); }
+function dot(p) {
+  const r = Math.max(bounds.getSize(new THREE.Vector3()).length() / 400, 4);
+  const m = new THREE.Mesh(new THREE.SphereGeometry(r, 12, 12), new THREE.MeshBasicMaterial({ color: 0xff3366, depthTest: false }));
+  m.position.copy(p); m.renderOrder = 10; mGroup.add(m);
+}
+let down = null;
+renderer.domElement.addEventListener('pointerdown', e => down = [e.clientX, e.clientY]);
+renderer.domElement.addEventListener('pointerup', e => {
+  if (!measuring || !down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 5) return;
+  const r = renderer.domElement.getBoundingClientRect();
+  ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
+  ray.setFromCamera(ndc, camera);
+  const clipOn = $('clipOn').checked;
+  const hits = ray.intersectObjects(items.filter(i => i.mesh.visible).map(i => i.mesh), false)
+    .filter(h => !clipOn || clipPlane.distanceToPoint(h.point) >= 0);
+  if (!hits.length) return;
+  if (pts.length >= 2) clearM();
+  pts.push(hits[0].point.clone()); dot(hits[0].point);
+  if (pts.length === 1) hud('두 번째 점을 클릭하세요');
+  else {
+    const [a, b] = pts; const d = b.clone().sub(a);
+    mGroup.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints([a, b]), new THREE.LineBasicMaterial({ color: 0xff3366, depthTest: false })));
+    hud(`거리 ${fmt(a.distanceTo(b))} mm  (ΔX ${fmt(d.x)}, ΔY ${fmt(d.y)}, ΔZ ${fmt(d.z)})`);
+  }
+});
+
+(function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+window.__viewer = { scene, camera, controls, items, seatGroups, THREE };

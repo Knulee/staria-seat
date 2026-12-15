@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스타리아 부품 목록</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><h1>스타리아 리무진시트</h1>
+<nav><a href="index.html">3D 뷰어</a><a href="parts.html" class="on">부품 목록 · 다운로드</a></nav></header>
+<div id="banner" hidden></div>
+<main>
+<p class="dim" id="meta"></p>
+<div id="list"></div>
+</main>
+<script type="module">
+import { loadManifest, CAT, fmt, banner } from './js/common.js';
+const m = await loadManifest();
+banner(m);
+document.getElementById('meta').textContent = m.parts.length
+  ? `${m.label} · 부품 ${m.parts.length}개 · 단위 mm · 좌표: +X 앞, +Y 왼쪽, +Z 위` : '';
+const groups = {};
+const drawings = m.drawings || [];
+m.parts.forEach(p => (groups[p.category] ||= []).push(p));
+const root = document.getElementById('list');
+for (const c of Object.keys(CAT)) {
+  const ps = groups[c]; if (!ps) continue;
+  const h = document.createElement('h2'); h.textContent = `${CAT[c].name} (${ps.length})`; root.appendChild(h);
+  const t = document.createElement('table');
+  t.innerHTML = '<thead><tr><th>이름</th><th>치수 X×Y×Z (mm)</th><th>삼각형</th><th>다운로드</th></tr></thead>';
+  const tb = document.createElement('tbody');
+  for (const p of ps) {
+    const tr = document.createElement('tr');
+    const dl = `<a class="btn" href="${m.base + p.file}" download="${p.file.split('/').pop()}">STL (${(p.size_bytes/1024).toFixed(0)} KB)</a>` +
+      (p.step ? `<a class="btn sec" href="${m.base + p.step}" download="${p.step.split('/').pop()}">STEP</a>` : '');
+    tr.innerHTML = `<td data-l="">${p.name}</td>
+      <td class="num" data-l="치수">${p.size.map(fmt).join(' × ')}</td>
+      <td class="num" data-l="삼각형">${fmt(p.triangles)}</td><td>${dl}</td>`;
+    tb.appendChild(tr);
+  }
+  t.appendChild(tb); root.appendChild(t);
+}
+if (drawings.length) {
+  const h = document.createElement('h2'); h.textContent = `도면 (${drawings.length})`; root.appendChild(h);
+  const box = document.createElement('div');
+  for (const d of drawings) {
+    const a = document.createElement('a'); a.className = 'btn dwg'; a.href = m.base + d.file;
+    a.download = d.file.split('/').pop(); a.textContent = `${d.name} (${(d.size_bytes/1024).toFixed(0)} KB)`; box.appendChild(a);
+  }
+  root.appendChild(box);
+}
+</script></body></html>
