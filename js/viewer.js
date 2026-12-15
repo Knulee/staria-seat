@@ -55,8 +55,8 @@ let loaded = 0;
 $('loading').textContent = man.parts.length ? `불러오는 중 0/${man.parts.length}` : '';
 
 function groupFor(p) {
-  if (p.category !== 'seat') return world;
-  const k = p.seat ?? 0;
+  if (p.seat == null || !['seat', 'bracket'].includes(p.category)) return world;
+  const k = p.seat;
   if (!seatGroups.has(k)) { const g = new THREE.Group(); g.userData.baseX = 0; world.add(g); seatGroups.set(k, g); }
   return seatGroups.get(k);
 }
@@ -66,12 +66,12 @@ await Promise.all(man.parts.map(p => new Promise(res => {
     const cat = CAT[p.category] ? p.category : 'other';
     const mat = new THREE.MeshStandardMaterial({
       color: CAT[cat].color, metalness: 0.1, roughness: 0.75, side: THREE.DoubleSide,
-      transparent: true, opacity: 1, clippingPlanes: [],
+      transparent: true, opacity: CAT[cat].opacity ?? 1, clippingPlanes: [], depthWrite: (CAT[cat].opacity ?? 1) >= 1,
     });
     const mesh = new THREE.Mesh(geo, mat);
     groupFor(p).add(mesh);
     items.push({ part: p, mesh, cat });
-    mesh.geometry.computeBoundingBox(); bounds.union(mesh.geometry.boundingBox);
+    mesh.geometry.computeBoundingBox(); if (!p.hidden) bounds.union(mesh.geometry.boundingBox);
     $('loading').textContent = `불러오는 중 ${++loaded}/${man.parts.length}`; res();
   }, undefined, () => { $('loading').textContent = `불러오기 실패: ${p.file}`; res(); });
 })));
@@ -85,14 +85,14 @@ for (const c of Object.keys(CAT)) {
   const its = items.filter(i => i.cat === c); if (!its.length) continue;
   const head = document.createElement('div');
   head.innerHTML = `<div class="row" style="margin-top:6px"><label style="margin:0;flex:1"><input type="checkbox" checked> <span class="sw" style="background:#${CAT[c].color.toString(16)}"></span> <b>${CAT[c].name}</b></label>
-    <input type="range" min="5" max="100" value="100" title="투명도"></div>`;
+    <input type="range" min="5" max="100" value="${Math.round((CAT[c].opacity ?? 1) * 100)}" title="투명도"></div>`;
   const [chk, rng] = [head.querySelector('input[type=checkbox]'), head.querySelector('input[type=range]')];
   partsEl.appendChild(head);
   const subs = [];
   for (const it of its) {
-    const hideDef = /_max$/i.test(it.part.name); if (hideDef) it.mesh.visible = false;
+    const hideDef = !!it.part.hidden; if (hideDef) it.mesh.visible = false;
     const row = document.createElement('div'); row.className = 'part-row';
-    row.innerHTML = `<input type="checkbox" ${hideDef ? '' : 'checked'}><span class="n" title="${it.part.name}">${it.part.name}${hideDef ? ' (max 자세, 켜서 보기)' : ''}</span><input type="range" min="5" max="100" value="100" style="width:70px" title="투명도">`;
+    row.innerHTML = `<input type="checkbox" ${hideDef ? '' : 'checked'}><span class="n" title="${it.part.name}">${it.part.name}${hideDef ? ' (원본/단품, 켜서 보기)' : ''}</span><input type="range" min="5" max="100" value="${Math.round((CAT[it.cat].opacity ?? 1) * 100)}" style="width:70px" title="투명도">`;
     const [c1, r1] = row.querySelectorAll('input');
     c1.onchange = () => it.mesh.visible = c1.checked;
     r1.oninput = () => it.mesh.material.opacity = r1.value / 100;
