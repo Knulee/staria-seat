@@ -57,16 +57,16 @@ export async function initAssembly(ctx) {
             const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
             if (bs.tilts) g.rotation.y = bs.tilts[idx] * Math.PI / 180;   // 링너트 경사(51°)
             const hg = new THREE.Group(); hg.position.z = bs.inner_dz || 0; g.add(hg);
-            const gw = geo(F.washer), gn = geo(F.nut);
-            const wt = gw ? zext(gw).max.z : 0, nh = gn ? zext(gn).max.z : 0;
+            const gw = geo(F.washer), gn = geo(F.nut), gw2 = geo(F.washer2) || gw;
+            const wt = gw ? zext(gw).max.z : 0, nh = gn ? zext(gn).max.z : 0, wt2 = gw2 ? zext(gw2).max.z : 0;
             const washer = gw ? mk(gw, mWash()) : null;
             const bolt = new THREE.Group(); bolt.add(mk(geo(F.bolt), mBolt())); bolt.userData.baseZ = wt;
             const zb = (bs.stack_bottom_z ?? 0) - at[2];
-            const washer2 = gw && gn ? mk(gw, mWash()) : null;
+            const washer2 = gw2 && gn ? mk(gw2, mWash()) : null;
             let nut = null;
             if (gn) { nut = new THREE.Group(); const nm = mk(gn, mNut()); nm.rotation.x = Math.PI; nut.add(nm); }   // 뒤집어 아래에서 체결
-            if (washer2) { washer2.userData.baseZ = zb - wt; }
-            if (nut) { nut.userData.baseZ = zb - wt; }
+            if (washer2) { washer2.userData.baseZ = zb - wt2; }
+            if (nut) { nut.userData.baseZ = zb - wt2; }
             bolt.position.z = wt;
             [washer, bolt, washer2, nut].forEach(o => { if (o) hg.add(o); });
             boltRoot.add(g);
@@ -156,7 +156,7 @@ export async function initAssembly(ctx) {
     setPlaying(false); on = false; boltRoot.visible = false; dock.hidden = true; $('asmOpts').hidden = true;
     markers.forEach(m => { m.mesh.visible = false; });
     for (const s of saved) {
-      const m = s.it.mesh; m.matrixAutoUpdate = true; m.position.set(0, 0, 0); m.rotation.set(0, 0, 0); m.updateMatrix();
+      const m = s.it.mesh; m.matrixAutoUpdate = true; m.position.set(...(s.it.part.layout_shift || [0, 0, 0])); m.rotation.set(0, 0, 0); m.updateMatrix();
       m.visible = s.vis; m.material.opacity = s.op; m.material.emissive.setHex(s.em); m.material.depthWrite = s.dw; m.material.color.setHex(s.col);
     }
     saved.groups.forEach(([g, x]) => { g.position.x = x; });
@@ -216,7 +216,7 @@ export async function initAssembly(ctx) {
         const side = seatSets.L.has(spec.id) ? 'L' : seatSets.R.has(spec.id) ? 'R' : null;
         const rotOn = side && (o.exp ? false : t >= s.s + s.partDur);
         const th = side && (u >= 0) ? theta : 0;
-        it.mesh.matrix.copy(partMatrix(spec, e, centerOf(spec.id), th, side ? ((spec.id.endsWith('_upper_trial') && seq.rotation.pivots_upper && seq.rotation.pivots_upper[side]) || seq.rotation.pivots[side]) : null));
+        it.mesh.matrix.copy(partMatrix(spec, e, centerOf(spec.id), th, side ? (((spec.id.endsWith('_upper_trial') || spec.id.endsWith('_lower_trial')) && seq.rotation.pivots_upper && seq.rotation.pivots_upper[side]) || seq.rotation.pivots[side]) : null));
         const ghost = !shown && o.ghost;
         it.mesh.visible = shown || ghost;
         const xr = s.xray && !o.exp && u >= s.partDur && t < s.e;

@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:56:32",
+  "generated": "2026-12-16T02:08:04",
   "unit": "mm",
   "parts": [
     {
@@ -149,6 +149,11 @@
       ],
       "triangles": 32222,
       "size_bytes": 1611184,
+      "layout_shift": [
+        -184,
+        -38.5,
+        -11
+      ],
       "glb": "glb/06_bracket/RevG1/T6/seat1_lower_trial.glb",
       "glb_size": 100780
     },
@@ -179,6 +184,11 @@
       ],
       "triangles": 32258,
       "size_bytes": 1612984,
+      "layout_shift": [
+        -184,
+        41.5,
+        -9
+      ],
       "glb": "glb/06_bracket/RevG1/T6/seat2_lower_trial.glb",
       "glb_size": 101344
     },
@@ -209,6 +219,11 @@
       ],
       "triangles": 64828,
       "size_bytes": 3241484,
+      "layout_shift": [
+        -88.8,
+        0,
+        -11
+      ],
       "display_triangles": 23995,
       "orig": "orig/06_bracket/RevG1/T6/seat3_lower_trial.stl",
       "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
@@ -242,6 +257,11 @@
       ],
       "triangles": 64830,
       "size_bytes": 3241584,
+      "layout_shift": [
+        -88.8,
+        0,
+        -9
+      ],
       "display_triangles": 23920,
       "orig": "orig/06_bracket/RevG1/T6/seat4_lower_trial.stl",
       "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",

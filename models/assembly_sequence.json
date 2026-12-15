@@ -1,0 +1,1766 @@
+{
+ "version": 2,
+ "status": "draft",
+ "source": "06 RevG1 · T6 · 09 체결부품",
+ "variant": "T6",
+ "real_fasteners": true,
+ "notice": "06 Rev G1(시제작·위치 기록용·탑승·주행 금지)·09 KS 체결부품 기준입니다. 차량 쪽 나사 M10×1.25 는 가정이라 실물 확인이 필요합니다. 가공·장착 보류.",
+ "base_parts": [
+  "03_rails/rail_fixed_used",
+  "02_interior/door_inner_ref_L",
+  "02_interior/door_inner_ref_R",
+  "02_interior/interior_carpet",
+  "02_interior/interior_door_header_L",
+  "02_interior/interior_door_header_R",
+  "02_interior/interior_fixtures",
+  "02_interior/interior_front_backrest_L",
+  "02_interior/interior_front_backrest_R",
+  "02_interior/interior_front_console",
+  "02_interior/interior_grille_front_L",
+  "02_interior/interior_grille_front_R",
+  "02_interior/interior_grille_rear_L",
+  "02_interior/interior_grille_rear_R",
+  "02_interior/interior_headliner",
+  "02_interior/interior_inspection",
+  "02_interior/interior_pillar_B_L",
+  "02_interior/interior_pillar_B_R",
+  "02_interior/interior_pillar_C_L",
+  "02_interior/interior_pillar_C_R",
+  "02_interior/interior_pillar_D_L",
+  "02_interior/interior_pillar_D_R",
+  "02_interior/interior_quarter_trim_L",
+  "02_interior/interior_quarter_trim_R",
+  "02_interior/interior_tail_scuff",
+  "02_interior/interior_wheelhouse_L",
+  "02_interior/interior_wheelhouse_R",
+  "03_rails/harness_exit",
+  "03_rails/rail_caps",
+  "03_rails/rail_channel",
+  "03_rails/rail_small_caps",
+  "03_rails/rail_small_channel"
+ ],
+ "fasteners": {
+  "V_ring": {
+   "label": "차량 쪽: 절곡판↔차량 링너트(51° 경사)",
+   "vehicle": true,
+   "bolt": "09_fasteners/FB_M10x1.25x30",
+   "washer": null,
+   "washer2": null,
+   "nut": null,
+   "items": [
+    {
+     "id": "FB_M10x1.25x30",
+     "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L30 — 기본안 차량 링너트 체결(현대형 머리 AF14)",
+     "standard": "DIN 6921 / ISO 4162 변형, 머리 AF14 (현대 11254-10xxx 계열 동형)",
+     "grade": "10.9",
+     "finish": "아연도금",
+     "label": "M10×1.25×30 · 10.9 · 6각 플랜지(DIN 6921형)",
+     "qty_per": 1
+    }
+   ],
+   "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+   "short": "M10×1.25×30 10.9",
+   "bolt_info": {
+    "label": "M10×1.25×30 · 10.9 · 6각 플랜지(DIN 6921형)",
+    "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L30 — 기본안 차량 링너트 체결(현대형 머리 AF14)",
+    "standard": "DIN 6921 / ISO 4162 변형, 머리 AF14 (현대 11254-10xxx 계열 동형)",
+    "grade": "10.9",
+    "finish": "아연도금"
+   },
+   "alt": {
+    "bolt": "09_fasteners/FB_M12x1.25x30",
+    "short": "M12×1.25×30 10.9",
+    "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L30 — 차량 링너트가 M12일 경우 대안",
+    "standard": "DIN 6921 / ISO 4162",
+    "grade": "10.9",
+    "finish": "아연도금",
+    "label": "M12×1.25×30 · 10.9 · 6각 플랜지(DIN 6921형)",
+    "torque": "90~100 N·m (9.2~10.2 kgf·m)"
+   },
+   "assumed": true,
+   "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)"
+  },
+  "S2_slot": {
+   "label": "시트 쪽: 시트 하부 판↔절곡판",
+   "vehicle": false,
+   "bolt": "09_fasteners/HB_M10x1.5x30",
+   "washer": "09_fasteners/FW_M10",
+   "washer2": "09_fasteners/LW_M10",
+   "nut": "09_fasteners/NY_M10x1.5",
+   "items": [
+    {
+     "id": "HB_M10x1.5x30",
+     "desc": "6각 볼트 M10×1.5(보통나사) L30 — 2열 시트 쪽 장공(폭 10/11) 체결",
+     "standard": "KS B 1002",
+     "grade": "10.9",
+     "finish": "아연도금",
+     "label": "M10×1.5×30 · 10.9 · KS B 1002",
+     "qty_per": 1
+    },
+    {
+     "id": "LW_M10",
+     "desc": "대형(큰) 평와셔 M10 (10.5/30/2.5) — Φ13 구멍에 M10 사용 시",
+     "standard": "KS B 1326 대형 / DIN 9021",
+     "grade": "200HV",
+     "finish": "아연도금",
+     "label": "대형 평와셔 M10 · 10.5/30/2.5 · KS B 1326",
+     "qty_per": 1
+    },
+    {
+     "id": "FW_M10",
+     "desc": "평와셔 M10 (10.5/20/2.0)",
+     "standard": "KS B 1326",
+     "grade": "200HV",
+     "finish": "아연도금",
+     "label": "평와셔 M10 · 10.5/20/2.0 · KS B 1326",
+     "qty_per": 1
+    },
+    {
+     "id": "NY_M10x1.5",
+     "desc": "나일론 록너트 M10×1.5 (DIN 985형)",
+     "standard": "KS B 1012 계열 / DIN 985",
+     "grade": "10",
+     "finish": "아연도금",
+     "label": "M10×1.5 · 나일론 록너트 10종 · KS B 1012",
+     "qty_per": 1
+    }
+   ],
+   "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+   "short": "M10×1.5×30 10.9",
+   "bolt_info": {
+    "label": "M10×1.5×30 · 10.9 · KS B 1002",
+    "desc": "6각 볼트 M10×1.5(보통나사) L30 — 2열 시트 쪽 장공(폭 10/11) 체결",
+    "standard": "KS B 1002",
+    "grade": "10.9",
+    "finish": "아연도금"
+   },
+   "alt": null,
+   "assumed": false,
+   "assumed_text": ""
+  },
+  "S3_big": {
+   "label": "시트 쪽: 시트 하부 판↔절곡판",
+   "vehicle": false,
+   "bolt": "09_fasteners/HB_M12x1.75x30",
+   "washer": "09_fasteners/FW_M12",
+   "washer2": null,
+   "nut": "09_fasteners/NY_M12x1.75",
+   "items": [
+    {
+     "id": "HB_M12x1.75x30",
+     "desc": "6각 볼트 M12×1.75(보통나사) L30",
+     "standard": "KS B 1002 (ISO 4017/4014)",
+     "grade": "10.9",
+     "finish": "아연도금(또는 지오메트)",
+     "label": "M12×1.75×30 · 10.9 · KS B 1002",
+     "qty_per": 1
+    },
+    {
+     "id": "FW_M12",
+     "desc": "평와셔 M12 (13/24/2.5)",
+     "standard": "KS B 1326 (중형)",
+     "grade": "경도 200HV 이상",
+     "finish": "아연도금",
+     "label": "평와셔 M12 · 13/24/2.5 · KS B 1326",
+     "qty_per": 2
+    },
+    {
+     "id": "NY_M12x1.75",
+     "desc": "나일론 인서트 록너트 M12×1.75 (DIN 985형, 10종)",
+     "standard": "KS B 1012 계열 / DIN 985",
+     "grade": "10",
+     "finish": "아연도금",
+     "label": "M12×1.75 · 나일론 록너트 10종 · KS B 1012",
+     "qty_per": 1
+    }
+   ],
+   "torque": "85~95 N·m (8.7~9.7 kgf·m)",
+   "short": "M12×1.75×30 10.9",
+   "bolt_info": {
+    "label": "M12×1.75×30 · 10.9 · KS B 1002",
+    "desc": "6각 볼트 M12×1.75(보통나사) L30",
+    "standard": "KS B 1002 (ISO 4017/4014)",
+    "grade": "10.9",
+    "finish": "아연도금(또는 지오메트)"
+   },
+   "alt": null,
+   "assumed": false,
+   "assumed_text": ""
+  }
+ },
+ "steps": [
+  {
+   "id": "s1",
+   "title": "① 현재 상태 확인",
+   "desc": "차량 실내, 바닥 레일 6줄, 사용 고정 브라켓이 이미 있는 상태입니다. 여기에 시트를 올립니다.",
+   "parts": [],
+   "bolts": [],
+   "camera": {
+    "target": [
+     1300,
+     0,
+     150
+    ],
+    "pos": [
+     -600,
+     -2600,
+     1650
+    ]
+   },
+   "duration": 2.5
+  },
+  {
+   "id": "s2",
+   "title": "② 미사용 고정 브라켓",
+   "desc": "사용하지 않는 고정 브라켓(회색 반투명)을 표시합니다. 시트는 사용 브라켓 쪽에만 장착됩니다.",
+   "parts": [
+    {
+     "id": "03_rails/rail_fixed_unused",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      150
+     ],
+     "rotz": 0
+    }
+   ],
+   "bolts": [],
+   "camera": {
+    "target": [
+     260,
+     0,
+     40
+    ],
+    "pos": [
+     -440,
+     -1500,
+     940
+    ]
+   }
+  },
+  {
+   "id": "s3",
+   "title": "③ 2열 좌 절곡판 + 차량 쪽 볼트",
+   "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
+   "parts": [
+    {
+     "id": "06_bracket/RevG1/T6/B02L",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      320
+     ],
+     "rotz": 0
+    }
+   ],
+   "bolts": [
+    {
+     "fastener": "V_ring",
+     "at": [
+      [
+       1861,
+       648,
+       23
+      ],
+      [
+       1484,
+       648,
+       23
+      ],
+      [
+       1861,
+       261,
+       23
+      ],
+      [
+       1484,
+       261,
+       23
+      ]
+     ],
+     "tilts": [
+      51,
+      -51,
+      51,
+      -51
+     ],
+     "inner_dz": 6,
+     "seat": 1,
+     "stack_bottom_z": 50
+    }
+   ],
+   "camera": {
+    "target": [
+     1754,
+     454,
+     60
+    ],
+    "pos": [
+     1154,
+     -446,
+     660
+    ]
+   },
+   "xray": true
+  },
+  {
+   "id": "s4",
+   "title": "④ 2열 우 절곡판 + 차량 쪽 볼트",
+   "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
+   "parts": [
+    {
+     "id": "06_bracket/RevG1/T6/B02R",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      320
+     ],
+     "rotz": 0
+    }
+   ],
+   "bolts": [
+    {
+     "fastener": "V_ring",
+     "at": [
+      [
+       1861,
+       -264,
+       21
+      ],
+      [
+       1484,
+       -264,
+       21
+      ],
+      [
+       1859,
+       -651,
+       25
+      ],
+      [
+       1482,
+       -651,
+       25
+      ]
+     ],
+     "tilts": [
+      51,
+      -51,
+      51,
+      -51
+     ],
+     "inner_dz": 6,
+     "seat": 2,
+     "stack_bottom_z": 50
+    }
+   ],
+   "camera": {
+    "target": [
+     1754,
+     -458,
+     60
+    ],
+    "pos": [
+     1154,
+     -1358,
+     660
+    ]
+   },
+   "xray": true
+  },
+  {
+   "id": "s5",
+   "title": "⑤ 3열 좌 · 3열 우 절곡판 + 차량 쪽 볼트",
+   "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
+   "parts": [
+    {
+     "id": "06_bracket/RevG1/T6/B03L",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      320
+     ],
+     "rotz": 0
+    },
+    {
+     "id": "06_bracket/RevG1/T6/B03R",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      320
+     ],
+     "rotz": 0
+    }
+   ],
+   "bolts": [
+    {
+     "fastener": "V_ring",
+     "at": [
+      [
+       887,
+       534,
+       28
+      ],
+      [
+       510,
+       534,
+       28
+      ],
+      [
+       890,
+       261,
+       28
+      ],
+      [
+       513,
+       261,
+       28
+      ]
+     ],
+     "tilts": [
+      51,
+      -51,
+      51,
+      -51
+     ],
+     "inner_dz": 6,
+     "seat": 3,
+     "stack_bottom_z": 55
+    },
+    {
+     "fastener": "V_ring",
+     "at": [
+      [
+       890,
+       -263,
+       28
+      ],
+      [
+       513,
+       -263,
+       28
+      ],
+      [
+       887,
+       -535,
+       30
+      ],
+      [
+       510,
+       -535,
+       30
+      ]
+     ],
+     "tilts": [
+      51,
+      -51,
+      51,
+      -51
+     ],
+     "inner_dz": 6,
+     "seat": 4,
+     "stack_bottom_z": 55
+    }
+   ],
+   "camera": {
+    "target": [
+     702,
+     0,
+     60
+    ],
+    "pos": [
+     102,
+     -900,
+     660
+    ]
+   },
+   "xray": true
+  },
+  {
+   "id": "s6",
+   "title": "⑥ 시트 하부 + 시트 쪽 볼트·너트",
+   "desc": "시트 하부(G1 시제 모델은 판을 포함하므로 이 단계에서 판 단독 표시는 하부로 대체)를 절곡판 위에 얹고 볼트+와셔를 위에서, 와셔+나일론 너트를 아래에서 체결합니다(2열 슬롯 4개/석, 3열 구멍 2개/석, 체결 중 하부 반투명). 3열 Φ8 소구멍(M6, 선택)은 표시하지 않았습니다.",
+   "parts": [
+    {
+     "id": "06_bracket/RevG1/T6/seat1_lower_trial",
+     "place": [
+      -184,
+      -38.5,
+      -11
+     ],
+     "explode": [
+      0,
+      0,
+      330
+     ],
+     "rotz": 0
+    },
+    {
+     "id": "06_bracket/RevG1/T6/seat2_lower_trial",
+     "place": [
+      -184,
+      41.5,
+      -9
+     ],
+     "explode": [
+      0,
+      0,
+      330
+     ],
+     "rotz": 0
+    },
+    {
+     "id": "06_bracket/RevG1/T6/seat3_lower_trial",
+     "place": [
+      -88.8,
+      0,
+      -11
+     ],
+     "explode": [
+      0,
+      0,
+      330
+     ],
+     "rotz": 0
+    },
+    {
+     "id": "06_bracket/RevG1/T6/seat4_lower_trial",
+     "place": [
+      -88.8,
+      0,
+      -9
+     ],
+     "explode": [
+      0,
+      0,
+      330
+     ],
+     "rotz": 0
+    }
+   ],
+   "bolts": [
+    {
+     "fastener": "S2_slot",
+     "at": [
+      [
+       1668.28784258493,
+       514.2878425849301,
+       50
+      ],
+      [
+       1471.71215741507,
+       514.2878425849301,
+       50
+      ],
+      [
+       1471.71215741507,
+       317.7121574150699,
+       50
+      ],
+      [
+       1668.28784258493,
+       317.7121574150699,
+       50
+      ]
+     ],
+     "seat": 1,
+     "stack_bottom_z": 39
+    },
+    {
+     "fastener": "S2_slot",
+     "at": [
+      [
+       1668.28784258493,
+       -317.7121574150699,
+       52
+      ],
+      [
+       1471.71215741507,
+       -317.7121574150699,
+       52
+      ],
+      [
+       1471.71215741507,
+       -514.2878425849301,
+       52
+      ],
+      [
+       1668.28784258493,
+       -514.2878425849301,
+       52
+      ]
+     ],
+     "seat": 2,
+     "stack_bottom_z": 41
+    },
+    {
+     "fastener": "S3_big",
+     "at": [
+      [
+       795.7,
+       409.5,
+       53
+      ],
+      [
+       795.7,
+       74.5,
+       53
+      ]
+     ],
+     "seat": 3,
+     "stack_bottom_z": 44
+    },
+    {
+     "fastener": "S3_big",
+     "at": [
+      [
+       795.7,
+       -409.5,
+       55
+      ],
+      [
+       795.7,
+       -74.5,
+       55
+      ]
+     ],
+     "seat": 4,
+     "stack_bottom_z": 46
+    }
+   ],
+   "camera": {
+    "target": [
+     1188,
+     -1,
+     53
+    ],
+    "pos": [
+     -112,
+     -1501,
+     1053
+    ]
+   },
+   "xray": true,
+   "hide_parts": [
+    "06_bracket/RevG1/T6/B02L",
+    "06_bracket/RevG1/T6/B02R",
+    "06_bracket/RevG1/T6/B03L",
+    "06_bracket/RevG1/T6/B03R"
+   ]
+  },
+  {
+   "id": "s7",
+   "title": "⑦ 시트 상부",
+   "desc": "시트 상부(4개 동일)를 하부 위에 올립니다.",
+   "parts": [
+    {
+     "id": "06_bracket/RevG1/T6/seat1_upper_trial",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      420
+     ],
+     "rotz": 60
+    },
+    {
+     "id": "06_bracket/RevG1/T6/seat2_upper_trial",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      420
+     ],
+     "rotz": 60
+    },
+    {
+     "id": "06_bracket/RevG1/T6/seat3_upper_trial",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      420
+     ],
+     "rotz": 60
+    },
+    {
+     "id": "06_bracket/RevG1/T6/seat4_upper_trial",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      420
+     ],
+     "rotz": 60
+    }
+   ],
+   "bolts": [],
+   "camera": {
+    "target": [
+     1188,
+     -1,
+     53
+    ],
+    "pos": [
+     -312,
+     -1901,
+     1153
+    ]
+   }
+  },
+  {
+   "id": "s8",
+   "title": "⑧ 배선 통과",
+   "desc": "시트 하부 아래의 배선 출구(분홍 점)와 2열 배선 경로(분홍 선)를 표시합니다. 06 Rev E 하니스 검토값입니다.",
+   "parts": [],
+   "bolts": [],
+   "markers": [
+    "wire1",
+    "wire2"
+   ],
+   "camera": {
+    "target": [
+     1700,
+     0,
+     100
+    ],
+    "pos": [
+     400,
+     -1500,
+     1000
+    ]
+   },
+   "duration": 3
+  },
+  {
+   "id": "s9",
+   "title": "⑨ 2열 회전 점검",
+   "desc": "2열 시트를 0~360° 돌려 봅니다(슬라이더로 직접 조절). 06 보고: 회전은 무인·직립·슬라이드 중립에서만 하며 끝 위치 동시 회전 시 포락이 겹칩니다. 회전 범위는 G06_limits 도면 참조.",
+   "parts": [],
+   "bolts": [],
+   "rotate": true,
+   "camera": {
+    "target": [
+     1700,
+     0,
+     300
+    ],
+    "pos": [
+     400,
+     -1800,
+     1400
+    ]
+   },
+   "duration": 9
+  }
+ ],
+ "markers": [
+  {
+   "id": "wire1",
+   "label": "2열 좌 배선 출구",
+   "at": [
+    1754,
+    454.5,
+    56
+   ]
+  },
+  {
+   "id": "wire2",
+   "label": "2열 우 배선 출구",
+   "at": [
+    1754,
+    -457.5,
+    56
+   ]
+  }
+ ],
+ "fastener_ids": [
+  "09_fasteners/FB_M10x1.25x30",
+  "09_fasteners/FB_M12x1.25x30",
+  "09_fasteners/FW_M10",
+  "09_fasteners/FW_M12",
+  "09_fasteners/HB_M10x1.5x30",
+  "09_fasteners/HB_M12x1.75x30",
+  "09_fasteners/LW_M10",
+  "09_fasteners/NY_M10x1.5",
+  "09_fasteners/NY_M12x1.75"
+ ],
+ "rotation": {
+  "left": [
+   "06_bracket/RevG1/T6/seat1_lower_trial",
+   "06_bracket/RevG1/T6/seat1_upper_trial"
+  ],
+  "right": [
+   "06_bracket/RevG1/T6/seat2_lower_trial",
+   "06_bracket/RevG1/T6/seat2_upper_trial"
+  ],
+  "pivots": {
+   "L": [
+    1754,
+    454.5
+   ],
+   "R": [
+    1754,
+    -457.5
+   ]
+  },
+  "pivots_upper": {
+   "L": [
+    1570,
+    416
+   ],
+   "R": [
+    1570,
+    -416
+   ]
+  },
+  "sweeps": {},
+  "results": {},
+  "note": "회전 범위는 회전체라 각도와 무관합니다. 시트 슬라이드 위치(뒤 -100/중립/앞 +100mm)별 회전 반경과 간섭 검사 결과를 표시합니다."
+ },
+ "fastener_ui": {
+  "rows": [
+   {
+    "seat": 1,
+    "name": "2열 좌",
+    "side": "차량 쪽",
+    "set": "V_ring",
+    "qty": 4,
+    "parts": [
+     {
+      "id": "FB_M10x1.25x30",
+      "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L30 — 기본안 차량 링너트 체결(현대형 머리 AF14)",
+      "standard": "DIN 6921 / ISO 4162 변형, 머리 AF14 (현대 11254-10xxx 계열 동형)",
+      "grade": "10.9",
+      "finish": "아연도금",
+      "qty": 4
+     }
+    ],
+    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+    "short": "M10×1.25×30 10.9",
+    "alt": {
+     "bolt": "09_fasteners/FB_M12x1.25x30",
+     "short": "M12×1.25×30 10.9",
+     "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L30 — 차량 링너트가 M12일 경우 대안",
+     "standard": "DIN 6921 / ISO 4162",
+     "grade": "10.9",
+     "finish": "아연도금",
+     "label": "M12×1.25×30 · 10.9 · 6각 플랜지(DIN 6921형)",
+     "torque": "90~100 N·m (9.2~10.2 kgf·m)"
+    },
+    "assumed": true,
+    "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)"
+   },
+   {
+    "seat": 1,
+    "name": "2열 좌",
+    "side": "시트 쪽",
+    "set": "S2_slot",
+    "qty": 4,
+    "parts": [
+     {
+      "id": "HB_M10x1.5x30",
+      "desc": "6각 볼트 M10×1.5(보통나사) L30 — 2열 시트 쪽 장공(폭 10/11) 체결",
+      "standard": "KS B 1002",
+      "grade": "10.9",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "LW_M10",
+      "desc": "대형(큰) 평와셔 M10 (10.5/30/2.5) — Φ13 구멍에 M10 사용 시",
+      "standard": "KS B 1326 대형 / DIN 9021",
+      "grade": "200HV",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "FW_M10",
+      "desc": "평와셔 M10 (10.5/20/2.0)",
+      "standard": "KS B 1326",
+      "grade": "200HV",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "NY_M10x1.5",
+      "desc": "나일론 록너트 M10×1.5 (DIN 985형)",
+      "standard": "KS B 1012 계열 / DIN 985",
+      "grade": "10",
+      "finish": "아연도금",
+      "qty": 4
+     }
+    ],
+    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+    "short": "M10×1.5×30 10.9",
+    "alt": null,
+    "assumed": false,
+    "assumed_text": ""
+   },
+   {
+    "seat": 2,
+    "name": "2열 우",
+    "side": "차량 쪽",
+    "set": "V_ring",
+    "qty": 4,
+    "parts": [
+     {
+      "id": "FB_M10x1.25x30",
+      "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L30 — 기본안 차량 링너트 체결(현대형 머리 AF14)",
+      "standard": "DIN 6921 / ISO 4162 변형, 머리 AF14 (현대 11254-10xxx 계열 동형)",
+      "grade": "10.9",
+      "finish": "아연도금",
+      "qty": 4
+     }
+    ],
+    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+    "short": "M10×1.25×30 10.9",
+    "alt": {
+     "bolt": "09_fasteners/FB_M12x1.25x30",
+     "short": "M12×1.25×30 10.9",
+     "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L30 — 차량 링너트가 M12일 경우 대안",
+     "standard": "DIN 6921 / ISO 4162",
+     "grade": "10.9",
+     "finish": "아연도금",
+     "label": "M12×1.25×30 · 10.9 · 6각 플랜지(DIN 6921형)",
+     "torque": "90~100 N·m (9.2~10.2 kgf·m)"
+    },
+    "assumed": true,
+    "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)"
+   },
+   {
+    "seat": 2,
+    "name": "2열 우",
+    "side": "시트 쪽",
+    "set": "S2_slot",
+    "qty": 4,
+    "parts": [
+     {
+      "id": "HB_M10x1.5x30",
+      "desc": "6각 볼트 M10×1.5(보통나사) L30 — 2열 시트 쪽 장공(폭 10/11) 체결",
+      "standard": "KS B 1002",
+      "grade": "10.9",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "LW_M10",
+      "desc": "대형(큰) 평와셔 M10 (10.5/30/2.5) — Φ13 구멍에 M10 사용 시",
+      "standard": "KS B 1326 대형 / DIN 9021",
+      "grade": "200HV",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "FW_M10",
+      "desc": "평와셔 M10 (10.5/20/2.0)",
+      "standard": "KS B 1326",
+      "grade": "200HV",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "NY_M10x1.5",
+      "desc": "나일론 록너트 M10×1.5 (DIN 985형)",
+      "standard": "KS B 1012 계열 / DIN 985",
+      "grade": "10",
+      "finish": "아연도금",
+      "qty": 4
+     }
+    ],
+    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+    "short": "M10×1.5×30 10.9",
+    "alt": null,
+    "assumed": false,
+    "assumed_text": ""
+   },
+   {
+    "seat": 3,
+    "name": "3열 좌",
+    "side": "차량 쪽",
+    "set": "V_ring",
+    "qty": 4,
+    "parts": [
+     {
+      "id": "FB_M10x1.25x30",
+      "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L30 — 기본안 차량 링너트 체결(현대형 머리 AF14)",
+      "standard": "DIN 6921 / ISO 4162 변형, 머리 AF14 (현대 11254-10xxx 계열 동형)",
+      "grade": "10.9",
+      "finish": "아연도금",
+      "qty": 4
+     }
+    ],
+    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+    "short": "M10×1.25×30 10.9",
+    "alt": {
+     "bolt": "09_fasteners/FB_M12x1.25x30",
+     "short": "M12×1.25×30 10.9",
+     "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L30 — 차량 링너트가 M12일 경우 대안",
+     "standard": "DIN 6921 / ISO 4162",
+     "grade": "10.9",
+     "finish": "아연도금",
+     "label": "M12×1.25×30 · 10.9 · 6각 플랜지(DIN 6921형)",
+     "torque": "90~100 N·m (9.2~10.2 kgf·m)"
+    },
+    "assumed": true,
+    "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)"
+   },
+   {
+    "seat": 3,
+    "name": "3열 좌",
+    "side": "시트 쪽",
+    "set": "S3_big",
+    "qty": 2,
+    "parts": [
+     {
+      "id": "HB_M12x1.75x30",
+      "desc": "6각 볼트 M12×1.75(보통나사) L30",
+      "standard": "KS B 1002 (ISO 4017/4014)",
+      "grade": "10.9",
+      "finish": "아연도금(또는 지오메트)",
+      "qty": 2
+     },
+     {
+      "id": "FW_M12",
+      "desc": "평와셔 M12 (13/24/2.5)",
+      "standard": "KS B 1326 (중형)",
+      "grade": "경도 200HV 이상",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "NY_M12x1.75",
+      "desc": "나일론 인서트 록너트 M12×1.75 (DIN 985형, 10종)",
+      "standard": "KS B 1012 계열 / DIN 985",
+      "grade": "10",
+      "finish": "아연도금",
+      "qty": 2
+     }
+    ],
+    "torque": "85~95 N·m (8.7~9.7 kgf·m)",
+    "short": "M12×1.75×30 10.9",
+    "alt": null,
+    "assumed": false,
+    "assumed_text": ""
+   },
+   {
+    "seat": 3,
+    "name": "3열 좌",
+    "side": "시트 쪽(선택·미표시)",
+    "set": "S3_small",
+    "qty": 6,
+    "optional": true,
+    "parts": [
+     {
+      "id": "HB_M8x1.25x25",
+      "desc": "6각 볼트 M8×1.25(보통나사) L25 — 3열 띠 소공 Ø8/9",
+      "standard": "KS B 1002",
+      "grade": "10.9",
+      "qty": 6
+     },
+     {
+      "id": "FW_M8",
+      "desc": "평와셔 M8 (8.4/16/1.6)",
+      "standard": "KS B 1326",
+      "grade": "200HV",
+      "qty": 12
+     },
+     {
+      "id": "NY_M8x1.25",
+      "desc": "나일론 록너트 M8×1.25",
+      "standard": "KS B 1012 계열 / DIN 985",
+      "grade": "8",
+      "qty": 6
+     }
+    ],
+    "torque": "20~25 N·m (2.0~2.5 kgf·m)",
+    "short": "M8×1.25×25 10.9",
+    "alt": null,
+    "assumed": false,
+    "assumed_text": "구조 하중 제외 · 3열 보조 구멍(선택)"
+   },
+   {
+    "seat": 4,
+    "name": "3열 우",
+    "side": "차량 쪽",
+    "set": "V_ring",
+    "qty": 4,
+    "parts": [
+     {
+      "id": "FB_M10x1.25x30",
+      "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L30 — 기본안 차량 링너트 체결(현대형 머리 AF14)",
+      "standard": "DIN 6921 / ISO 4162 변형, 머리 AF14 (현대 11254-10xxx 계열 동형)",
+      "grade": "10.9",
+      "finish": "아연도금",
+      "qty": 4
+     }
+    ],
+    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
+    "short": "M10×1.25×30 10.9",
+    "alt": {
+     "bolt": "09_fasteners/FB_M12x1.25x30",
+     "short": "M12×1.25×30 10.9",
+     "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L30 — 차량 링너트가 M12일 경우 대안",
+     "standard": "DIN 6921 / ISO 4162",
+     "grade": "10.9",
+     "finish": "아연도금",
+     "label": "M12×1.25×30 · 10.9 · 6각 플랜지(DIN 6921형)",
+     "torque": "90~100 N·m (9.2~10.2 kgf·m)"
+    },
+    "assumed": true,
+    "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)"
+   },
+   {
+    "seat": 4,
+    "name": "3열 우",
+    "side": "시트 쪽",
+    "set": "S3_big",
+    "qty": 2,
+    "parts": [
+     {
+      "id": "HB_M12x1.75x30",
+      "desc": "6각 볼트 M12×1.75(보통나사) L30",
+      "standard": "KS B 1002 (ISO 4017/4014)",
+      "grade": "10.9",
+      "finish": "아연도금(또는 지오메트)",
+      "qty": 2
+     },
+     {
+      "id": "FW_M12",
+      "desc": "평와셔 M12 (13/24/2.5)",
+      "standard": "KS B 1326 (중형)",
+      "grade": "경도 200HV 이상",
+      "finish": "아연도금",
+      "qty": 4
+     },
+     {
+      "id": "NY_M12x1.75",
+      "desc": "나일론 인서트 록너트 M12×1.75 (DIN 985형, 10종)",
+      "standard": "KS B 1012 계열 / DIN 985",
+      "grade": "10",
+      "finish": "아연도금",
+      "qty": 2
+     }
+    ],
+    "torque": "85~95 N·m (8.7~9.7 kgf·m)",
+    "short": "M12×1.75×30 10.9",
+    "alt": null,
+    "assumed": false,
+    "assumed_text": ""
+   },
+   {
+    "seat": 4,
+    "name": "3열 우",
+    "side": "시트 쪽(선택·미표시)",
+    "set": "S3_small",
+    "qty": 6,
+    "optional": true,
+    "parts": [
+     {
+      "id": "HB_M8x1.25x25",
+      "desc": "6각 볼트 M8×1.25(보통나사) L25 — 3열 띠 소공 Ø8/9",
+      "standard": "KS B 1002",
+      "grade": "10.9",
+      "qty": 6
+     },
+     {
+      "id": "FW_M8",
+      "desc": "평와셔 M8 (8.4/16/1.6)",
+      "standard": "KS B 1326",
+      "grade": "200HV",
+      "qty": 12
+     },
+     {
+      "id": "NY_M8x1.25",
+      "desc": "나일론 록너트 M8×1.25",
+      "standard": "KS B 1012 계열 / DIN 985",
+      "grade": "8",
+      "qty": 6
+     }
+    ],
+    "torque": "20~25 N·m (2.0~2.5 kgf·m)",
+    "short": "M8×1.25×25 10.9",
+    "alt": null,
+    "assumed": false,
+    "assumed_text": "구조 하중 제외 · 3열 보조 구멍(선택)"
+   }
+  ],
+  "buy": {
+   "HB_M12x1.75x30": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M12*30 (1봉지:50개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786514",
+     "price": "9,900원(+배송 4,000)",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "품명에 M12·길이30·10.9 명시. 피치(보통나사)·KS·도금은 페이지 미표기 → 구매 전 문의"
+    }
+   ],
+   "HB_M12x1.75x35": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M12*35 (1봉지:50개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786513",
+     "price": "10,600원(+배송 4,000)",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "동일(M12·길이35·10.9 명시, 피치·KS 미표기)"
+    }
+   ],
+   "HB_M10x1.5x30": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M10*30 (1봉지:50개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786493",
+     "price": "6,700원(+배송 4,000)",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M10·길이30·10.9 명시, 보통나사 M10×1.5(표준 호칭 M10), KS·도금 미표기"
+    }
+   ],
+   "NY_M10x1.5": [
+    {
+     "shop": "이파츠(eleparts) 신진화스너",
+     "product_name": "나일론너트(스틸) / M10 × 1.5P (1봉 250EA)",
+     "url": "https://m.eleparts.co.kr/goods/view?no=16625690",
+     "price": "80~95원/개(수량 구간)",
+     "unit": "250개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M10×1.5P 확인, 강도 종별·KS 미표기"
+    },
+    {
+     "shop": "디바이스마트 신진화스너",
+     "product_name": "나일론너트(스틸)-M10 × 1.5P (1봉 250EA)",
+     "url": "https://m.devicemart.co.kr/goods/view/12368967",
+     "price": "25,000원(VAT 별도, 개당 100원)",
+     "unit": "250개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "동일 상품"
+    }
+   ],
+   "HB_M8x1.25x25": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M8*25 (1봉지:100개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786474",
+     "price": "7,700원(+배송 4,000)",
+     "unit": "100개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M8·길이25·10.9 명시, 보통나사 M8×1.25"
+    }
+   ],
+   "NY_M8x1.25": [
+    {
+     "shop": "디바이스마트 신진화스너",
+     "product_name": "나일론너트(스틸)-M8 × 1.25P (1봉 500EA)",
+     "url": "https://m.devicemart.co.kr/goods/view/12368998",
+     "price": "50,000원(VAT 별도, 개당 100원)",
+     "unit": "500개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M8×1.25P 확인, 강도 종별 미표기"
+    }
+   ],
+   "FW_M8": [
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 (옵션: 천연색 M8x25x1.6T 등)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "500개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: KS 소형/중형 M8 8.4/16/1.6 옵션 없음(OD 20·22·25), 근접 M8x20x1.6T"
+    }
+   ],
+   "HB_M10x1.25x30": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M10*30 (1봉지:50개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786493",
+     "price": "6,700원",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 보통나사 M10×1.5 로 추정(가는나사 1.25 아님). 가는나사 10.9 6각볼트는 국내 소량 판매처 미확인 → 대체: 플랜지 볼트 FB_M10x1.25 사용 권장"
+    }
+   ],
+   "HB_M10x1.25x35": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M10*35 (1봉지:50개)(나사부길이:26)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786492",
+     "price": "7,400원",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.5(추정), 부분나사(나사부 26)"
+    }
+   ],
+   "FB_M10x1.25x25": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M10x1.25/M12x1.25 (3-20개)",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩1,357~(옵션별, 5개 ₩5,670)",
+     "unit": "3~20개 옵션",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M10×1.25·10.9·아연 확인, 길이 20~100mm 5mm 단위 옵션(설명). KS 아님(JIS/DIN계), 머리 치수 미표기, 해외배송"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M10-25",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~96,247원(형번별)",
+     "unit": "낱개 1개~",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 보통나사 M10×1.5(미터 일반 나사), 머리 dk21·s14·k10 은 모델과 동일, 표면 3가 화이트/블랙"
+    }
+   ],
+   "FB_M10x1.25x30": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M10x1.25 (길이 옵션)",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩1,357~",
+     "unit": "3~20개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "FB_M10x1.25x25 와 동일 상품, 길이 30 옵션 선택"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M10-30",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.5"
+    }
+   ],
+   "FB_M10x1.25x35": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M10x1.25 (길이 옵션)",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩1,357~",
+     "unit": "3~20개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "길이 35 옵션 선택"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M10-35",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.5"
+    }
+   ],
+   "FB_M12x1.25x30": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M12x1.25 5PCS",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩5,670/5개",
+     "unit": "5개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M12×1.25·10.9·아연 확인, 길이 옵션. KS 아님, 머리 치수 미표기"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M12-xx",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.75, M12 머리 dk25·s17·k11.5 (모델과 근접)"
+    }
+   ],
+   "FB_M12x1.25x35": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M12x1.25 5PCS",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩5,670/5개",
+     "unit": "5개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "길이 35 옵션 선택"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M12-xx",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.75"
+    }
+   ],
+   "NY_M12x1.75": [
+    {
+     "shop": "미스미 LOCKFASTENER",
+     "product_name": "나일론 너트 (1종) NN1-M12(피치 1.75 옵션)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221000608504/",
+     "price": "860원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "피치 1.75 옵션 존재하나 M12·강도 10종 표기는 페이지에서 확인 못함(형번표에 M6·M10 확인), 도금 광택 크로메이트"
+    },
+    {
+     "shop": "이파츠(eleparts) 신진화스너",
+     "product_name": "나일론너트(스틸) / M12 × 1.75 (1봉 150EA)",
+     "url": "https://m.eleparts.co.kr/goods/view?no=16625691",
+     "price": "120~140원/개(수량 구간)",
+     "unit": "150개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M12×1.75 확인, 강도 종별·KS 미표기"
+    },
+    {
+     "shop": "이파츠(eleparts) 동화볼트",
+     "product_name": "철나이론너트(아연도금) M12",
+     "url": "https://m.eleparts.co.kr/goods/view?no=40588",
+     "price": "100개 단위",
+     "unit": "100개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "피치·강도 종별 미표기"
+    },
+    {
+     "shop": "쿠팡",
+     "product_name": "소량낱개 나일론너트 M12 (1.25P)",
+     "url": "https://www.coupang.com/vp/products/4386785953",
+     "price": "₩150",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.25(가는나사)라 M12×1.75 용 아님"
+    }
+   ],
+   "HN_M12x1.75": [
+    {
+     "shop": "볼트집",
+     "product_name": "철 육각너트 (M12 옵션)",
+     "url": "https://boltzip.com/product/%EC%B2%A0-%EC%9C%A1%EA%B0%81%EB%84%88%ED%8A%B8/70/category/1/display/2/",
+     "price": "40원~",
+     "unit": "소량 낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "철 아연도금(백색/천연색), 피치·너트 강도(1종/10종)·KS 미표기 → 문의 필요; 10종(고강도)은 국내 소량 판매처 미확인"
+    }
+   ],
+   "HN_M6x1.0": [
+    {
+     "shop": "볼트집",
+     "product_name": "철 육각너트 (M6 옵션)",
+     "url": "https://boltzip.com/product/%EC%B2%A0-%EC%9C%A1%EA%B0%81%EB%84%88%ED%8A%B8/70/category/1/display/2/",
+     "price": "20원~",
+     "unit": "소량 낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "강도 종류·KS 미표기"
+    }
+   ],
+   "FW_M12": [
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 (옵션: 천연색 M12x32x3T 등)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "100개 등",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 옵션에 KS 중형 M12 13/24/2.5 없음(OD 27·30·32·40…). 최근접: 미스미 평와셔(JIS B 1256, KS와 거의 호환)"
+    },
+    {
+     "shop": "한국미스미",
+     "product_name": "평와셔 (스틸/스텐)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/110300252910/",
+     "price": "170원~",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "M12 13/24/2.5 형번 개별 확인 못함, JIS B 1256 (KS 호환 문의 필요)"
+    }
+   ],
+   "FW_M10": [
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 (옵션: 천연색 M10x25x1.5T, M10x28x2T)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "200개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: M10 10.5/20/2 는 없음(OD 25·28). 근접 M10x28x2T"
+    }
+   ],
+   "FW_M6": [
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 (옵션: 천연색 M6x20x1.6T)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "500개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: OD 20 (모델 12). 소형 M6x14x1T 있음(1개 단위, 두께 1)"
+    }
+   ],
+   "LW_M10": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "외경이 큰 와셔 DIN 9021 (K1150) M10",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303939697/",
+     "price": "750원~(규격별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "DIN 9021 M10(10.5/30/2.5), 스틸 아연도금 옵션. KS 아님"
+    },
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 천연색 M10x30x3T (200개)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "200개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 두께 3(모델 2.5), 대형와셔로 사용 가능"
+    }
+   ],
+   "LW_M12": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "외경이 큰 와셔 DIN 9021 (K1150) M12",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303939697/",
+     "price": "750원~(규격별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "DIN 9021 M12(13.5/37/3), 스틸 아연도금 옵션"
+    },
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 천연색 M12x40x3T",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: OD 40 (모델 37)"
+    }
+   ],
+   "SW_M12": [
+    {
+     "shop": "볼트집",
+     "product_name": "스프링 와셔 철 M12(1000개)",
+     "url": "https://boltzip.com/product/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%99%80%EC%85%94/88/category/28/display/1/",
+     "price": "10원~",
+     "unit": "1000개 옵션",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M12 스프링와셔 철. KS B 1324 표기·치수 미표기, 1000개 단위"
+    }
+   ],
+   "HB_M6x1.0x20": [
+    {
+     "shop": "한국미스미 신진화스너",
+     "product_name": "육각 볼트 M6-20",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221005179041/?HissuCode=M6-20",
+     "price": "3,339원(팩)",
+     "unit": "팩 단위",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 강도등급 미표기(8.8 아님), 팩 단위"
+    },
+    {
+     "shop": "나비엠알오",
+     "product_name": "고장력 육각 볼트 (Steel 8.8, 아연백색, DIN 933) 규격 전체보기",
+     "url": "https://www.navimro.com/p/K45509199/",
+     "price": "페이지 대표규격(M24) 12,990원",
+     "unit": "규격별",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "8.8·아연·DIN 933 일치 계열이나 M6×20 옵션 직접 확인 못함, DIN 933 전나사(KS B 1002 아님)"
+    }
+   ],
+   "SPH_M10_C10.5_D12": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "구면 와셔 C형 DIN 6319 K0729.105 (d1 10.5, 마일드스틸 케이스하드닝)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303930047/?HissuCode=K0729.105",
+     "price": "1,680원(VAT 별도)",
+     "unit": "낱개(20개 단위 가격 별도)",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "C 10.5: d2 21, h 4.0, 정적 볼트 하중 26kN 확인(Elesa/Misumi 표). D형 시트(d1 12, d3 21, h 4.2 → 합 6.5mm)는 Halder 23050 시리즈 별도 형번(미스미 Halder https://kr.misumi-ec.com/vona2/detail/221006318014/ , 한 쌍 조립높이 6.5mm 일치)"
+    },
+    {
+     "shop": "나비엠알오 Halder",
+     "product_name": "구면 와셔 원추형 씨트 K09077441 (G형 d2 12, 열처리강)",
+     "url": "https://www.navimro.com/p/K09077441/",
+     "price": "6,149원",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: G형(확대 외경 30)이지 D형 12(외경 21)가 아님. D 12 시트는 별도 형번"
+    }
+   ],
+   "SPH_M12_C13_D14.2": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "구면 와셔 C형 DIN 6319 K0729 (d1 13 스테인리스)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303930047/?HissuCode=K0729.105",
+     "price": "8,820원(3개 최소, 스테인리스)",
+     "unit": "3개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "M12 C 13 은 스테인리스(최소 3개)만 확인, 강(경화) 사양은 형번 문의. d2 24, h 4.6, 38kN"
+    },
+    {
+     "shop": "한국미스미 GANTER",
+     "product_name": "스테인리스 스틸 구형 와셔 GN6319 6319-13-C",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221304553982/?HissuCode=6319-13-C",
+     "price": "2,170원",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "스테인리스(연질) 사양이라 정적 38kN 경화강 사양과 다름"
+    }
+   ]
+  },
+  "links": {
+   "HB": [
+    {
+     "name": "육각 볼트 완전 나사·기타 세목 10.9 — SUNCO (한국미스미)",
+     "price": "₩5,513~6,944/개",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221000550678/"
+    },
+    {
+     "name": "육각볼트 일반·특강 (볼트집/볼트모아)",
+     "price": "₩400~ (등급 미표기→10.9 아님)",
+     "url": "https://boltzip.com/category/%EC%9C%A1%EA%B0%81%EB%B3%BC%ED%8A%B8/49/"
+    }
+   ],
+   "FB": [
+    {
+     "name": "6각 플랜지 볼트 10.9 M10·M12 가는나사 1.25 (AliExpress)",
+     "price": "₩1,494~3,740",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html"
+    },
+    {
+     "name": "플랜지 볼트 10.9 2종 SUNCO (한국미스미)",
+     "price": "페이지 확인",
+     "url": "https://kr.misumi-ec.com"
+    }
+   ],
+   "FN": [
+    {
+     "name": "후렌지너트 일반철 M12(1.25P) (쿠팡)",
+     "price": "스니펫",
+     "url": "https://www.coupang.com/vp/products/6681219598"
+    },
+    {
+     "name": "[TRUSCO] 플랜지 너트 M12 (나비엠알오)",
+     "price": "₩6,039",
+     "url": "https://www.navimro.com"
+    }
+   ],
+   "NY": [
+    {
+     "name": "소량낱개 나일론너트 M12 (1.25P) (쿠팡)",
+     "price": "₩150",
+     "url": "https://www.coupang.com/vp/products/4386785953"
+    }
+   ],
+   "HN": [
+    {
+     "name": "철 육각너트 (볼트집)",
+     "price": "₩260~ 계열",
+     "url": "https://boltzip.com/product/%EC%B2%A0-%EC%9C%A1%EA%B0%81%EB%84%88%ED%8A%B8/70/category/1/display/2/"
+    }
+   ],
+   "FW": [
+    {
+     "name": "평와셔 철 M2~M48 (볼트집)",
+     "price": "₩10~",
+     "url": "https://boltzip.com/category/washer-%EC%99%80%EC%85%94/28/"
+    }
+   ],
+   "SW": [
+    {
+     "name": "스프링 와셔 (볼트집) / M12 스프링와셔 (엠파이어, 현재 품절)",
+     "price": "₩10~ / ₩200",
+     "url": "https://boltzip.com/category/washer-%EC%99%80%EC%85%94/28/"
+    }
+   ]
+  },
+  "plans": {
+   "A": "A안(기본·추정) 차량 링너트 M10×1.25 플랜지 볼트",
+   "B": "B안(대안) 차량 링너트 M12×1.25 플랜지 볼트"
+  },
+  "readme": "shared/models/09_fasteners/README.md · bom.yaml",
+  "bom_status": "provisional"
+ }
+}

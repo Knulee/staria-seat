@@ -125,6 +125,7 @@ for (const p of man.parts) {
   const mesh = (p.rich || p.hifi) ? new THREE.Group() : new THREE.Mesh(new THREE.BufferGeometry(), mat);
   if (p.rich || p.hifi) mesh.material = mat;   // UI 코드 호환용(투명도 슬라이더는 고정밀 GLB 에는 적용 안 됨)
   mesh.visible = false;
+  if (p.layout_shift) mesh.position.set(...p.layout_shift);   // 회전원판 포함 하부는 시트 상부와 한 몸으로 이동
   groupFor(p).add(mesh);
   const it = { part: p, mesh, cat, loaded: false, want: !p.hidden, promise: null };
   it.load = () => it.promise ||= (async () => {

@@ -85,7 +85,7 @@ export async function initIngress(ctx) {
   function leave() {
     seatCtl.set(2, { tilt: 0 });
     playing = false; $('ingPlay').textContent = '▶'; on = false; root.visible = false; dock.hidden = true; $('ingOpts').hidden = true;
-    for (const s of saved) { const m = s.it.mesh; m.matrixAutoUpdate = true; m.position.set(0, 0, 0); m.rotation.set(0, 0, 0); m.updateMatrix(); m.visible = s.vis; m.material.opacity = s.op; m.material.emissive.setHex(s.em); }
+    for (const s of saved) { const m = s.it.mesh; m.matrixAutoUpdate = true; m.position.set(...(s.it.part.layout_shift || [0, 0, 0])); m.rotation.set(0, 0, 0); m.updateMatrix(); m.visible = s.vis; m.material.opacity = s.op; m.material.emissive.setHex(s.em); }
     saved.groups.forEach(([g, x]) => { g.position.x = x; });
     $('ingMode').textContent = '▶ 착석·승하차 모드 켜기'; $('ingMode').classList.remove('on');
   }
@@ -120,7 +120,7 @@ export async function initIngress(ctx) {
       if (placed.has(id) && !id.includes('wire_')) {
         const sp = placed.get(id); m.visible = true; m.matrixAutoUpdate = false;
         m.matrix.makeTranslation(sp.place[0], sp.place[1], sp.place[2]);
-        if (right.has(id)) { if (id.endsWith('_upper_trial')) m.matrix.premultiply(tmp.makeTranslation(shift[0], shift[1], shift[2])); m.matrix.premultiply(rotAbout(yaw, piv[0], piv[1])).premultiply(tmp.makeTranslation(slide, 0, 0)); }
+        if (right.has(id)) { m.matrix.premultiply(tmp.makeTranslation(shift[0], shift[1], shift[2])); m.matrix.premultiply(rotAbout(yaw, piv[0], piv[1])).premultiply(tmp.makeTranslation(slide, 0, 0)); }
         m.material.opacity = 1; m.material.emissive.setHex(0); continue;
       }
       if (id.startsWith('05_seat_upper/manikin/')) continue;

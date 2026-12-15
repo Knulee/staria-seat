@@ -39,8 +39,8 @@ export async function initFasteners(ctx) {
       const F = seq.fasteners[bs.fastener]; if (!F) continue;
       const alt = plan === 'B' && F.vehicle && F.alt;
       const boltId = alt ? F.alt.bolt : F.bolt, boltGeo = geo(boltId); if (!boltGeo) continue;
-      const gw = geo(F.washer), gn = geo(F.nut);
-      const wt = gw ? zext(gw).max.z : 0;
+      const gw = geo(F.washer), gn = geo(F.nut), gw2 = geo(F.washer2) || gw;
+      const wt = gw ? zext(gw).max.z : 0, wt2 = gw2 ? zext(gw2).max.z : 0;
       bs.at.forEach((at, idx) => {
         const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
         if (bs.tilts) g.rotation.y = bs.tilts[idx] * Math.PI / 180;
@@ -49,7 +49,7 @@ export async function initFasteners(ctx) {
         const add = (geom, mat, z, flip) => { const m = new THREE.Mesh(geom, mat); if (flip) m.rotation.x = Math.PI; m.position.z = z; hg.add(m); return m; };
         if (gw) add(gw, mats.washer, 0);
         add(boltGeo, mats.bolt, wt);
-        if (gw && gn) { add(gw, mats.washer, zb - wt); add(gn, mats.nut, zb - wt, true); }
+        if (gw && gn) { add(gw2, mats.washer, zb - wt2); add(gn, mats.nut, zb - wt2, true); }
         const info = { key: bs.fastener, seat: bs.seat, count: bs.at.length, alt: !!alt, short: alt ? F.alt.short : F.short };
         g.traverse(o => { o.userData.fx = info; });
         root.add(g); insts.push({ g, info, pos: new THREE.Vector3(at[0], at[1], at[2]) });
