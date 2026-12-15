@@ -1,12 +1,12 @@
 {
-  "generated": "2026-12-15T20:22:53",
+  "generated": "2026-12-15T20:24:36",
   "unit": "mm",
   "parts": [
     {
-      "id": "02_interior/interior_placeholder",
-      "name": "interior_placeholder",
-      "file": "02_interior/interior_placeholder.stl",
-      "step": "02_interior/interior_placeholder.step",
+      "id": "02_interior/interior_placeholder_old",
+      "name": "interior_placeholder_old",
+      "file": "02_interior/interior_placeholder_old.stl",
+      "step": "02_interior/interior_placeholder_old.step",
       "category": "interior",
       "seat": null,
       "bbox_min": [
@@ -174,8 +174,8 @@
         1340.0,
         25.0
       ],
-      "triangles": 7568,
-      "size_bytes": 378484
+      "triangles": 7040,
+      "size_bytes": 352084
     },
     {
       "id": "03_rails/rail_slider",
@@ -185,7 +185,7 @@
       "category": "rail",
       "seat": null,
       "bbox_min": [
-        136.0,
+        373.0,
         -665.0,
         12.0
       ],
@@ -195,7 +195,7 @@
         42.0
       ],
       "size": [
-        1298.0,
+        1061.0,
         1330.0,
         30.0
       ],
@@ -210,18 +210,18 @@
       "category": "rail",
       "seat": null,
       "bbox_min": [
-        -0.0,
-        -550.0,
+        -20.0,
+        -282.5,
         0.0
       ],
       "bbox_max": [
-        1000.0,
-        550.0,
+        227.0,
+        282.5,
         40.0
       ],
       "size": [
-        1000.0,
-        1100.0,
+        247.0,
+        565.0,
         40.0
       ],
       "triangles": 3616,
@@ -235,22 +235,22 @@
       "category": "rail",
       "seat": null,
       "bbox_min": [
-        44.0,
-        -560.0,
+        24.0,
+        -292.5,
         0.0
       ],
       "bbox_max": [
-        956.0,
-        560.0,
+        183.0,
+        292.5,
         25.0
       ],
       "size": [
-        912.0,
-        1120.0,
+        159.0,
+        585.0,
         25.0
       ],
-      "triangles": 2200,
-      "size_bytes": 110084
+      "triangles": 616,
+      "size_bytes": 30884
     },
     {
       "id": "06_bracket/assembly/seat1_assembly",

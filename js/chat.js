@@ -21,8 +21,16 @@ function link(u, t) {
   return `<a href="${u}"${dl}>${t}</a>`;
 }
 export function md(text) {
-  const out = []; let list = false;
+  const out = []; let list = false, tbl = false;
   for (const line of text.split('\n')) {
+    if (/^\s*\|.*\|\s*$/.test(line)) {
+      if (/^\s*\|[\s:|-]+\|\s*$/.test(line)) continue;
+      if (list) { out.push('</ul>'); list = false; }
+      if (!tbl) { out.push('<table class="ch-t">'); tbl = true; }
+      out.push('<tr>' + line.trim().replace(/^\||\|$/g, '').split('|').map(c => '<td>' + inline(c.trim()) + '</td>').join('') + '</tr>');
+      continue;
+    }
+    if (tbl) { out.push('</table>'); tbl = false; }
     const li = line.match(/^\s*(?:[-*•]|\d+[.)])\s+(.*)/);
     if (li) { if (!list) { out.push('<ul>'); list = true; } out.push('<li>' + inline(li[1]) + '</li>'); continue; }
     if (list) { out.push('</ul>'); list = false; }
