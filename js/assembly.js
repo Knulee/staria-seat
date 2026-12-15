@@ -57,6 +57,7 @@ export async function initAssembly(ctx) {
             const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
             if (bs.tilts) g.rotation.y = bs.tilts[idx] * Math.PI / 180;   // 링너트 경사(51°)
             const hg = new THREE.Group(); hg.position.z = bs.inner_dz || 0; g.add(hg);
+            const gsp = geo(F.spacer); if (gsp) { const sm = mk(gsp, mWash()); sm.position.z = -zext(gsp).max.z; g.add(sm); }
             const gw = geo(F.washer), gn = geo(F.nut), gw2 = geo(F.washer2) || gw;
             const wt = gw ? zext(gw).max.z : 0, nh = gn ? zext(gn).max.z : 0, wt2 = gw2 ? zext(gw2).max.z : 0;
             const washer = gw ? mk(gw, mWash()) : null;
@@ -216,7 +217,7 @@ export async function initAssembly(ctx) {
         const side = seatSets.L.has(spec.id) ? 'L' : seatSets.R.has(spec.id) ? 'R' : null;
         const rotOn = side && (o.exp ? false : t >= s.s + s.partDur);
         const th = side && (u >= 0) ? theta : 0;
-        it.mesh.matrix.copy(partMatrix(spec, e, centerOf(spec.id), th, side ? (((spec.id.endsWith('_upper_trial') || spec.id.endsWith('_lower_trial')) && seq.rotation.pivots_upper && seq.rotation.pivots_upper[side]) || seq.rotation.pivots[side]) : null));
+        it.mesh.matrix.copy(partMatrix(spec, e, centerOf(spec.id), th, side ? (((spec.id.endsWith('_upper_trial') || /seat\d_lower$/.test(spec.id)) && seq.rotation.pivots_upper && seq.rotation.pivots_upper[side]) || seq.rotation.pivots[side]) : null));
         const ghost = !shown && o.ghost;
         it.mesh.visible = shown || ghost;
         const xr = s.xray && !o.exp && u >= s.partDur && t < s.e;

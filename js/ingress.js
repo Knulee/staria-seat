@@ -105,6 +105,7 @@ export async function initIngress(ctx) {
   $('ingScrub').oninput = () => { playing = false; $('ingPlay').textContent = '▶'; tPos = $('ingScrub').value / 1000 * (track().keyframes.length - 1); render(true); };
 
   // 장면 상태: 실내·레일·고정 브라켓·절곡판·시트(조립 완료 상태). 2열 우 시트는 yaw·슬라이드 적용
+  let ingShift = [0, 0, 0];
   const tmp = new THREE.Matrix4();
   function rotAbout(deg, px, py) { return new THREE.Matrix4().makeTranslation(px, py, 0).multiply(new THREE.Matrix4().makeRotationZ(deg * Math.PI / 180)).multiply(new THREE.Matrix4().makeTranslation(-px, -py, 0)); }
   function applyScene(yaw, slide, tilt, staticMode) {
@@ -112,7 +113,9 @@ export async function initIngress(ctx) {
     const baseSet = new Set(seq.base_parts), placed = new Map(seq.steps.flatMap(s => s.parts.map(p => [p.id, p])));
     const right = new Set(seq.rotation.right);
     const hp = man.hifi_seat && man.hifi_seat.places.T6['2'];
-    const shift = hp ? [piv[0] - hp[0], piv[1] - hp[1], piv[2] - (hp[2] + 80)] : [0, 0, 0];   // 05 데이터는 Rev G 결합 중심 기준 → 2열 우 시트를 그 위치에 표시
+    const placedPiv = hp ? [hp[0], hp[1], hp[2] + 80] : piv;   // 현재 리비전 시트 결합 중심(G6: 2열 우 Z 95.5 등)
+    ingShift = [placedPiv[0] - piv[0], placedPiv[1] - piv[1], placedPiv[2] - piv[2]];   // 마네킹을 시트 위치로 이동(05 데이터 좌표 → 현재 배치)
+    const shift = [0, 0, 0];
     seatCtl.set(2, { tilt: staticMode ? tilt : 0 });
     for (const it of items) {
       const id = it.part.id, m = it.mesh;
@@ -120,7 +123,7 @@ export async function initIngress(ctx) {
       if (placed.has(id) && !id.includes('wire_')) {
         const sp = placed.get(id); m.visible = true; m.matrixAutoUpdate = false;
         m.matrix.makeTranslation(sp.place[0], sp.place[1], sp.place[2]);
-        if (right.has(id)) { m.matrix.premultiply(tmp.makeTranslation(shift[0], shift[1], shift[2])); m.matrix.premultiply(rotAbout(yaw, piv[0], piv[1])).premultiply(tmp.makeTranslation(slide, 0, 0)); }
+        if (right.has(id)) { m.matrix.premultiply(tmp.makeTranslation(shift[0], shift[1], shift[2])); m.matrix.premultiply(rotAbout(yaw, placedPiv[0], placedPiv[1])).premultiply(tmp.makeTranslation(slide, 0, 0)); }
         m.material.opacity = 1; m.material.emissive.setHex(0); continue;
       }
       if (id.startsWith('05_seat_upper/manikin/')) continue;
@@ -145,7 +148,7 @@ export async function initIngress(ctx) {
       applyScene(yaw, slide, tilt, true);
       const mid = staticId(), it = byId.get(mid);
       items.filter(i => i.part.category === 'manikin').forEach(i => { i.mesh.visible = false; });
-      if (it && it.loaded) { it.mesh.visible = true; it.mesh.matrixAutoUpdate = false; it.mesh.matrix.copy(rotAbout(yaw, data.seat_pivot_mm[0], data.seat_pivot_mm[1]).premultiply(tmp.makeTranslation(slide, 0, 0))); it.mesh.material.opacity = 0.95; }
+      if (it && it.loaded) { it.mesh.visible = true; it.mesh.matrixAutoUpdate = false; it.mesh.matrix.copy(rotAbout(yaw, data.seat_pivot_mm[0], data.seat_pivot_mm[1]).premultiply(tmp.makeTranslation(ingShift[0] + slide, ingShift[1], ingShift[2]))); it.mesh.material.opacity = 0.95; }
       const e = data.seated.find(s => s.code === code && s.row === 2 && Math.round(s.tilt) === tilt);
       $('ingStage').textContent = `정지 착석 · ${code} · 틸트 ${tilt}° (고정밀 시트 등받이 회전)`;
       if (e) {
@@ -170,7 +173,7 @@ export async function initIngress(ctx) {
     $('ingYawV').textContent = Math.round(yaw) + '°';
     applyScene(yaw, slide, 0, false);
     items.filter(i => i.part.category === 'manikin').forEach(i => { i.mesh.visible = false; });
-    const d0 = decomposed(k0), d1 = decomposed(k1), extra = rotAbout(yaw - yawKf, data.seat_pivot_mm[0], data.seat_pivot_mm[1]).premultiply(tmp.makeTranslation(slide, 0, 0));
+    const d0 = decomposed(k0), d1 = decomposed(k1), extra = rotAbout(yaw - yawKf, data.seat_pivot_mm[0], data.seat_pivot_mm[1]).premultiply(tmp.makeTranslation(ingShift[0] + slide, ingShift[1], ingShift[2]));
     const hot = new Set(Object.entries(near.clearance).filter(([n2, v]) => n2 !== 'seat' && v.mm < 0).map(([, v]) => v.part));
     for (const [nm, m] of Object.entries(segMesh)) {
       const A = d0[nm], B = d1[nm]; if (!A) continue;
@@ -187,7 +190,7 @@ export async function initIngress(ctx) {
     rows.sort((x, y) => (x.mm ?? 1e9) - (y.mm ?? 1e9));
     const idx = Math.round(tPos);
     $('ingStage').textContent = `${tr.id} · 키프레임 ${near.t + 1}/${n} · ${STAGE_KO[near.stage] || near.stage}`;
-    table(rows, '간격 수치는 가장 가까운 키프레임의 계산값입니다(직접 조절·슬라이드 중에는 갱신되지 않음). 음수 = 간섭, 빨간 구 = 간섭 지점. 공칭 형상 검토이며 실제 승인 아님.');
+    table(rows, `간격 수치는 가장 가까운 키프레임의 05 계산값(05 계산 당시 배치 기준 — 현재 시트는 Δ ${ingShift.map(v => v.toFixed(1)).join(', ')} mm 이동, 재계산 대기)입니다. 음수 = 간섭, 빨간 구 = 간섭 지점. 공칭 형상 검토이며 실제 승인 아님.`);
     $('ingScrub').value = Math.round(tPos / T * 1000);
   }
   let last = performance.now();

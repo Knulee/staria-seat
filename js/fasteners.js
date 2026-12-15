@@ -45,6 +45,8 @@ export async function initFasteners(ctx) {
         const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
         if (bs.tilts) g.rotation.y = bs.tilts[idx] * Math.PI / 180;
         const hg = new THREE.Group(); hg.position.z = bs.inner_dz || 0; g.add(hg);
+        const gsp = geo(F.spacer);   // 스페이서 칼라(차량 링너트와 브래킷 탭 사이)
+        if (gsp) { const sm = new THREE.Mesh(gsp, mats.washer); sm.position.z = -zext(gsp).max.z; g.add(sm); }
         const zb = (bs.stack_bottom_z ?? 0) - at[2];
         const add = (geom, mat, z, flip) => { const m = new THREE.Mesh(geom, mat); if (flip) m.rotation.x = Math.PI; m.position.z = z; hg.add(m); return m; };
         if (gw) add(gw, mats.washer, 0);

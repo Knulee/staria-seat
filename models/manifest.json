@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T02:33:20",
+  "generated": "2026-12-16T02:45:26",
   "unit": "mm",
   "parts": [
     {
@@ -43,24 +43,24 @@
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        1469.27,
+        1469.59,
         250.0,
-        14.57
+        14.89
       ],
       "bbox_max": [
-        1875.73,
+        1875.41,
         659.0,
-        37.85
+        37.53
       ],
       "size": [
-        406.46,
-        409.0,
-        23.28
+        405.82,
+        408.99,
+        22.64
       ],
-      "triangles": 2560,
-      "size_bytes": 128084,
+      "triangles": 6048,
+      "size_bytes": 302484,
       "glb": "glb/06_bracket/RevG6/T6/B02L_collars.glb",
-      "glb_size": 9748
+      "glb_size": 21220
     },
     {
       "id": "06_bracket/RevG6/T6/B02R",
@@ -103,24 +103,24 @@
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        1467.27,
+        1467.59,
         -662.0,
-        12.57
+        12.89
       ],
       "bbox_max": [
-        1875.73,
+        1875.41,
         -253.0,
-        39.85
+        39.53
       ],
       "size": [
-        408.46,
-        409.0,
-        27.28
+        407.82,
+        408.99,
+        26.64
       ],
-      "triangles": 2560,
-      "size_bytes": 128084,
+      "triangles": 6048,
+      "size_bytes": 302484,
       "glb": "glb/06_bracket/RevG6/T6/B02R_collars.glb",
-      "glb_size": 9716
+      "glb_size": 21220
     },
     {
       "id": "06_bracket/RevG6/T6/B03L",
@@ -163,24 +163,24 @@
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        495.27,
+        495.59,
         250.0,
-        19.57
+        19.89
       ],
       "bbox_max": [
-        904.73,
+        904.41,
         545.0,
-        42.85
+        42.53
       ],
       "size": [
-        409.46,
-        295.0,
-        23.28
+        408.82,
+        294.99,
+        22.64
       ],
-      "triangles": 2560,
-      "size_bytes": 128084,
+      "triangles": 6048,
+      "size_bytes": 302484,
       "glb": "glb/06_bracket/RevG6/T6/B03L_collars.glb",
-      "glb_size": 9800
+      "glb_size": 21132
     },
     {
       "id": "06_bracket/RevG6/T6/B03R",
@@ -223,164 +223,24 @@
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        495.27,
+        495.59,
         -546.0,
-        19.57
+        19.89
       ],
       "bbox_max": [
-        904.73,
+        904.41,
         -252.0,
-        44.85
+        44.53
       ],
       "size": [
-        409.46,
-        294.0,
-        25.28
+        408.82,
+        293.99,
+        24.64
       ],
-      "triangles": 2560,
-      "size_bytes": 128084,
+      "triangles": 6048,
+      "size_bytes": 302484,
       "glb": "glb/06_bracket/RevG6/T6/B03R_collars.glb",
-      "glb_size": 9800
-    },
-    {
-      "id": "06_bracket/RevG6/T6/seat1_lower_trial",
-      "name": "seat1_lower_trial · 6T",
-      "file": "06_bracket/RevG6/T6/seat1_lower_trial.stl",
-      "step": null,
-      "category": "bracket",
-      "hidden": false,
-      "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "variant": "T6",
-      "seat": 1,
-      "bbox_min": [
-        1415.0,
-        261.0,
-        61.5
-      ],
-      "bbox_max": [
-        1725.0,
-        571.0,
-        93.5
-      ],
-      "size": [
-        310.0,
-        310.0,
-        32.0
-      ],
-      "triangles": 2648,
-      "size_bytes": 132484,
-      "layout_shift": [
-        0,
-        0,
-        -16.5
-      ],
-      "glb": "glb/06_bracket/RevG6/T6/seat1_lower_trial.glb",
-      "glb_size": 10252
-    },
-    {
-      "id": "06_bracket/RevG6/T6/seat2_lower_trial",
-      "name": "seat2_lower_trial · 6T",
-      "file": "06_bracket/RevG6/T6/seat2_lower_trial.stl",
-      "step": null,
-      "category": "bracket",
-      "hidden": false,
-      "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "variant": "T6",
-      "seat": 2,
-      "bbox_min": [
-        1415.0,
-        -571.0,
-        63.5
-      ],
-      "bbox_max": [
-        1725.0,
-        -261.0,
-        95.5
-      ],
-      "size": [
-        310.0,
-        310.0,
-        32.0
-      ],
-      "triangles": 2648,
-      "size_bytes": 132484,
-      "layout_shift": [
-        0,
-        0,
-        -16.5
-      ],
-      "glb": "glb/06_bracket/RevG6/T6/seat2_lower_trial.glb",
-      "glb_size": 10236
-    },
-    {
-      "id": "06_bracket/RevG6/T6/seat3_lower_trial",
-      "name": "seat3_lower_trial · 6T",
-      "file": "06_bracket/RevG6/T6/seat3_lower_trial.stl",
-      "step": null,
-      "category": "bracket",
-      "hidden": false,
-      "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "variant": "T6",
-      "seat": 3,
-      "bbox_min": [
-        387.7,
-        37.5,
-        66.5
-      ],
-      "bbox_max": [
-        837.7,
-        466.5,
-        69.5
-      ],
-      "size": [
-        450.0,
-        429.0,
-        3.0
-      ],
-      "triangles": 3896,
-      "size_bytes": 194884,
-      "layout_shift": [
-        0.0,
-        0,
-        -16.5
-      ],
-      "glb": "glb/06_bracket/RevG6/T6/seat3_lower_trial.glb",
-      "glb_size": 12648
-    },
-    {
-      "id": "06_bracket/RevG6/T6/seat4_lower_trial",
-      "name": "seat4_lower_trial · 6T",
-      "file": "06_bracket/RevG6/T6/seat4_lower_trial.stl",
-      "step": null,
-      "category": "bracket",
-      "hidden": false,
-      "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "variant": "T6",
-      "seat": 4,
-      "bbox_min": [
-        387.7,
-        -466.5,
-        68.5
-      ],
-      "bbox_max": [
-        837.7,
-        -37.5,
-        71.5
-      ],
-      "size": [
-        450.0,
-        429.0,
-        3.0
-      ],
-      "triangles": 3896,
-      "size_bytes": 194884,
-      "layout_shift": [
-        0.0,
-        0,
-        -16.5
-      ],
-      "glb": "glb/06_bracket/RevG6/T6/seat4_lower_trial.glb",
-      "glb_size": 12656
+      "glb_size": 21168
     },
     {
       "id": "02_interior/ref_doors/door_inner_ref_L",
@@ -2926,19 +2786,139 @@
       "size_bytes": 1455884,
       "glb": "glb/05_seat_upper/seat_upper_upright.glb",
       "glb_size": 92972
+    },
+    {
+      "id": "05_seat_upper/lower/seat1_lower",
+      "name": "seat1_lower",
+      "file": "05_seat_upper/lower/seat1_lower.stl",
+      "step": null,
+      "category": "seatlow",
+      "hidden": false,
+      "note": null,
+      "variant": null,
+      "seat": 1,
+      "bbox_min": [
+        1376.0,
+        217.0,
+        61.5
+      ],
+      "bbox_max": [
+        1764.0,
+        615.0,
+        93.5
+      ],
+      "size": [
+        388.0,
+        398.0,
+        32.0
+      ],
+      "triangles": 6968,
+      "size_bytes": 348484,
+      "glb": "glb/05_seat_upper/lower/seat1_lower.glb",
+      "glb_size": 23480
+    },
+    {
+      "id": "05_seat_upper/lower/seat2_lower",
+      "name": "seat2_lower",
+      "file": "05_seat_upper/lower/seat2_lower.stl",
+      "step": null,
+      "category": "seatlow",
+      "hidden": false,
+      "note": null,
+      "variant": null,
+      "seat": 2,
+      "bbox_min": [
+        1376.0,
+        -615.0,
+        63.5
+      ],
+      "bbox_max": [
+        1764.0,
+        -217.0,
+        95.5
+      ],
+      "size": [
+        388.0,
+        398.0,
+        32.0
+      ],
+      "triangles": 6968,
+      "size_bytes": 348484,
+      "glb": "glb/05_seat_upper/lower/seat2_lower.glb",
+      "glb_size": 23356
+    },
+    {
+      "id": "05_seat_upper/lower/seat3_lower",
+      "name": "seat3_lower",
+      "file": "05_seat_upper/lower/seat3_lower.stl",
+      "step": null,
+      "category": "seatlow",
+      "hidden": false,
+      "note": null,
+      "variant": null,
+      "seat": 3,
+      "bbox_min": [
+        387.7,
+        37.5,
+        66.5
+      ],
+      "bbox_max": [
+        837.7,
+        494.0,
+        103.5
+      ],
+      "size": [
+        450.0,
+        456.5,
+        37.0
+      ],
+      "triangles": 4724,
+      "size_bytes": 236284,
+      "glb": "glb/05_seat_upper/lower/seat3_lower.glb",
+      "glb_size": 15860
+    },
+    {
+      "id": "05_seat_upper/lower/seat4_lower",
+      "name": "seat4_lower",
+      "file": "05_seat_upper/lower/seat4_lower.stl",
+      "step": null,
+      "category": "seatlow",
+      "hidden": false,
+      "note": null,
+      "variant": null,
+      "seat": 4,
+      "bbox_min": [
+        387.7,
+        -494.0,
+        68.5
+      ],
+      "bbox_max": [
+        837.7,
+        -37.5,
+        105.5
+      ],
+      "size": [
+        450.0,
+        456.5,
+        37.0
+      ],
+      "triangles": 4724,
+      "size_bytes": 236284,
+      "glb": "glb/05_seat_upper/lower/seat4_lower.glb",
+      "glb_size": 15796
     }
   ],
   "drawings": [
     {
       "name": "06_RevG6.pdf",
       "file": "drawings/RevG6/06_RevG6.pdf",
-      "size_bytes": 704582,
+      "size_bytes": 705736,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_RevG6_T6_drawing.pdf",
       "file": "drawings/RevG6/B02L_RevG6_T6_drawing.pdf",
-      "size_bytes": 143981,
+      "size_bytes": 144198,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
@@ -2950,55 +2930,55 @@
     {
       "name": "B02R_RevG6_T6_drawing.pdf",
       "file": "drawings/RevG6/B02R_RevG6_T6_drawing.pdf",
-      "size_bytes": 167979,
+      "size_bytes": 168194,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_RevG6_T6_formed.dxf",
       "file": "drawings/RevG6/B02R_RevG6_T6_formed.dxf",
-      "size_bytes": 1714349,
+      "size_bytes": 1714353,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_RevG6_T6_drawing.pdf",
       "file": "drawings/RevG6/B03L_RevG6_T6_drawing.pdf",
-      "size_bytes": 182280,
+      "size_bytes": 182505,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_RevG6_T6_formed.dxf",
       "file": "drawings/RevG6/B03L_RevG6_T6_formed.dxf",
-      "size_bytes": 2059809,
+      "size_bytes": 2059811,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_RevG6_T6_drawing.pdf",
       "file": "drawings/RevG6/B03R_RevG6_T6_drawing.pdf",
-      "size_bytes": 196295,
+      "size_bytes": 196516,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_RevG6_T6_formed.dxf",
       "file": "drawings/RevG6/B03R_RevG6_T6_formed.dxf",
-      "size_bytes": 2346589,
+      "size_bytes": 2346590,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_RevG6_T6_flat_CUT.dxf",
       "file": "drawings/RevG6/B02L_RevG6_T6_flat_CUT.dxf",
-      "size_bytes": 72958,
+      "size_bytes": 72960,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_RevG6_T6_flat_CUT.dxf",
       "file": "drawings/RevG6/B02R_RevG6_T6_flat_CUT.dxf",
-      "size_bytes": 75446,
+      "size_bytes": 75448,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_RevG6_T6_flat_CUT.dxf",
       "file": "drawings/RevG6/B03L_RevG6_T6_flat_CUT.dxf",
-      "size_bytes": 71954,
+      "size_bytes": 71956,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     },
     {
@@ -3010,7 +2990,7 @@
     {
       "name": "00_RevG6_BOM.pdf",
       "file": "drawings/RevG6/00_RevG6_BOM.pdf",
-      "size_bytes": 56997,
+      "size_bytes": 57273,
       "note": "Rev G6 · 시제작 · 강도 미달 · 탑승·주행 금지"
     }
   ],
@@ -3191,7 +3171,7 @@
           "file": "drawings/RevG6/06_RevG6.pdf",
           "rev": "RevG6",
           "kind": "pdf",
-          "size_bytes": 704582,
+          "size_bytes": 705736,
           "part": "06",
           "variant": "합본",
           "dir": "",
@@ -3202,7 +3182,7 @@
           "file": "drawings/RevG6/B02L_RevG6_T6_drawing.pdf",
           "rev": "RevG6",
           "kind": "pdf",
-          "size_bytes": 143981,
+          "size_bytes": 144198,
           "part": "B02L",
           "variant": "drawing",
           "dir": "",
@@ -3224,7 +3204,7 @@
           "file": "drawings/RevG6/B02R_RevG6_T6_drawing.pdf",
           "rev": "RevG6",
           "kind": "pdf",
-          "size_bytes": 167979,
+          "size_bytes": 168194,
           "part": "B02R",
           "variant": "drawing",
           "dir": "",
@@ -3235,7 +3215,7 @@
           "file": "drawings/RevG6/B02R_RevG6_T6_formed.dxf",
           "rev": "RevG6",
           "kind": "dxf",
-          "size_bytes": 1714349,
+          "size_bytes": 1714353,
           "part": "B02R",
           "variant": "formed",
           "dir": "",
@@ -3246,7 +3226,7 @@
           "file": "drawings/RevG6/B03L_RevG6_T6_drawing.pdf",
           "rev": "RevG6",
           "kind": "pdf",
-          "size_bytes": 182280,
+          "size_bytes": 182505,
           "part": "B03L",
           "variant": "drawing",
           "dir": "",
@@ -3257,7 +3237,7 @@
           "file": "drawings/RevG6/B03L_RevG6_T6_formed.dxf",
           "rev": "RevG6",
           "kind": "dxf",
-          "size_bytes": 2059809,
+          "size_bytes": 2059811,
           "part": "B03L",
           "variant": "formed",
           "dir": "",
@@ -3268,7 +3248,7 @@
           "file": "drawings/RevG6/B03R_RevG6_T6_drawing.pdf",
           "rev": "RevG6",
           "kind": "pdf",
-          "size_bytes": 196295,
+          "size_bytes": 196516,
           "part": "B03R",
           "variant": "drawing",
           "dir": "",
@@ -3279,7 +3259,7 @@
           "file": "drawings/RevG6/B03R_RevG6_T6_formed.dxf",
           "rev": "RevG6",
           "kind": "dxf",
-          "size_bytes": 2346589,
+          "size_bytes": 2346590,
           "part": "B03R",
           "variant": "formed",
           "dir": "",
@@ -3290,7 +3270,7 @@
           "file": "drawings/RevG6/B02L_RevG6_T6_flat_CUT.dxf",
           "rev": "RevG6",
           "kind": "dxf",
-          "size_bytes": 72958,
+          "size_bytes": 72960,
           "part": "B02L",
           "variant": "flat_CUT",
           "dir": "",
@@ -3301,7 +3281,7 @@
           "file": "drawings/RevG6/B02R_RevG6_T6_flat_CUT.dxf",
           "rev": "RevG6",
           "kind": "dxf",
-          "size_bytes": 75446,
+          "size_bytes": 75448,
           "part": "B02R",
           "variant": "flat_CUT",
           "dir": "",
@@ -3312,7 +3292,7 @@
           "file": "drawings/RevG6/B03L_RevG6_T6_flat_CUT.dxf",
           "rev": "RevG6",
           "kind": "dxf",
-          "size_bytes": 71954,
+          "size_bytes": 71956,
           "part": "B03L",
           "variant": "flat_CUT",
           "dir": "",
@@ -3334,7 +3314,7 @@
           "file": "drawings/RevG6/00_RevG6_BOM.pdf",
           "rev": "RevG6",
           "kind": "pdf",
-          "size_bytes": 56997,
+          "size_bytes": 57273,
           "part": "00",
           "variant": "BOM",
           "dir": "",
@@ -3614,38 +3594,45 @@
         {
           "name": "06_RevG6.pdf",
           "file": "g5/06_RevG6.pdf",
-          "size_bytes": 704582,
+          "size_bytes": 705736,
           "note": "합본 PDF"
+        },
+        {
+          "name": "06_RevG6_final.zip",
+          "file": "g5/06_RevG6_final.zip",
+          "size_bytes": 1464673,
+          "note": "도면 묶음(전체 zip, 최신 리비전만)"
         }
       ],
       "primary": [
-        "06_RevG6.pdf"
+        "06_RevG6.pdf",
+        "06_RevG6_final.zip"
       ]
     }
   ],
   "seat_layout": {
-    "version": "05 확정 배치(G4 전 임시)",
-    "note": "2열 회전축 좌(1570,+416)·우(1570,-416), 결합면 Z 77/79 · 3열 중립 좌(612.7,+313)·우(612.7,-313), Z 87/89. 브라켓·하부는 G4 전까지 G1 위치 그대로.",
+    "version": "06 RevG6 web/manifest.json 의 pivot_mm",
+    "note": "시트 그룹(상부+하부)은 06 확정 결합 중심을 따른다.",
     "seats": {
       "1": {
-        "x": 1570,
-        "y": 416,
-        "plane": 77
+        "x": 1570.0,
+        "y": 416.0,
+        "plane": 93.5
       },
       "2": {
-        "x": 1570,
-        "y": -416,
-        "plane": 79
+        "x": 1570.0,
+        "y": -416.0,
+        "plane": 95.5
       },
       "3": {
         "x": 612.7,
-        "y": 313,
-        "plane": 87
+        "y": 313.0,
+        "plane": 103.5
       },
       "4": {
         "x": 612.7,
-        "y": -313,
-        "plane": 89
+        "y": -313.0,
+        "plane": 105.5
       }
     },
     "swivel_env_radius_05": 397.8
@@ -3659,24 +3646,24 @@
     "places": {
       "T6": {
         "1": [
-          1570,
-          416,
-          -3
+          1570.0,
+          416.0,
+          13.5
         ],
         "2": [
-          1570,
-          -416,
-          -1
+          1570.0,
+          -416.0,
+          15.5
         ],
         "3": [
           612.7,
-          313,
-          7
+          313.0,
+          23.5
         ],
         "4": [
           612.7,
-          -313,
-          9
+          -313.0,
+          25.5
         ]
       }
     },
@@ -3684,6 +3671,6 @@
     "scale": 1000,
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
-  "initial_bytes": 2904816,
-  "glb_total_bytes": 3944452
+  "initial_bytes": 2937516,
+  "glb_total_bytes": 4022828
 }

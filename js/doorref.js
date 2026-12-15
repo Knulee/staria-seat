@@ -63,7 +63,7 @@ export async function initDoorRef(ctx) {
     line.clear(); const E = envInfo(); let html = '';
     if (!E) { $('doorRes').innerHTML = '고정밀 시트 불러오는 중… 잠시 후 다시 계산'; return; }
     html += `<div><b>2열 사이 틈</b> ${E.gap.toFixed(1)} mm <span class="dim">(좌석 안쪽 끝 ↔ 반대편 안쪽 끝, 정적 형상)</span></div>`;
-    if (lay) html += `<div class="dim">05 확정 배치: 2열 축 (${lay['1'].x}, ±${lay['1'].y}) · 3열 (${lay['3'].x}, ±${lay['3'].y}) · 브라켓은 G4 전 G1 위치</div>`;
+    if (lay) html += `<div class="dim">시트 배치(${ctx.man.seat_layout.version || '확정'}): 2열 축 (${lay['1'].x}, ±${lay['1'].y}) · 3열 (${lay['3'].x}, ±${lay['3'].y})</div>`;
     for (const side of ['L', 'R']) {
       const it = doors[side]; if (!it || !it.loaded || !$('doorOn').checked) continue;
       const sp = side === 'L' ? E.L : E.R, sg = side === 'L' ? 1 : -1;

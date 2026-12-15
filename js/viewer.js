@@ -68,7 +68,7 @@ const T0 = performance.now();
 window.__loadStats = { firstMeshMs: null, defaultDoneMs: null, bytes: 0, parts: 0 };
 
 function groupFor(p) {
-  if (p.seat == null || !['seat', 'bracket'].includes(p.category)) return world;
+  if (p.seat == null || !['seat', 'bracket', 'seatlow'].includes(p.category)) return world;
   const k = p.seat;
   if (!seatGroups.has(k)) { const g = new THREE.Group(); g.userData.baseX = 0; world.add(g); seatGroups.set(k, g); }
   return seatGroups.get(k);
