@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:50:25",
+  "generated": "2026-12-16T01:56:32",
   "unit": "mm",
   "parts": [
     {
@@ -549,6 +549,36 @@
       "glb_size": 4940
     },
     {
+      "id": "09_fasteners/FW_M8",
+      "name": "FW_M8",
+      "file": "09_fasteners/FW_M8.stl",
+      "step": "09_fasteners/FW_M8.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -8.0,
+        -8.0,
+        0.0
+      ],
+      "bbox_max": [
+        8.0,
+        8.0,
+        1.6
+      ],
+      "size": [
+        16.0,
+        16.0,
+        1.6
+      ],
+      "triangles": 1008,
+      "size_bytes": 50484,
+      "glb": "glb/09_fasteners/FW_M8.glb",
+      "glb_size": 4936
+    },
+    {
       "id": "09_fasteners/HB_M10x1.25x30",
       "name": "HB_M10x1.25x30",
       "file": "09_fasteners/HB_M10x1.25x30.stl",
@@ -607,6 +637,36 @@
       "size_bytes": 322784,
       "glb": "glb/09_fasteners/HB_M10x1.25x35.glb",
       "glb_size": 21940
+    },
+    {
+      "id": "09_fasteners/HB_M10x1.5x30",
+      "name": "HB_M10x1.5x30",
+      "file": "09_fasteners/HB_M10x1.5x30.stl",
+      "step": "09_fasteners/HB_M10x1.5x30.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -9.81,
+        -8.5,
+        -30.0
+      ],
+      "bbox_max": [
+        9.81,
+        8.5,
+        6.4
+      ],
+      "size": [
+        19.63,
+        17.0,
+        36.4
+      ],
+      "triangles": 6454,
+      "size_bytes": 322784,
+      "glb": "glb/09_fasteners/HB_M10x1.5x30.glb",
+      "glb_size": 21952
     },
     {
       "id": "09_fasteners/HB_M12x1.75x30",
@@ -697,6 +757,36 @@
       "size_bytes": 463184,
       "glb": "glb/09_fasteners/HB_M6x1.0x20.glb",
       "glb_size": 30440
+    },
+    {
+      "id": "09_fasteners/HB_M8x1.25x25",
+      "name": "HB_M8x1.25x25",
+      "file": "09_fasteners/HB_M8x1.25x25.stl",
+      "step": "09_fasteners/HB_M8x1.25x25.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -7.51,
+        -6.5,
+        -25.0
+      ],
+      "bbox_max": [
+        7.51,
+        6.5,
+        5.3
+      ],
+      "size": [
+        15.01,
+        13.0,
+        30.3
+      ],
+      "triangles": 6480,
+      "size_bytes": 324084,
+      "glb": "glb/09_fasteners/HB_M8x1.25x25.glb",
+      "glb_size": 22100
     },
     {
       "id": "09_fasteners/HN_M12x1.75",
@@ -819,6 +909,36 @@
       "glb_size": 4976
     },
     {
+      "id": "09_fasteners/NY_M10x1.5",
+      "name": "NY_M10x1.5",
+      "file": "09_fasteners/NY_M10x1.5.stl",
+      "step": "09_fasteners/NY_M10x1.5.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -9.81,
+        -8.5,
+        0.0
+      ],
+      "bbox_max": [
+        9.81,
+        8.5,
+        11.0
+      ],
+      "size": [
+        19.63,
+        17.0,
+        11.0
+      ],
+      "triangles": 4568,
+      "size_bytes": 228484,
+      "glb": "glb/09_fasteners/NY_M10x1.5.glb",
+      "glb_size": 16236
+    },
+    {
       "id": "09_fasteners/NY_M12x1.75",
       "name": "NY_M12x1.75",
       "file": "09_fasteners/NY_M12x1.75.stl",
@@ -847,6 +967,36 @@
       "size_bytes": 220884,
       "glb": "glb/09_fasteners/NY_M12x1.75.glb",
       "glb_size": 15472
+    },
+    {
+      "id": "09_fasteners/NY_M8x1.25",
+      "name": "NY_M8x1.25",
+      "file": "09_fasteners/NY_M8x1.25.stl",
+      "step": "09_fasteners/NY_M8x1.25.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -7.51,
+        -6.5,
+        0.0
+      ],
+      "bbox_max": [
+        7.51,
+        6.5,
+        8.0
+      ],
+      "size": [
+        15.01,
+        13.0,
+        8.0
+      ],
+      "triangles": 6272,
+      "size_bytes": 313684,
+      "glb": "glb/09_fasteners/NY_M8x1.25.glb",
+      "glb_size": 21696
     },
     {
       "id": "09_fasteners/SW_M12",
@@ -2997,5 +3147,5 @@
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
   "initial_bytes": 3361812,
-  "glb_total_bytes": 4770468
+  "glb_total_bytes": 4857388
 }
