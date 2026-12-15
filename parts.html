@@ -29,7 +29,7 @@ const root = document.getElementById('list');
 for (const c of Object.keys(CAT)) {
   const ps = groups[c]; if (!ps) continue;
   const h = document.createElement('h2'); h.textContent = `${CAT[c].name} (${ps.length})`; root.appendChild(h);
-  if (c === 'bracket') { const wb = document.createElement('div'); wb.className = 'warn-b'; wb.textContent = m.warning || '⚠ Rev G6 시제작 — 강도 미달, 탑승·주행 금지'; root.appendChild(wb); }
+  if (c === 'bracket') { const wb = document.createElement('div'); wb.className = 'warn-b'; wb.textContent = m.warning || '⚠ Rev G6.1 시제작 — 강도 미달, 탑승·주행 금지'; root.appendChild(wb); }
   const t = document.createElement('table');
   t.innerHTML = '<thead><tr><th>이름</th><th>치수 X×Y×Z (mm)</th><th>삼각형</th><th>다운로드</th></tr></thead>';
   const tb = document.createElement('tbody');

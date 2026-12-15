@@ -3,6 +3,7 @@ import * as THREE from 'three';
 import { fmt } from './common.js';
 
 const $ = (id) => document.getElementById(id);
+const esc2 = (s) => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
 const SEG_KO = { head: '머리', neck: '목', torso: '몸통', pelvis: '골반', thighL: '왼 허벅지', thighR: '오른 허벅지', shinL: '왼 정강이', shinR: '오른 정강이', kneeL: '왼 무릎', kneeR: '오른 무릎', footL: '왼발', footR: '오른발', upperArmL: '왼 위팔', upperArmR: '오른 위팔', forearmL: '왼 아래팔', forearmR: '오른 아래팔' };
 const CLR_KO = { fixtures: '내장 손잡이·스위치', roof: '천장', header: '상부 보', B: 'B필러', C: 'C필러', front: '1열', opening: '문 개구부', seat: '시트(착석 접촉은 정상)' };
@@ -70,6 +71,8 @@ export async function initIngress(ctx) {
         const sel = $('ingSize'); sel.innerHTML = Object.keys(data.sizes).map(k => `<option>${k}</option>`).join('');
         sel.value = 'M95'; built = true;
         $('ingNote').textContent = data.note;
+        const sr = man.seat_ref;
+        if (sr) $('ingNote').innerHTML = `${esc2(data.note)}<br><b>${esc2(sr.source)} (${esc2(sr.posture)})</b>: 2열 머리 위 간격 좌 <b>${sr.row2_headroom.L > 0 ? '+' : ''}${sr.row2_headroom.L}</b> / 우 <b>${sr.row2_headroom.R > 0 ? '+' : ''}${sr.row2_headroom.R}</b> mm · 3열 최후방 좌 <b>+${sr.row3_rearmost.L}</b> / 우 <b>+${sr.row3_rearmost.R}</b> mm <span class="dim">(${esc2(sr.unit)})</span>`;
       }
       await loadHifiBase();
       const stepIds = seq.steps.flatMap(s => s.parts.map(p => p.id)).filter(i => !i.includes('wire_'));
@@ -149,12 +152,14 @@ export async function initIngress(ctx) {
       const mid = staticId(), it = byId.get(mid);
       items.filter(i => i.part.category === 'manikin').forEach(i => { i.mesh.visible = false; });
       if (it && it.loaded) { it.mesh.visible = true; it.mesh.matrixAutoUpdate = false; it.mesh.matrix.copy(rotAbout(yaw, data.seat_pivot_mm[0], data.seat_pivot_mm[1]).premultiply(tmp.makeTranslation(ingShift[0] + slide, ingShift[1], ingShift[2]))); it.mesh.material.opacity = 0.95; }
-      const e = data.seated.find(s => s.code === code && s.row === 2 && Math.round(s.tilt) === tilt);
+      let e = data.seated.find(s => s.code === code && s.row === 2 && Math.round(s.tilt) === tilt);
+      const refSr = man.seat_ref;
+      if (e && refSr && code === 'M180' && tilt === 0) e = { ...e, headroom: refSr.row2_headroom.R, note_ref: true };   // 05 G6.1 확정 기준(2열 우)
       $('ingStage').textContent = `정지 착석 · ${code} · 틸트 ${tilt}° (고정밀 시트 등받이 회전)`;
       if (e) {
         const fg = e.fixture_gap;
         table([
-          { name: '머리 위 간격 (천장)', mm: e.headroom, cls: cls(e.headroom), note: e.headroom < 0 ? '간섭' : '' },
+          { name: '머리 위 간격 (천장)', mm: e.headroom, cls: cls(e.headroom), note: e.note_ref ? '05 G6.1 기준값 (180cm 직립, 2열 우)' : (e.headroom < 0 ? '간섭' : '') },
           { name: '머리-내장 손잡이', mm: fg && fg.mm, cls: cls(fg && fg.mm), note: fg ? `${SEG_KO[fg.part] || fg.part} · ${fg.id}` : '' },
           { name: '머리 위 격자(보)', mm: e.overhead_grid, cls: cls(e.overhead_grid) },
           { name: '무릎-1열', mm: e.knee_gap, cls: cls(e.knee_gap) },

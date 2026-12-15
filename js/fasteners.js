@@ -38,21 +38,23 @@ export async function initFasteners(ctx) {
     for (const st of seq.steps) for (const bs of st.bolts) {
       const F = seq.fasteners[bs.fastener]; if (!F) continue;
       const alt = plan === 'B' && F.vehicle && F.alt;
-      const boltId = alt ? F.alt.bolt : F.bolt, boltGeo = geo(boltId); if (!boltGeo) continue;
+      const lensMap = alt ? F.alt.bolt_lens : F.bolt_lens;
+      const boltId = alt ? F.alt.bolt : F.bolt, boltGeoDefault = geo(boltId); if (!boltGeoDefault) continue;
       const gw = geo(F.washer), gn = geo(F.nut), gw2 = geo(F.washer2) || gw;
       const wt = gw ? zext(gw).max.z : 0, wt2 = gw2 ? zext(gw2).max.z : 0;
       bs.at.forEach((at, idx) => {
         const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
         if (bs.tilts) g.rotation.y = bs.tilts[idx] * Math.PI / 180;
         const hg = new THREE.Group(); hg.position.z = bs.inner_dz || 0; g.add(hg);
-        const gsp = geo(F.spacer);   // 스페이서 칼라(차량 링너트와 브래킷 탭 사이)
-        if (gsp) { const sm = new THREE.Mesh(gsp, mats.washer); sm.position.z = -zext(gsp).max.z; g.add(sm); }
+        const blen = bs.bolt_len && bs.bolt_len[idx], boltGeo = (blen && lensMap && geo(lensMap[String(blen)])) || boltGeoDefault;
+        const gsp = geo(F.spacer);   // 스페이서 칼라(차량 링너트와 브래킷 탭 사이): 칼라 T6/T10
+        if (gsp) { const sc = ((bs.spacer_t && bs.spacer_t[idx]) || zext(gsp).max.z) / zext(gsp).max.z, sm = new THREE.Mesh(gsp, mats.washer); sm.scale.z = sc; sm.position.z = -zext(gsp).max.z * sc; g.add(sm); }
         const zb = (bs.stack_bottom_z ?? 0) - at[2];
         const add = (geom, mat, z, flip) => { const m = new THREE.Mesh(geom, mat); if (flip) m.rotation.x = Math.PI; m.position.z = z; hg.add(m); return m; };
         if (gw) add(gw, mats.washer, 0);
         add(boltGeo, mats.bolt, wt);
         if (gw && gn) { add(gw2, mats.washer, zb - wt2); add(gn, mats.nut, zb - wt2, true); }
-        const info = { key: bs.fastener, seat: bs.seat, count: bs.at.length, alt: !!alt, short: alt ? F.alt.short : F.short };
+        const info = { key: bs.fastener, seat: bs.seat, count: bs.at.length, alt: !!alt, short: (alt ? F.alt.short : F.short).replace(/×\d+(?= )/, blen ? '×' + blen : '$&') + (bs.spacer_t ? ` · 칼라 T${bs.spacer_t[idx]}` : '') };
         g.traverse(o => { o.userData.fx = info; });
         root.add(g); insts.push({ g, info, pos: new THREE.Vector3(at[0], at[1], at[2]) });
       });
@@ -115,7 +117,7 @@ export async function initFasteners(ctx) {
     const bolt = a ? { ...F.bolt_info, label: a.label, desc: a.desc, standard: a.standard, grade: a.grade, finish: a.finish } : F.bolt_info;
     const torque = a ? a.torque : F.torque;
     const parts = F.items.filter(i => !/^(HB|FB)_/.test(i.id)).map(i => `${esc(i.label || i.desc)} ×${i.qty_per}/볼트`).join('<br>');
-    const buyIds = [a ? F.alt.bolt : F.bolt, F.washer, F.nut].filter(Boolean);
+    const buyIds = [a ? F.alt.bolt : F.bolt, F.spacer, F.washer, F.washer2, F.nut].filter(Boolean);
     return `<b>${esc(info.short)}</b>${info.alt ? ' <span class="dim">(B안 대안)</span>' : ''}<br>
       ${esc(bolt.label || '')}<br>${esc(bolt.desc)}<br>강도 <b>${esc(bolt.grade)}</b> · 표준 ${esc(bolt.standard)}<br>표면처리 ${esc(bolt.finish || '—')}<br>
       수량 이 자리 ${info.count}개 · 전체 ${total}개 (${esc(F.label)})<br>체결 토크 <b>${esc(torque)}</b>

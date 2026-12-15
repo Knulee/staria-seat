@@ -57,11 +57,12 @@ export async function initAssembly(ctx) {
             const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
             if (bs.tilts) g.rotation.y = bs.tilts[idx] * Math.PI / 180;   // 링너트 경사(51°)
             const hg = new THREE.Group(); hg.position.z = bs.inner_dz || 0; g.add(hg);
-            const gsp = geo(F.spacer); if (gsp) { const sm = mk(gsp, mWash()); sm.position.z = -zext(gsp).max.z; g.add(sm); }
+            const gsp = geo(F.spacer); if (gsp) { const sc = ((bs.spacer_t && bs.spacer_t[idx]) || zext(gsp).max.z) / zext(gsp).max.z, sm = mk(gsp, mWash()); sm.scale.z = sc; sm.position.z = -zext(gsp).max.z * sc; g.add(sm); }
             const gw = geo(F.washer), gn = geo(F.nut), gw2 = geo(F.washer2) || gw;
             const wt = gw ? zext(gw).max.z : 0, nh = gn ? zext(gn).max.z : 0, wt2 = gw2 ? zext(gw2).max.z : 0;
             const washer = gw ? mk(gw, mWash()) : null;
-            const bolt = new THREE.Group(); bolt.add(mk(geo(F.bolt), mBolt())); bolt.userData.baseZ = wt;
+            const blen = bs.bolt_len && bs.bolt_len[idx], bg = (blen && F.bolt_lens && geo(F.bolt_lens[String(blen)])) || geo(F.bolt);
+            const bolt = new THREE.Group(); bolt.add(mk(bg, mBolt())); bolt.userData.baseZ = wt;
             const zb = (bs.stack_bottom_z ?? 0) - at[2];
             const washer2 = gw2 && gn ? mk(gw2, mWash()) : null;
             let nut = null;
