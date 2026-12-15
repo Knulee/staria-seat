@@ -2,6 +2,8 @@ import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { STLLoader } from 'three/addons/loaders/STLLoader.js';
 import { loadManifest, CAT, fmt, banner } from './common.js';
+import { initAssembly } from './assembly.js';
+const frameHooks = [];
 
 const $ = (id) => document.getElementById(id);
 const view = $('view');
@@ -172,5 +174,6 @@ renderer.domElement.addEventListener('pointerup', e => {
   }
 });
 
-(function loop() { requestAnimationFrame(loop); controls.update(); renderer.render(scene, camera); })();
+(function loop(now) { requestAnimationFrame(loop); frameHooks.forEach(f => f(now || performance.now())); controls.update(); renderer.render(scene, camera); })();
+initAssembly({ scene, camera, controls, items, seatGroups, man, frameHooks }).catch(e => console.error('assembly', e));
 window.__viewer = { scene, camera, controls, items, seatGroups, THREE };

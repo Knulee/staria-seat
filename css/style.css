@@ -84,3 +84,17 @@ table.ch-t { display:table; width:auto; font-size:12px; margin:4px 0; } table.ch
 .field { background:var(--warn-bg); color:var(--warn-fg); border:2px solid #d9822b; border-radius:8px; padding:12px 14px; margin:0 0 14px; font-size:15px; }
 .field .dim { color:inherit; opacity:.85; }
 #notice a { color:inherit; }
+
+/* 조립 순서 시뮬레이션 */
+#asmDock { position:absolute; left:10px; right:10px; bottom:64px; background:var(--hud); border:1px solid var(--line); border-radius:8px; padding:8px 12px; font-size:13px; }
+#asmDock .asm-text { margin-bottom:6px; max-height:7.5em; overflow:auto; }
+#asmDesc, #asmSpec { color:var(--dim); font-size:12px; margin-top:2px; }
+#asmSpec { color:var(--fg); }
+.asm-ctl { display:flex; align-items:center; gap:8px; }
+.asm-ctl input[type=range] { flex:1; min-width:0; }
+.asm-ctl button { padding:4px 10px; }
+#asmList { margin:8px 0; padding-left:22px; }
+#asmList li { cursor:pointer; padding:3px 0; }
+#asmList li.cur { color:var(--acc); font-weight:700; }
+#chatBtn { bottom:16px; }
+@media (max-width: 760px) { #asmDock { left:6px; right:6px; bottom:6px; padding:6px 8px; } #asmDock .asm-text { max-height:5.5em; } }
