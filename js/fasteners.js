@@ -15,7 +15,7 @@ export async function initFasteners(ctx) {
 
   const root = new THREE.Group(); root.renderOrder = 5; scene.add(root);
   const leaders = new THREE.Group(); scene.add(leaders);
-  let plan = 'A', hot = true, showLabels = false, showFx = true, built = false;
+  let plan = 'A', hot = false, showLabels = false, showFx = true, built = false;
   const mats = {
     bolt: new THREE.MeshStandardMaterial({ color: 0x9aa3ad, metalness: 0.6, roughness: 0.4, flatShading: true }),
     washer: new THREE.MeshStandardMaterial({ color: 0xcfd3d8, metalness: 0.6, roughness: 0.35, flatShading: true }),
@@ -25,9 +25,9 @@ export async function initFasteners(ctx) {
   function restyle() {
     for (const k of Object.keys(mats)) {
       const m = mats[k]; m.color.setHex(hot ? hotCol[k] : { bolt: 0x9aa3ad, washer: 0xcfd3d8, nut: 0xc9b25a }[k]);
-      m.emissive.setHex(hot ? new THREE.Color(hotCol[k]).multiplyScalar(0.35).getHex() : 0); m.depthTest = !hot;
+      m.emissive.setHex(hot ? new THREE.Color(hotCol[k]).multiplyScalar(0.35).getHex() : 0); m.depthTest = true;
     }
-    root.children.forEach(g => g.scale.setScalar(hot ? 2.6 : 1));
+    root.children.forEach(g => g.scale.set(hot ? 1.6 : 1, hot ? 1.6 : 1, 1));   // 강조 시 굵기만 키움(길이 방향 Z 는 1 — 키우면 볼트 머리가 시트 위로 떠 보임)
     root.traverse(o => { if (o.isMesh) o.renderOrder = hot ? 20 : 0; });
   }
 
@@ -74,7 +74,7 @@ export async function initFasteners(ctx) {
   const sec = document.createElement('details'); sec.open = true; sec.id = 'fxSec';
   sec.innerHTML = `<summary>🔩 체결부품 (볼트·와셔·너트)</summary><div>
     <label><input type="checkbox" id="fxShow" checked> 체결부품 표시 (실제 체결 위치)</label>
-    <label><input type="checkbox" id="fxHot" checked> 체결부품 강조 (색·크기 ×2.6, 부품을 투과해 보임)</label>
+    <label><input type="checkbox" id="fxHot"> 체결부품 강조 (색·굵기 ×1.6, 제자리 표시)</label>
     <label><input type="checkbox" id="fxLab"> 3D 라벨·리더선 (규격·강도)</label>
     <div class="row"><span class="dim" style="width:48px">차량쪽</span><select id="fxPlan"><option value="A">A안 M10×1.25 (추정)</option><option value="B">B안 M12×1.25 (대안)</option></select></div>
     <p class="dim">볼트에 마우스를 올리거나 탭하면 규격·강도·표준·토크·구매 링크가 나옵니다. <b>차량 쪽 M10 은 추정(대안 M12)</b>이며 실물 확인이 필요합니다. 볼트 머리·너트 강도 각인(10.9 등)은 09 모델입니다.</p>
