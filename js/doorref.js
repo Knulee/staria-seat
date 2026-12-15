@@ -15,14 +15,18 @@ export async function initDoorRef(ctx) {
   document.getElementById('side').prepend(sec);
   const line = new THREE.Group(); scene.add(line);
   const geoms = (it) => { const out = []; it.mesh.updateWorldMatrix(true, true); it.mesh.traverse(o => { if (o.isMesh && o.geometry && o.geometry.attributes.position && o.visible !== false && !(o.parent === it.mesh && it.hifi && o !== it.lite && false)) out.push(o); }); return out; };
-  function seatPts(side) {
-    const sgn = side === 'L' ? 1 : -1, pts = [];
+  const lay = ctx.man.seat_layout && ctx.man.seat_layout.seats, lay5 = ctx.man.seat_layout && ctx.man.seat_layout.swivel_env_radius_05;
+  function seatPts(side) {   // 시트 상부(고정밀 GLB 우선, 없으면 경량 STL) 꼭짓점 — 브라켓·하부는 G4 전 위치라 제외
+    const pts = [], v = new THREE.Vector3(), want = side === 'L' ? 1 : 2;
     for (const it of items) {
-      const sn = it.part.seat; if (sn !== (side === 'L' ? 1 : 2) || it.part.hidden || !it.loaded || !['seat', 'bracket'].includes(it.cat)) continue;
-      const m = it.lite || it.mesh; if (!m.geometry || !m.geometry.attributes.position) continue;
-      m.updateWorldMatrix(true, false);
-      const pa = m.geometry.attributes.position, step = Math.max(1, Math.floor(pa.count / 3000)), v = new THREE.Vector3();
-      for (let i = 0; i < pa.count; i += step) { v.fromBufferAttribute(pa, i).applyMatrix4(m.matrixWorld); pts.push(v.clone()); }
+      if (it.part.seat !== want || it.part.category !== 'seat' || it.part.hidden || !it.loaded) continue;
+      const metas = [];
+      if (it.hifi) { it.hifi.updateWorldMatrix(true, true); it.hifi.traverse(o => { if (o.isMesh && o.geometry.attributes.position) metas.push(o); }); }
+      else if (it.lite) { it.lite.updateWorldMatrix(true, false); metas.push(it.lite); }
+      for (const m of metas) {
+        const pa = m.geometry.attributes.position, st = Math.max(1, Math.floor(pa.count / 60));
+        for (let i = 0; i < pa.count; i += st) { v.fromBufferAttribute(pa, i).applyMatrix4(m.matrixWorld); pts.push(v.clone()); }
+      }
     }
     return pts;
   }
@@ -39,35 +43,46 @@ export async function initDoorRef(ctx) {
       while (stack.length) {
         const [a, b, c] = stack.pop();
         const m = Math.max(a.distanceTo(b), b.distanceTo(c), c.distanceTo(a));
-        if (m <= 25 || out.length > 60000) { out.push(a, b, c, a.clone().add(b).add(c).multiplyScalar(1 / 3)); continue; }
+        if (m <= 40 || out.length > 12000) { out.push(a, b, c, a.clone().add(b).add(c).multiplyScalar(1 / 3)); continue; }
         const ab = a.clone().add(b).multiplyScalar(0.5), bc = b.clone().add(c).multiplyScalar(0.5), ca = c.clone().add(a).multiplyScalar(0.5);
         stack.push([a, ab, ca], [ab, b, bc], [ca, bc, c], [ab, bc, ca]);
       }
     }
     return out;
   }
+  function envInfo() {
+    const L = seatPts('L'), R = seatPts('R'); if (!L.length || !R.length) return null;
+    let lMinY = 1e9, rMaxY = -1e9, lOut = -1e9, rOut = -1e9, envL = 0, envR = 0;
+    const ax = (n) => lay && lay[n] ? lay[n] : null, aL = ax('1'), aR = ax('2');
+    for (const p of L) { lMinY = Math.min(lMinY, p.y); lOut = Math.max(lOut, p.y); if (aL) envL = Math.max(envL, Math.hypot(p.x - aL.x, p.y - aL.y)); }
+    for (const p of R) { rMaxY = Math.max(rMaxY, p.y); rOut = Math.max(rOut, -p.y); if (aR) envR = Math.max(envR, Math.hypot(p.x - aR.x, p.y - aR.y)); }
+    return { L, R, gap: lMinY - rMaxY, lOut, rOut, envL, envR, aL, aR };
+  }
   function compute() {
-    line.clear(); let html = '';
+    line.clear(); const E = envInfo(); let html = '';
+    if (!E) { $('doorRes').innerHTML = '고정밀 시트 불러오는 중… 잠시 후 다시 계산'; return; }
+    html += `<div><b>2열 사이 틈</b> ${E.gap.toFixed(1)} mm <span class="dim">(좌석 안쪽 끝 ↔ 반대편 안쪽 끝, 정적 형상)</span></div>`;
+    if (lay) html += `<div class="dim">05 확정 배치: 2열 축 (${lay['1'].x}, ±${lay['1'].y}) · 3열 (${lay['3'].x}, ±${lay['3'].y}) · 브라켓은 G4 전 G1 위치</div>`;
     for (const side of ['L', 'R']) {
-      const it = doors[side]; if (!it || !it.loaded) continue;
-      const sp = seatPts(side);
-      if (!sp.length) { html += `<div>2열 ${side === 'L' ? '좌' : '우'}: 시트 데이터 없음</div>`; continue; }
+      const it = doors[side]; if (!it || !it.loaded || !$('doorOn').checked) continue;
+      const sp = side === 'L' ? E.L : E.R, sg = side === 'L' ? 1 : -1;
       const sbox = new THREE.Box3().setFromPoints(sp).expandByScalar(400), dp = doorPts(it, sbox);
       let best = 1e9, a = null, b = null;
       for (const d of dp) for (const s of sp) { const dd = d.distanceToSquared(s); if (dd < best) { best = dd; a = d; b = s; } }
-      const dist = Math.sqrt(best), sg = side === 'L' ? 1 : -1;
-      let seatOut = -1e9, sx0 = 1e9, sx1 = -1e9; for (const p of sp) { seatOut = Math.max(seatOut, p.y * sg); sx0 = Math.min(sx0, p.x); sx1 = Math.max(sx1, p.x); }
-      const near = dp.filter(p => p.x >= sx0 && p.x <= sx1 && p.y * sg > 0);
-      let doorIn = null; for (const p of near) { const yy = p.y * sg; if (doorIn == null || yy < doorIn) doorIn = yy; }
-      const lat = doorIn == null ? null : doorIn - seatOut;
-      (window.__door.last ||= {})[side] = { sx0, sx1, seatOut, doorIn, near: near.length, sp: sp.length, dp: dp.length };
-      const cls = dist < 0.5 ? 'bad' : dist < 40 ? 'warn' : '';
-      html += `<div class="${cls === 'bad' ? 'warn-t' : ''}"><b>2열 ${side === 'L' ? '좌' : '우'} ↔ 도어 ${side}</b>: 최소 거리 <b>${dist.toFixed(1)} mm</b>${lat != null ? ` · 측방(Y) 간극 ${lat.toFixed(1)} mm(전 높이 기준) (시트 바깥 끝 |Y| ${seatOut.toFixed(0)} / 도어 안쪽 |Y| ${doorIn.toFixed(0)})` : ''}${dist < 40 ? ' ⚠ 근접' : ''}</div>`;
+      const dist = Math.sqrt(best);
+      let doorIn = null; for (const p of dp) { const yy = p.y * sg; if (yy > 0 && (doorIn == null || yy < doorIn)) doorIn = yy; }
+      const axis = side === 'L' ? E.aL : E.aR, env = side === 'L' ? E.envL : E.envR, out = side === 'L' ? E.lOut : E.rOut;
+      const rot = doorIn != null && axis ? doorIn - (Math.abs(axis.y) + env) : null;
+      html += `<div class="${(rot != null && rot < 60) || dist < 40 ? 'warn-t' : ''}"><b>2열 ${side === 'L' ? '좌' : '우'} ↔ 도어 ${side}</b>: 정적 최소 거리 <b>${dist.toFixed(1)} mm</b>`
+        + (doorIn != null ? ` · 측방 ${ (doorIn - out).toFixed(1)} mm (시트 끝 |Y| ${out.toFixed(0)} / 도어 안쪽 |Y| ${doorIn.toFixed(0)})` : '')
+        + (rot != null ? `<br>회전 포락 기준 도어 간격 <b>${rot.toFixed(1)} mm</b> <span class="dim">(축 |Y| ${Math.abs(axis.y)} + 최대 반경 ${env.toFixed(1)} mm)</span>` : '')
+        + (rot != null && lay5 ? `<br><span class="dim">05 중립 회전 반경 ${lay5} 기준: ${(doorIn - (Math.abs(axis.y) + lay5)).toFixed(1)} mm</span>` : '')
+        + (rot != null && rot < 60 ? ' ⚠ 근접' : '') + '</div>';
       const g = new THREE.BufferGeometry().setFromPoints([a, b]);
       const ln = new THREE.Line(g, new THREE.LineBasicMaterial({ color: 0xff2020, depthTest: false })); ln.renderOrder = 40; line.add(ln);
       const sp2 = new THREE.Mesh(new THREE.SphereGeometry(14, 10, 8), new THREE.MeshBasicMaterial({ color: 0xff2020, depthTest: false })); sp2.position.copy(a); sp2.renderOrder = 40; line.add(sp2);
     }
-    $('doorRes').innerHTML = html || '계산할 데이터가 없습니다.';
+    $('doorRes').innerHTML = html;
   }
   $('doorOn').onchange = async () => {
     const on = $('doorOn').checked;
@@ -76,8 +91,9 @@ export async function initDoorRef(ctx) {
       await ensure(Object.values(doors).filter(Boolean).map(i => i.part.id));
       for (const it of Object.values(doors)) if (it) { it.want = true; it.mesh.visible = true; if (it.mesh.material) { it.mesh.material.opacity = 0.22; it.mesh.material.depthWrite = false; } }
       $('doorRe').hidden = false; compute();
-    } else { for (const it of Object.values(doors)) if (it) { it.want = false; it.mesh.visible = false; } line.clear(); $('doorRes').textContent = ''; $('doorRe').hidden = true; }
+    } else { for (const it of Object.values(doors)) if (it) { it.want = false; it.mesh.visible = false; } compute(); }
   };
-  $('doorRe').onclick = compute;
+  $('doorRe').hidden = false; $('doorRe').onclick = compute;
+  (async () => { for (let i = 0; i < 100 && !(ctx.man.hifi_seat ? items.some(it => it.hifi) : true); i++) await new Promise(r => setTimeout(r, 300)); await new Promise(r => setTimeout(r, 500)); compute(); })();
   window.__door = { compute, doors };
 }

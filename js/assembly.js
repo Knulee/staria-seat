@@ -216,7 +216,7 @@ export async function initAssembly(ctx) {
         const side = seatSets.L.has(spec.id) ? 'L' : seatSets.R.has(spec.id) ? 'R' : null;
         const rotOn = side && (o.exp ? false : t >= s.s + s.partDur);
         const th = side && (u >= 0) ? theta : 0;
-        it.mesh.matrix.copy(partMatrix(spec, e, centerOf(spec.id), th, side ? seq.rotation.pivots[side] : null));
+        it.mesh.matrix.copy(partMatrix(spec, e, centerOf(spec.id), th, side ? ((spec.id.endsWith('_upper_trial') && seq.rotation.pivots_upper && seq.rotation.pivots_upper[side]) || seq.rotation.pivots[side]) : null));
         const ghost = !shown && o.ghost;
         it.mesh.visible = shown || ghost;
         const xr = s.xray && !o.exp && u >= s.partDur && t < s.e;

@@ -120,7 +120,7 @@ export async function initIngress(ctx) {
       if (placed.has(id) && !id.includes('wire_')) {
         const sp = placed.get(id); m.visible = true; m.matrixAutoUpdate = false;
         m.matrix.makeTranslation(sp.place[0], sp.place[1], sp.place[2]);
-        if (right.has(id)) m.matrix.premultiply(tmp.makeTranslation(shift[0], shift[1], shift[2])).premultiply(rotAbout(yaw, piv[0], piv[1])).premultiply(tmp.makeTranslation(slide, 0, 0));
+        if (right.has(id)) { if (id.endsWith('_upper_trial')) m.matrix.premultiply(tmp.makeTranslation(shift[0], shift[1], shift[2])); m.matrix.premultiply(rotAbout(yaw, piv[0], piv[1])).premultiply(tmp.makeTranslation(slide, 0, 0)); }
         m.material.opacity = 1; m.material.emissive.setHex(0); continue;
       }
       if (id.startsWith('05_seat_upper/manikin/')) continue;
