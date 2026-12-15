@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:29:10",
+  "generated": "2026-12-16T01:50:25",
   "unit": "mm",
   "parts": [
     {
@@ -249,9 +249,9 @@
       "glb_size": 196464
     },
     {
-      "id": "02_interior/ref_doors/door_closed_L",
-      "name": "door_closed_L",
-      "file": "02_interior/ref_doors/door_closed_L.stl",
+      "id": "02_interior/ref_doors/door_inner_ref_L",
+      "name": "door_inner_ref_L",
+      "file": "02_interior/ref_doors/door_inner_ref_L.stl",
       "step": null,
       "category": "doorref",
       "hidden": true,
@@ -259,29 +259,29 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1401.5,
-        858.0,
-        -0.0
+        1233.27,
+        775.0,
+        -50.0
       ],
       "bbox_max": [
-        2468.5,
-        969.0,
-        693.0
+        2293.0,
+        966.0,
+        1176.0
       ],
       "size": [
-        1067.0,
-        111.0,
-        693.0
+        1059.73,
+        191.0,
+        1226.0
       ],
-      "triangles": 7052,
-      "size_bytes": 352684,
-      "glb": "glb/02_interior/ref_doors/door_closed_L.glb",
-      "glb_size": 21704
+      "triangles": 584,
+      "size_bytes": 29284,
+      "glb": "glb/02_interior/ref_doors/door_inner_ref_L.glb",
+      "glb_size": 3484
     },
     {
-      "id": "02_interior/ref_doors/door_closed_R",
-      "name": "door_closed_R",
-      "file": "02_interior/ref_doors/door_closed_R.stl",
+      "id": "02_interior/ref_doors/door_inner_ref_R",
+      "name": "door_inner_ref_R",
+      "file": "02_interior/ref_doors/door_inner_ref_R.stl",
       "step": null,
       "category": "doorref",
       "hidden": true,
@@ -289,24 +289,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1401.5,
-        -969.0,
-        -0.0
+        1233.27,
+        -966.0,
+        -50.0
       ],
       "bbox_max": [
-        2468.5,
-        -858.0,
-        693.0
+        2293.0,
+        -775.0,
+        1176.0
       ],
       "size": [
-        1067.0,
-        111.0,
-        693.0
+        1059.73,
+        191.0,
+        1226.0
       ],
-      "triangles": 7052,
-      "size_bytes": 352684,
-      "glb": "glb/02_interior/ref_doors/door_closed_R.glb",
-      "glb_size": 21628
+      "triangles": 584,
+      "size_bytes": 29284,
+      "glb": "glb/02_interior/ref_doors/door_inner_ref_R.glb",
+      "glb_size": 3480
     },
     {
       "id": "09_fasteners/FB_M10x1.25x25",
@@ -943,6 +943,66 @@
       "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
       "glb": "glb/03_rails/rail_fixed_used.glb",
       "glb_size": 754220
+    },
+    {
+      "id": "02_interior/door_inner_ref_L",
+      "name": "door_inner_ref_L",
+      "file": "02_interior/door_inner_ref_L.stl",
+      "step": "02_interior/door_inner_ref_L.step",
+      "category": "interior",
+      "hidden": false,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1233.27,
+        775.0,
+        -50.0
+      ],
+      "bbox_max": [
+        2293.0,
+        966.0,
+        1176.0
+      ],
+      "size": [
+        1059.73,
+        191.0,
+        1226.0
+      ],
+      "triangles": 584,
+      "size_bytes": 29284,
+      "glb": "glb/02_interior/door_inner_ref_L.glb",
+      "glb_size": 3484
+    },
+    {
+      "id": "02_interior/door_inner_ref_R",
+      "name": "door_inner_ref_R",
+      "file": "02_interior/door_inner_ref_R.stl",
+      "step": "02_interior/door_inner_ref_R.step",
+      "category": "interior",
+      "hidden": false,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1233.27,
+        -966.0,
+        -50.0
+      ],
+      "bbox_max": [
+        2293.0,
+        -775.0,
+        1176.0
+      ],
+      "size": [
+        1059.73,
+        191.0,
+        1226.0
+      ],
+      "triangles": 584,
+      "size_bytes": 29284,
+      "glb": "glb/02_interior/door_inner_ref_R.glb",
+      "glb_size": 3480
     },
     {
       "id": "02_interior/interior_carpet",
@@ -2635,6 +2695,44 @@
     }
   ],
   "warning": "⚠ 절곡 불가 확인 — Rev G3(직선 독립 탭·고강도 햇 단면) 작업 중, 참고용",
+  "door_ref": {
+    "source": "02 trace.md §11 (2026-12-16) — 닫힌 슬라이딩도어 안쪽 면 재구성(door_inner_ref_L/R, 검사·참고 전용)",
+    "basis": "05 hifi seat_upper_L/R 상부 전체 삼각형, RevG4 장착면 (1570,+416,77)/(1570,−416,79), 전동 슬라이드 0·직립·발판 수납, 정면 +X",
+    "rows": [
+      {
+        "name": "닫힌 문",
+        "front": [
+          115.4,
+          115.4
+        ],
+        "min360": [
+          25.0,
+          24.8
+        ],
+        "at": [
+          "222°",
+          "138°"
+        ]
+      },
+      {
+        "name": "고정 C필러",
+        "front": [
+          21.9,
+          22.0
+        ],
+        "min360": [
+          17.3,
+          17.4
+        ],
+        "at": [
+          "262.6°",
+          "97.4°"
+        ],
+        "highlight": true
+      }
+    ],
+    "uncertainty": "※ 우측 필러·문 중앙 위치 ±40 mm 불확실(사진 오차: Y 절대좌표 공통 축척 3%·표식 판독·면 보간 10~20 포함) — 도어 Y가 ±40 변하면 우측 회전 여유가 약 −15~65 mm 가 될 수 있음(음수=겹침 가능성 1차 근사). 시트·어댑터 오차 별도."
+  },
   "downloads": [
     {
       "group": "고정밀 시트 (05 Blender)",
@@ -2898,6 +2996,6 @@
     "scale": 1000,
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
-  "initial_bytes": 3354848,
-  "glb_total_bytes": 4799872
+  "initial_bytes": 3361812,
+  "glb_total_bytes": 4770468
 }

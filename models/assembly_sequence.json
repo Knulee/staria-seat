@@ -7,6 +7,8 @@
  "notice": "06 Rev G1(시제작·위치 기록용·탑승·주행 금지)·09 KS 체결부품 기준입니다. 차량 쪽 나사 M10×1.25 는 가정이라 실물 확인이 필요합니다. 가공·장착 보류.",
  "base_parts": [
   "03_rails/rail_fixed_used",
+  "02_interior/door_inner_ref_L",
+  "02_interior/door_inner_ref_R",
   "02_interior/interior_carpet",
   "02_interior/interior_door_header_L",
   "02_interior/interior_door_header_R",

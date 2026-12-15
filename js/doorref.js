@@ -4,17 +4,18 @@ const $ = (id) => document.getElementById(id);
 
 export async function initDoorRef(ctx) {
   const { scene, items, ensure } = ctx;
-  const doors = { L: items.find(i => i.part.id.endsWith('ref_doors/door_closed_L')), R: items.find(i => i.part.id.endsWith('ref_doors/door_closed_R')) };
+  const doors = { L: items.find(i => i.part.id.endsWith('ref_doors/door_inner_ref_L')), R: items.find(i => i.part.id.endsWith('ref_doors/door_inner_ref_R')) };
   if (!doors.L && !doors.R) return;
   const sec = document.createElement('details'); sec.open = true; sec.id = 'doorSec';
   sec.innerHTML = `<summary>🚪 슬라이딩도어 (참고, 반투명)</summary><div>
     <label><input type="checkbox" id="doorOn"> 도어 윤곽 표시 (기본 꺼짐)</label>
     <div id="doorRes" class="dim" style="font-size:12px"></div>
     <button id="doorRe" hidden>다시 계산</button>
-    <p class="dim">사용자 지시로 화면에서 제거된 도어를 판단 근거용으로만 보여 줍니다. 거리는 2열 시트(하부·상부 경량 형상, 틸트·회전 슬라이더 미반영)의 꼭짓점과 도어 꼭짓점 사이 값이며 공칭 형상 검토입니다.</p></div>`;
+    <p class="dim">02 가 필러 기준으로 재구성한 닫힌 도어 안쪽 면(검사·참고 전용)입니다. 도어는 사용자 지시로 기본 화면에서 제외되어 있습니다. 거리는 2열 시트(하부·상부 경량 형상, 틸트·회전 슬라이더 미반영)의 꼭짓점과 도어 꼭짓점 사이 값이며 공칭 형상 검토입니다.</p></div>`;
   document.getElementById('side').prepend(sec);
   const line = new THREE.Group(); scene.add(line);
   const geoms = (it) => { const out = []; it.mesh.updateWorldMatrix(true, true); it.mesh.traverse(o => { if (o.isMesh && o.geometry && o.geometry.attributes.position && o.visible !== false && !(o.parent === it.mesh && it.hifi && o !== it.lite && false)) out.push(o); }); return out; };
+  const dref0 = ctx.man.door_ref && ctx.man.door_ref.rows[0];
   const lay = ctx.man.seat_layout && ctx.man.seat_layout.seats, lay5 = ctx.man.seat_layout && ctx.man.seat_layout.swivel_env_radius_05;
   function seatPts(side) {   // 시트 상부(고정밀 GLB 우선, 없으면 경량 STL) 꼭짓점 — 브라켓·하부는 G4 전 위치라 제외
     const pts = [], v = new THREE.Vector3(), want = side === 'L' ? 1 : 2;
@@ -73,14 +74,16 @@ export async function initDoorRef(ctx) {
       let doorIn = null; for (const p of dp) { const yy = p.y * sg; if (yy > 0 && (doorIn == null || yy < doorIn)) doorIn = yy; }
       const axis = side === 'L' ? E.aL : E.aR, env = side === 'L' ? E.envL : E.envR, out = side === 'L' ? E.lOut : E.rOut;
       const rot = doorIn != null && axis ? doorIn - (Math.abs(axis.y) + env) : null;
-      html += `<div class="${(rot != null && rot < 60) || dist < 40 ? 'warn-t' : ''}"><b>2열 ${side === 'L' ? '좌' : '우'} ↔ 도어 ${side}</b>: 정적 최소 거리 <b>${dist.toFixed(1)} mm</b>`
-        + (doorIn != null ? ` · 측방 ${ (doorIn - out).toFixed(1)} mm (시트 끝 |Y| ${out.toFixed(0)} / 도어 안쪽 |Y| ${doorIn.toFixed(0)})` : '')
-        + (rot != null ? `<br>회전 포락 기준 도어 간격 <b>${rot.toFixed(1)} mm</b> <span class="dim">(축 |Y| ${Math.abs(axis.y)} + 최대 반경 ${env.toFixed(1)} mm)</span>` : '')
-        + (rot != null && lay5 ? `<br><span class="dim">05 중립 회전 반경 ${lay5} 기준: ${(doorIn - (Math.abs(axis.y) + lay5)).toFixed(1)} mm</span>` : '')
-        + (rot != null && rot < 60 ? ' ⚠ 근접' : '') + '</div>';
+      html += `<div><b>2열 ${side === 'L' ? '좌' : '우'} ↔ 도어 ${side}</b>: 화면 계산 정면 최소 거리 <b>${dist.toFixed(1)} mm</b> <span class="dim">(시트 상부 꼭짓점↔도어 면 샘플, 02 값 ${dref0 ? dref0.front[side === 'L' ? 0 : 1] : '—'} mm와 비교)</span></div>`;
       const g = new THREE.BufferGeometry().setFromPoints([a, b]);
       const ln = new THREE.Line(g, new THREE.LineBasicMaterial({ color: 0xff2020, depthTest: false })); ln.renderOrder = 40; line.add(ln);
       const sp2 = new THREE.Mesh(new THREE.SphereGeometry(14, 10, 8), new THREE.MeshBasicMaterial({ color: 0xff2020, depthTest: false })); sp2.position.copy(a); sp2.renderOrder = 40; line.add(sp2);
+    }
+    const dref = ctx.man.door_ref;
+    if (dref) {
+      html += `<div style="margin-top:6px"><b>02 계산값</b> <span class="dim">(trace.md §11, 시트 최종 배치 기준)</span></div><table class="fx-t"><thead><tr><th>상대면</th><th>정면 L/R</th><th>360° 최소 L/R</th></tr></thead><tbody>`
+        + dref.rows.map(r => `<tr class="${r.highlight ? 'warn-row' : ''}"><td>${r.name}</td><td class="num">${r.front[0].toFixed(1)} / ${r.front[1].toFixed(1)}</td><td class="num"><b>${r.min360[0].toFixed(1)} / ${r.min360[1].toFixed(1)}</b> mm<br><span class="dim">(${r.at.join(' / ')})</span></td></tr>`).join('')
+        + `</tbody></table><div class="fx-alt">${dref.uncertainty}</div><div class="dim">${dref.basis}</div>`;
     }
     $('doorRes').innerHTML = html;
   }
