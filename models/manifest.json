@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:37:22",
+  "generated": "2026-12-16T00:00:31",
   "unit": "mm",
   "parts": [
     {
@@ -2092,24 +2092,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1600.25,
+        1661.75,
         -651.0,
         0.0
       ],
       "bbox_max": [
-        2246.5,
+        2309.49,
         -264.0,
-        1227.0
+        1220.0
       ],
       "size": [
-        646.25,
+        647.74,
         387.0,
-        1227.0
+        1220.0
       ],
-      "triangles": 5640,
-      "size_bytes": 282084,
+      "triangles": 5632,
+      "size_bytes": 281684,
       "glb": "glb/05_seat_upper/manikin/F05_00.glb",
-      "glb_size": 21136
+      "glb_size": 21200
     },
     {
       "id": "05_seat_upper/manikin/F05_20",
@@ -2122,24 +2122,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1424.15,
+        1489.63,
         -651.0,
         0.0
       ],
       "bbox_max": [
-        2229.5,
+        2292.49,
         -264.0,
-        1202.88
+        1197.33
       ],
       "size": [
-        805.35,
+        802.86,
         387.0,
-        1202.88
+        1197.33
       ],
-      "triangles": 5668,
-      "size_bytes": 283484,
+      "triangles": 5660,
+      "size_bytes": 283084,
       "glb": "glb/05_seat_upper/manikin/F05_20.glb",
-      "glb_size": 21320
+      "glb_size": 21216
     },
     {
       "id": "05_seat_upper/manikin/F05_40",
@@ -2152,24 +2152,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1196.9,
+        1261.65,
         -651.0,
         0.0
       ],
       "bbox_max": [
-        2212.5,
+        2275.49,
         -264.0,
-        1102.26
+        1097.98
       ],
       "size": [
-        1015.6,
+        1013.84,
         387.0,
-        1102.26
+        1097.98
       ],
-      "triangles": 5688,
-      "size_bytes": 284484,
+      "triangles": 5708,
+      "size_bytes": 285484,
       "glb": "glb/05_seat_upper/manikin/F05_40.glb",
-      "glb_size": 21604
+      "glb_size": 21620
     },
     {
       "id": "05_seat_upper/manikin/M50_00",
@@ -2182,24 +2182,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1586.5,
+        1648.0,
         -697.0,
         0.0
       ],
       "bbox_max": [
-        2329.61,
+        2391.5,
         -218.0,
-        1329.0
+        1322.0
       ],
       "size": [
-        743.11,
+        743.5,
         479.0,
-        1329.0
+        1322.0
       ],
-      "triangles": 5600,
-      "size_bytes": 280084,
+      "triangles": 5604,
+      "size_bytes": 280284,
       "glb": "glb/05_seat_upper/manikin/M50_00.glb",
-      "glb_size": 21148
+      "glb_size": 21128
     },
     {
       "id": "05_seat_upper/manikin/M50_20",
@@ -2212,24 +2212,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1412.17,
+        1473.67,
         -697.0,
         0.0
       ],
       "bbox_max": [
-        2312.61,
+        2374.5,
         -218.0,
-        1309.36
+        1302.36
       ],
       "size": [
-        900.44,
+        900.83,
         479.0,
-        1309.36
+        1302.36
       ],
       "triangles": 5644,
       "size_bytes": 282284,
       "glb": "glb/05_seat_upper/manikin/M50_20.glb",
-      "glb_size": 21240
+      "glb_size": 21380
     },
     {
       "id": "05_seat_upper/manikin/M50_40",
@@ -2242,24 +2242,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1156.24,
+        1217.74,
         -697.0,
         0.0
       ],
       "bbox_max": [
-        2295.61,
+        2357.5,
         -218.0,
-        1203.29
+        1196.29
       ],
       "size": [
-        1139.37,
+        1139.76,
         479.0,
-        1203.29
+        1196.29
       ],
       "triangles": 5644,
       "size_bytes": 282284,
       "glb": "glb/05_seat_upper/manikin/M50_40.glb",
-      "glb_size": 21348
+      "glb_size": 21412
     },
     {
       "id": "05_seat_upper/manikin/M95_00",
@@ -2272,24 +2272,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1580.34,
+        1641.84,
         -719.0,
         0.0
       ],
       "bbox_max": [
-        2404.76,
+        2507.07,
         -196.0,
-        1378.0
+        1371.0
       ],
       "size": [
-        824.42,
+        865.23,
         523.0,
-        1378.0
+        1371.0
       ],
-      "triangles": 5576,
-      "size_bytes": 278884,
+      "triangles": 5600,
+      "size_bytes": 280084,
       "glb": "glb/05_seat_upper/manikin/M95_00.glb",
-      "glb_size": 20968
+      "glb_size": 21044
     },
     {
       "id": "05_seat_upper/manikin/M95_20",
@@ -2302,24 +2302,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1398.05,
+        1459.55,
         -719.0,
         0.0
       ],
       "bbox_max": [
-        2387.76,
+        2490.07,
         -196.0,
-        1357.4
+        1350.4
       ],
       "size": [
-        989.71,
+        1030.53,
         523.0,
-        1357.4
+        1350.4
       ],
-      "triangles": 5628,
-      "size_bytes": 281484,
+      "triangles": 5652,
+      "size_bytes": 282684,
       "glb": "glb/05_seat_upper/manikin/M95_20.glb",
-      "glb_size": 21228
+      "glb_size": 21304
     },
     {
       "id": "05_seat_upper/manikin/M95_40",
@@ -2332,24 +2332,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1129.67,
+        1191.17,
         -719.0,
         0.0
       ],
       "bbox_max": [
-        2370.76,
+        2473.07,
         -196.0,
-        1245.86
+        1238.86
       ],
       "size": [
-        1241.09,
+        1281.9,
         523.0,
-        1245.86
+        1238.86
       ],
-      "triangles": 5596,
-      "size_bytes": 279884,
+      "triangles": 5620,
+      "size_bytes": 281084,
       "glb": "glb/05_seat_upper/manikin/M95_40.glb",
-      "glb_size": 21316
+      "glb_size": 21252
     },
     {
       "id": "03_rails/harness_exit",
@@ -2528,6 +2528,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T3",
+        "seat": 1
+      },
       "glb": "glb/06_bracket/RevE/T3/seat1_upper.glb",
       "glb_size": 92980
     },
@@ -2558,6 +2562,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T6",
+        "seat": 1
+      },
       "glb": "glb/06_bracket/RevE/T6/seat1_upper.glb",
       "glb_size": 92980
     },
@@ -2588,6 +2596,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T3",
+        "seat": 2
+      },
       "glb": "glb/06_bracket/RevE/T3/seat2_upper.glb",
       "glb_size": 92980
     },
@@ -2618,6 +2630,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T6",
+        "seat": 2
+      },
       "glb": "glb/06_bracket/RevE/T6/seat2_upper.glb",
       "glb_size": 92980
     },
@@ -2648,6 +2664,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T3",
+        "seat": 3
+      },
       "glb": "glb/06_bracket/RevE/T3/seat3_upper.glb",
       "glb_size": 92976
     },
@@ -2678,6 +2698,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T6",
+        "seat": 3
+      },
       "glb": "glb/06_bracket/RevE/T6/seat3_upper.glb",
       "glb_size": 92976
     },
@@ -2708,6 +2732,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T3",
+        "seat": 4
+      },
       "glb": "glb/06_bracket/RevE/T3/seat4_upper.glb",
       "glb_size": 92976
     },
@@ -2738,6 +2766,10 @@
       ],
       "triangles": 29116,
       "size_bytes": 1455884,
+      "hifi": {
+        "variant": "T6",
+        "seat": 4
+      },
       "glb": "glb/06_bracket/RevE/T6/seat4_upper.glb",
       "glb_size": 92976
     },
@@ -3440,6 +3472,126 @@
       "size_bytes": 81481
     }
   ],
+  "downloads": [
+    {
+      "group": "고정밀 시트 (05 Blender)",
+      "items": [
+        {
+          "name": "seat_upper_detail.glb",
+          "file": "05_seat_upper/hifi/seat_upper_detail.glb",
+          "size_bytes": 20114104,
+          "note": "상세(원본, 20MB)"
+        },
+        {
+          "name": "seat_upper_web.glb",
+          "file": "05_seat_upper/hifi/seat_upper_web.glb",
+          "size_bytes": 4351536,
+          "note": "경량 원본(재질·노드 포함)"
+        },
+        {
+          "name": "seat_upper_upright.stl",
+          "file": "05_seat_upper/hifi/seat_upper_upright.stl",
+          "size_bytes": 1253184,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_20.stl",
+          "file": "05_seat_upper/hifi/seat_upper_20.stl",
+          "size_bytes": 1285584,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_max.stl",
+          "file": "05_seat_upper/hifi/seat_upper_max.stl",
+          "size_bytes": 1305784,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_extended.stl",
+          "file": "05_seat_upper/hifi/seat_upper_extended.stl",
+          "size_bytes": 1232684,
+          "note": ""
+        },
+        {
+          "name": "seat_extended_trial.glb",
+          "file": "05_seat_upper/hifi/seat_extended_trial.glb",
+          "size_bytes": 4351596,
+          "note": "레그레스트 72° 가정본(검토용)"
+        },
+        {
+          "name": "row2_with_lower.glb",
+          "file": "05_seat_upper/hifi/row2_with_lower.glb",
+          "size_bytes": 4425600,
+          "note": ""
+        },
+        {
+          "name": "row3_with_lower.glb",
+          "file": "05_seat_upper/hifi/row3_with_lower.glb",
+          "size_bytes": 4451036,
+          "note": ""
+        },
+        {
+          "name": "row3L_with_lower.glb",
+          "file": "05_seat_upper/hifi/row3L_with_lower.glb",
+          "size_bytes": 4451036,
+          "note": ""
+        }
+      ]
+    }
+  ],
+  "hifi_seat": {
+    "glb": "hifi/seat_web.glb",
+    "glb_size": 947492,
+    "places": {
+      "T3": {
+        "1": [
+          1692.5,
+          454.5,
+          12
+        ],
+        "2": [
+          1692.5,
+          -457.5,
+          12
+        ],
+        "3": [
+          701.5,
+          315,
+          9
+        ],
+        "4": [
+          701.5,
+          -315,
+          9
+        ]
+      },
+      "T6": {
+        "1": [
+          1692.5,
+          454.5,
+          15
+        ],
+        "2": [
+          1692.5,
+          -457.5,
+          15
+        ],
+        "3": [
+          701.5,
+          315,
+          12
+        ],
+        "4": [
+          701.5,
+          -315,
+          12
+        ]
+      }
+    },
+    "legrest_assumed_deg": 72,
+    "scale": 1000,
+    "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
+  },
   "initial_bytes": 2979932,
-  "glb_total_bytes": 8410844
+  "glb_total_bytes": 8411092
 }

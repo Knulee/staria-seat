@@ -119,8 +119,8 @@ for (const p of man.parts) {
     color: CAT[cat].color, metalness: cat === 'seat' ? 0.05 : 0.1, roughness: CAT[cat].rough ?? 0.75, side: THREE.DoubleSide, flatShading: cat !== 'seat' && !p.rich,
     transparent: true, opacity: CAT[cat].opacity ?? 1, clippingPlanes: [], depthWrite: (CAT[cat].opacity ?? 1) >= 1,
   });
-  const mesh = p.rich ? new THREE.Group() : new THREE.Mesh(new THREE.BufferGeometry(), mat);
-  if (p.rich) mesh.material = mat;   // UI 코드 호환용(투명도 슬라이더는 고정밀 GLB 에는 적용 안 됨)
+  const mesh = (p.rich || p.hifi) ? new THREE.Group() : new THREE.Mesh(new THREE.BufferGeometry(), mat);
+  if (p.rich || p.hifi) mesh.material = mat;   // UI 코드 호환용(투명도 슬라이더는 고정밀 GLB 에는 적용 안 됨)
   mesh.visible = false;
   groupFor(p).add(mesh);
   const it = { part: p, mesh, cat, loaded: false, want: !p.hidden, promise: null };
@@ -129,8 +129,10 @@ for (const p of man.parts) {
     try {
       const res = await fetchGeometry(p);
       if (p.rich) { it.mesh.add(res.scene); it.gltf = res; it.nodes = {}; res.scene.traverse(o => { if (o.name) it.nodes[o.name] = o; }); buildNodeUI(it); }
+      else if (p.hifi) { it.lite = new THREE.Mesh(res, mat); it.mesh.add(it.lite); }
       else it.mesh.geometry = res;
       it.loaded = true;
+      if (p.hifi) tryUpgrade(it);
       window.__loadStats.parts++;
       if (window.__loadStats.firstMeshMs == null) window.__loadStats.firstMeshMs = Math.round(performance.now() - T0);
       if (it.want) it.mesh.visible = true;
@@ -153,6 +155,74 @@ function buildNodeUI(it) {
   });
   $('parts').prepend(box);
 }
+let clipOnState = false;
+function eachMat(it, fn) { fn(it.mesh.material); it.mesh.traverse(o => { if (o.material && o.material !== it.mesh.material) (Array.isArray(o.material) ? o.material : [o.material]).forEach(fn); }); }
+function applyClip(it) { eachMat(it, m => { m.clippingPlanes = clipOnState ? [clipPlane] : []; }); }
+function setOpacity(it, v) { eachMat(it, m => { m.opacity = v; if (it.hifi) m.transparent = v < 1 || m.userData.t; }); }
+
+// ---- 05 고정밀 시트(Blender GLB): 재질·노드 그대로. 첫 화면은 경량 GLB(STL 기반)로 먼저 표시하고, 기본 로딩이 끝나면 백그라운드에서 교체 ----
+const hs = man.hifi_seat;
+const seatCtl = { state: {}, ready: false, base: null };
+let hifiPromise = null, envTex = null;
+async function loadHifiBase() {
+  if (!hs) return null;
+  return hifiPromise ||= (async () => {
+    prog.need += hs.glb_size; prog.active++; showProg();
+    try {
+      const buf = await fetchBuf(man.base + hs.glb, hs.glb_size);
+      const gltf = await new Promise((res, rej) => gltfLoader.parse(buf, '', res, rej));
+      const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
+      const pm = new THREE.PMREMGenerator(renderer); envTex = pm.fromScene(new RoomEnvironment(), 0.04).texture;
+      seatCtl.base = gltf.scene; seatCtl.ready = true;
+      items.filter(i => i.part.hifi && i.loaded).forEach(upgradeItem);
+      buildSeatUI();
+      return gltf;
+    } catch (e) { console.error('hifi', e); return null; } finally { prog.active--; showProg(); }
+  })();
+}
+function tryUpgrade(it) { if (seatCtl.ready) upgradeItem(it); }
+function upgradeItem(it) {
+  if (it.hifi || !seatCtl.base) return;
+  const pl = hs.places[it.part.hifi.variant]?.[String(it.part.hifi.seat)]; if (!pl) return;
+  const inner = new THREE.Group(); inner.position.set(...pl); inner.rotation.x = Math.PI / 2; inner.scale.setScalar(hs.scale);
+  const sc = seatCtl.base.clone(true); inner.add(sc);
+  it.nodes = {}; sc.traverse(o => { if (o.name) it.nodes[o.name] = o; if (o.isMesh) { o.material = o.material.clone(); o.material.envMap = envTex; o.material.envMapIntensity = 0.6; o.material.side = THREE.DoubleSide; o.material.userData.t = o.material.transparent; o.material.clippingPlanes = clipOnState ? [clipPlane] : []; } });
+  it.hifi = inner; it.mesh.add(inner); if (it.lite) it.lite.visible = false;
+  applySeat(it.part.hifi.seat);
+}
+const DEG = Math.PI / 180;
+function applySeat(n) {
+  const s = seatCtl.state[n] || {};
+  for (const it of items) {
+    if (!it.hifi || it.part.hifi.seat !== n) continue;
+    const N = it.nodes, set = (name, axis, val) => { const nd = N[name]; if (nd) { if (!nd.userData.r0) nd.userData.r0 = nd.rotation.clone(); nd.rotation.copy(nd.userData.r0); nd.rotation[axis] += val; } };
+    set('backrest', 'z', -(s.tilt || 0) * DEG * TILT_SIGN); set('headrest', 'z', (s.head || 0) * DEG);
+    set('legrest', 'z', (s.leg ? hs.legrest_assumed_deg : 0) * DEG);
+    if (N.swivel) { if (!N.swivel.userData.r0) N.swivel.userData.r0 = N.swivel.rotation.clone(); N.swivel.rotation.copy(N.swivel.userData.r0); N.swivel.rotation.y += (s.swivel || 0) * DEG; }
+    if (N.slide) { if (N.slide.userData.p0 === undefined) N.slide.userData.p0 = N.slide.position.x; N.slide.position.x = N.slide.userData.p0 + (s.slide || 0) / 1000; }
+  }
+}
+const TILT_SIGN = -1;
+seatCtl.set = (n, patch) => { seatCtl.state[n] = Object.assign(seatCtl.state[n] || {}, patch); applySeat(n); };
+function buildSeatUI() {
+  if (document.getElementById('seatUI')) return;
+  const box = document.createElement('details'); box.id = 'seatUI'; box.open = true;
+  box.innerHTML = `<summary>🪑 시트 상세 조작 (고정밀 GLB)</summary><div>
+    <div class="row"><span class="dim" style="width:48px">대상</span><select id="sSel"><option value="1">2열 좌</option><option value="2">2열 우</option><option value="3">3열 좌</option><option value="4">3열 우</option></select></div>
+    <div class="row"><span class="dim" style="width:48px">틸트</span><input type="range" id="sTilt" min="0" max="40" value="0"><span id="sTiltV" class="dim">0°</span></div>
+    <div class="row"><span class="dim" style="width:48px">헤드</span><input type="range" id="sHead" min="-20" max="20" value="0"><span id="sHeadV" class="dim">0°</span></div>
+    <div class="row"><span class="dim" style="width:48px">슬라이드</span><input type="range" id="sSlide" min="-100" max="100" step="5" value="0"><span id="sSlideV" class="dim">0</span></div>
+    <div class="row"><span class="dim" style="width:48px">회전</span><input type="range" id="sSw" min="0" max="360" value="0"><span id="sSwV" class="dim">0°</span></div>
+    <label><input type="checkbox" id="sLeg"> 레그레스트 펼침 (72° <b>가정</b> — 독립 전개 미확인)</label>
+    <p class="dim">회전은 2열만 활성(3열은 회전 기능 없음). 긴 팔걸이+액정은 착석자 오른쪽, 4석 동일(미러 없음).</p></div>`;
+  $('side').prepend(box);
+  const sel = $('sSel'), g = () => +sel.value;
+  const sync = () => { const s = seatCtl.state[g()] || {}; $('sTilt').value = s.tilt || 0; $('sHead').value = s.head || 0; $('sSlide').value = s.slide || 0; $('sSw').value = s.swivel || 0; $('sLeg').checked = !!s.leg; upd(); $('sSw').disabled = g() > 2; };
+  const upd = () => { $('sTiltV').textContent = $('sTilt').value + '°'; $('sHeadV').textContent = $('sHead').value + '°'; $('sSlideV').textContent = $('sSlide').value; $('sSwV').textContent = $('sSw').value + '°'; };
+  const push = () => { seatCtl.set(g(), { tilt: +$('sTilt').value, head: +$('sHead').value, slide: +$('sSlide').value, swivel: +$('sSw').value, leg: $('sLeg').checked }); upd(); };
+  ['sTilt', 'sHead', 'sSlide', 'sSw', 'sLeg'].forEach(id => $(id).oninput = $(id).onchange = push);
+  sel.onchange = sync; sync();
+}
 function setShow(it, v) {
   it.want = v;
   if (v && !it.loaded) { it.mesh.visible = false; it.load(); } else it.mesh.visible = v && it.loaded;
@@ -166,6 +236,7 @@ setView('iso');
   let k = 0;
   await Promise.all(Array.from({ length: 6 }, async () => { while (k < q.length) await q[k++].load(); }));
   window.__loadStats.defaultDoneMs = Math.round(performance.now() - T0); window.__loadDone = true;
+  setTimeout(loadHifiBase, 300);   // 첫 화면 이후 백그라운드로 고정밀 시트 교체
 })();
 
 // ---------- 부품 패널 ----------
@@ -184,12 +255,12 @@ for (const c of Object.keys(CAT)) {
     row.innerHTML = `<input type="checkbox" ${hideDef ? '' : 'checked'}><span class="n" title="${it.part.name}">${it.part.name}${hideDef ? ' (원본/단품, 켜서 보기)' : ''}</span><input type="range" min="5" max="100" value="${Math.round((CAT[it.cat].opacity ?? 1) * 100)}" style="width:70px" title="투명도">`;
     const [c1, r1] = row.querySelectorAll('input');
     c1.onchange = () => setShow(it, c1.checked);
-    r1.oninput = () => it.mesh.material.opacity = r1.value / 100;
+    r1.oninput = () => setOpacity(it, r1.value / 100);
     row.ondblclick = () => { const q = it.part; controls.target.set(...q.bbox_min.map((x, i) => (x + q.bbox_max[i]) / 2)); };
     partsEl.appendChild(row); subs.push([c1, r1, it]);
   }
   chk.onchange = () => subs.forEach(([c1, , it]) => { c1.checked = chk.checked; setShow(it, chk.checked); });
-  rng.oninput = () => subs.forEach(([, r1, it]) => { r1.value = rng.value; it.mesh.material.opacity = rng.value / 100; });
+  rng.oninput = () => subs.forEach(([, r1, it]) => { r1.value = rng.value; setOpacity(it, rng.value / 100); });
 }
 if (!items.length) partsEl.innerHTML = '<p class="dim">표시할 부품이 없습니다.</p>';
 
@@ -221,7 +292,7 @@ function updClip() {
   // plane: n·p + c = 0 → p_i = v  → c = -n_i * v
   clipPlane.constant = -n.getComponent(i) * v;
   $('clipVal').textContent = `${a.toUpperCase()}=${fmt(v)} mm`;
-  items.forEach(it => it.mesh.material.clippingPlanes = on ? [clipPlane] : []);
+  clipOnState = on; items.forEach(applyClip);
 }
 $('clipAxis').onchange = () => { const i = AX[$('clipAxis').value]; $('clipPos').min = Math.floor(bounds.min.getComponent(i)); $('clipPos').max = Math.ceil(bounds.max.getComponent(i)); $('clipPos').value = Math.round((+$('clipPos').min + +$('clipPos').max) / 2); updClip(); };
 $('clipOn').onchange = $('clipFlip').onchange = $('clipPos').oninput = updClip;
@@ -248,7 +319,7 @@ renderer.domElement.addEventListener('pointerup', e => {
   ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
   ray.setFromCamera(ndc, camera);
   const clipOn = $('clipOn').checked;
-  const hits = ray.intersectObjects(items.filter(i => i.mesh.visible).map(i => i.mesh), false)
+  const hits = ray.intersectObjects(items.filter(i => i.mesh.visible).map(i => i.mesh), true)
     .filter(h => !clipOn || clipPlane.distanceToPoint(h.point) >= 0);
   if (!hits.length) return;
   if (pts.length >= 2) clearM();
@@ -262,5 +333,5 @@ renderer.domElement.addEventListener('pointerup', e => {
 });
 
 (function loop(now) { requestAnimationFrame(loop); frameHooks.forEach(f => f(now || performance.now())); controls.update(); renderer.render(scene, camera); })();
-initAssembly({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes }).then(() => initIngress({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes })).catch(e => console.error('assembly/ingress', e));
-window.__viewer = { scene, camera, controls, items, seatGroups, THREE };
+initAssembly({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes, seatCtl, loadHifiBase }).then(() => initIngress({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes, seatCtl, loadHifiBase })).catch(e => console.error('assembly/ingress', e));
+window.__viewer = { scene, camera, controls, items, seatGroups, THREE, seatCtl };

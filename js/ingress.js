@@ -10,7 +10,7 @@ const STAGE_KO = { stand: '서 있음', duck: '머리 숙임', step: '발 들임
 const PATH_KO = { forward: '정면 승차(문 쪽에서 앞으로)', door: '문 방향 승차(시트 −90°에서 회전)' };
 
 export async function initIngress(ctx) {
-  const { scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes } = ctx;
+  const { scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes, seatCtl, loadHifiBase } = ctx;
   const side = $('side');
   const sec = document.createElement('details'); sec.open = true; sec.id = 'ingSec';
   sec.innerHTML = `<summary>🧍 착석·승하차 시뮬레이션</summary><div>
@@ -71,8 +71,9 @@ export async function initIngress(ctx) {
         sel.value = 'M95'; built = true;
         $('ingNote').textContent = data.note;
       }
+      await loadHifiBase();
       const stepIds = seq.steps.flatMap(s => s.parts.map(p => p.id)).filter(i => !i.includes('wire_'));
-      await ensure([...seq.base_parts, ...stepIds, '05_seat_upper/seat_upper_max', ...['M50', 'M95', 'F05'].flatMap(c => ['00', '20', '40'].map(t => `05_seat_upper/manikin/${c}_${t}`)).filter(id => byId.has(id) && false)]);
+      await ensure([...seq.base_parts, ...stepIds, ...['M50', 'M95', 'F05'].flatMap(c => ['00', '20', '40'].map(t => `05_seat_upper/manikin/${c}_${t}`)).filter(id => byId.has(id) && false)]);
     } finally { mb.disabled = false; }
     saved = items.map(it => ({ it, vis: it.mesh.visible, op: it.mesh.material.opacity, em: it.mesh.material.emissive.getHex() }));
     saved.groups = [...seatGroups.values()].map(g => [g, g.position.x]); seatGroups.forEach(g => { g.position.x = 0; });
@@ -82,6 +83,7 @@ export async function initIngress(ctx) {
     camera.position.set(900, -2000, 1300); controls.target.set(1850, -450, 600); controls.update();
   }
   function leave() {
+    seatCtl.set(2, { tilt: 0 });
     playing = false; $('ingPlay').textContent = '▶'; on = false; root.visible = false; dock.hidden = true; $('ingOpts').hidden = true;
     for (const s of saved) { const m = s.it.mesh; m.matrixAutoUpdate = true; m.position.set(0, 0, 0); m.rotation.set(0, 0, 0); m.updateMatrix(); m.visible = s.vis; m.material.opacity = s.op; m.material.emissive.setHex(s.em); }
     saved.groups.forEach(([g, x]) => { g.position.x = x; });
@@ -93,7 +95,7 @@ export async function initIngress(ctx) {
   function kinds() {
     const st = $('ingKind').value === 'static';
     $('ingPathRow').hidden = st; $('ingTiltRow').hidden = !st; dock.hidden = st || !on;
-    if (st) { const need = staticId(); ensure([need, '05_seat_upper/seat_upper_max']).then(() => render(true)); }
+    if (st) { const need = staticId(); ensure([need]).then(() => render(true)); }
   }
   ['ingKind'].forEach(id => $(id).onchange = () => { kinds(); render(true); });
   ['ingSize', 'ingPath', 'ingTilt', 'ingManual', 'ingYaw', 'ingSlide', 'ingInt'].forEach(id => $(id).oninput = $(id).onchange = () => { if (id === 'ingTilt' || id === 'ingSize') { kinds(); } if (id === 'ingPath' || id === 'ingSize') { tPos = 0; } render(true); });
@@ -109,19 +111,16 @@ export async function initIngress(ctx) {
     const piv = data.seat_pivot_mm;
     const baseSet = new Set(seq.base_parts), placed = new Map(seq.steps.flatMap(s => s.parts.map(p => [p.id, p])));
     const right = new Set(seq.rotation.right);
-    const maxId = '05_seat_upper/seat_upper_max';
-    const useMax = staticMode && tilt >= 40;
+    const hp = man.hifi_seat && man.hifi_seat.places.T6['2'];
+    const shift = hp ? [piv[0] - hp[0], piv[1] - hp[1], piv[2] - (hp[2] + 80)] : [0, 0, 0];   // 05 데이터는 Rev G 결합 중심 기준 → 2열 우 시트를 그 위치에 표시
+    seatCtl.set(2, { tilt: staticMode ? tilt : 0 });
     for (const it of items) {
       const id = it.part.id, m = it.mesh;
       if (baseSet.has(id)) { m.visible = true; m.matrixAutoUpdate = false; m.matrix.identity(); const trans = $('ingInt').checked && it.part.category === 'interior'; m.material.opacity = trans ? 0.16 : (it.cat === 'fixed_unused' ? 0.35 : 1); m.material.depthWrite = !trans; m.material.emissive.setHex(0); continue; }
-      if (id === maxId) {
-        m.visible = useMax; m.matrixAutoUpdate = false;
-        m.matrix.copy(rotAbout(yaw, piv[0], piv[1]).premultiply(new THREE.Matrix4().makeTranslation(slide, 0, 0)).multiply(new THREE.Matrix4().makeTranslation(piv[0], piv[1], 15))); m.material.opacity = 1; continue;
-      }
       if (placed.has(id) && !id.includes('wire_')) {
-        const sp = placed.get(id); m.visible = !(useMax && id.endsWith('seat2_upper')); m.matrixAutoUpdate = false;
+        const sp = placed.get(id); m.visible = true; m.matrixAutoUpdate = false;
         m.matrix.makeTranslation(sp.place[0], sp.place[1], sp.place[2]);
-        if (right.has(id)) m.matrix.premultiply(rotAbout(yaw, piv[0], piv[1])).premultiply(tmp.makeTranslation(slide, 0, 0));
+        if (right.has(id)) m.matrix.premultiply(tmp.makeTranslation(shift[0], shift[1], shift[2])).premultiply(rotAbout(yaw, piv[0], piv[1])).premultiply(tmp.makeTranslation(slide, 0, 0));
         m.material.opacity = 1; m.material.emissive.setHex(0); continue;
       }
       if (id.startsWith('05_seat_upper/manikin/')) continue;
@@ -148,7 +147,7 @@ export async function initIngress(ctx) {
       items.filter(i => i.part.category === 'manikin').forEach(i => { i.mesh.visible = false; });
       if (it && it.loaded) { it.mesh.visible = true; it.mesh.matrixAutoUpdate = false; it.mesh.matrix.copy(rotAbout(yaw, data.seat_pivot_mm[0], data.seat_pivot_mm[1]).premultiply(tmp.makeTranslation(slide, 0, 0))); it.mesh.material.opacity = 0.95; }
       const e = data.seated.find(s => s.code === code && s.row === 2 && Math.round(s.tilt) === tilt);
-      $('ingStage').textContent = `정지 착석 · ${code} · 틸트 ${tilt}°${tilt === 20 ? ' (20° 시트 STL 없음 — 직립 시트 표시)' : ''}`;
+      $('ingStage').textContent = `정지 착석 · ${code} · 틸트 ${tilt}° (고정밀 시트 등받이 회전)`;
       if (e) {
         const fg = e.fixture_gap;
         table([

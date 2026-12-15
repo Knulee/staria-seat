@@ -43,6 +43,15 @@ for (const c of Object.keys(CAT)) {
   }
   t.appendChild(tb); root.appendChild(t);
 }
+for (const g of (m.downloads || [])) {
+  const hh = document.createElement('h2'); hh.textContent = `${g.group} — 원본 다운로드 (${g.items.length})`; root.appendChild(hh);
+  const box = document.createElement('div');
+  for (const it of g.items) {
+    const a = document.createElement('a'); a.className = 'btn sec'; a.href = m.base + it.file; a.download = it.name;
+    a.textContent = `${it.name}${it.note ? ' · ' + it.note : ''} (${(it.size_bytes / 1048576).toFixed(1)} MB)`; box.appendChild(a);
+  }
+  root.appendChild(box);
+}
 if (drawings.length) {
   const h = document.createElement('h2'); h.textContent = `도면 (${drawings.length})`; root.appendChild(h);
   const box = document.createElement('div');
