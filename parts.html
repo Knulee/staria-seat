@@ -29,7 +29,7 @@ const root = document.getElementById('list');
 for (const c of Object.keys(CAT)) {
   const ps = groups[c]; if (!ps) continue;
   const h = document.createElement('h2'); h.textContent = `${CAT[c].name} (${ps.length})`; root.appendChild(h);
-  if (c === 'bracket') { const wb = document.createElement('div'); wb.className = 'warn-b'; wb.textContent = m.warning || '⚠ 절곡 불가 확인 — Rev G3(직선 독립 탭·고강도 햇 단면) 작업 중, 참고용'; root.appendChild(wb); }
+  if (c === 'bracket') { const wb = document.createElement('div'); wb.className = 'warn-b'; wb.textContent = m.warning || '⚠ Rev G5 시제작(위치 맞춤 전용) — 강도 미달, 탑승·주행 금지'; root.appendChild(wb); }
   const t = document.createElement('table');
   t.innerHTML = '<thead><tr><th>이름</th><th>치수 X×Y×Z (mm)</th><th>삼각형</th><th>다운로드</th></tr></thead>';
   const tb = document.createElement('tbody');
@@ -44,12 +44,13 @@ for (const c of Object.keys(CAT)) {
   }
   t.appendChild(tb); root.appendChild(t);
 }
-const g1 = (m.downloads || []).find(g => g.guide);
-if (g1) {
-  document.getElementById('field').innerHTML = `<div class="field"><b>📐 Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지</b><br><span class="dim">도면 묶음(zip) · 투명 PET 창판 DXF · G07 전사표를 아래 '다운로드' 구역에서 받을 수 있습니다.</span><br><a class="btn" href="${g1.guide.file}">${g1.guide.name}</a><a class="btn sec" href="#g1dl">도면 zip·PET 창판 DXF·G07 바로가기</a></div>`;
+const g5 = (m.downloads || []).find(g => g.primary);
+if (g5) {
+  const prim = g5.items.filter(i => g5.primary.includes(i.name));
+  document.getElementById('field').innerHTML = `<div class="field"><b>📐 ${g5.group}</b><br><span class="dim">도면 zip·합본 PDF(표지에 하중 결과)를 아래에서 받을 수 있습니다.</span><br>${prim.map(i => `<a class="btn" href="${m.base + i.file}" download="${i.name}">${i.name} (${(i.size_bytes / 1048576).toFixed(1)} MB)</a>`).join('')}</div>`;
 }
 for (const g of (m.downloads || [])) {
-  const hh = document.createElement('h2'); if (g.guide) hh.id = 'g1dl'; hh.textContent = `${g.group} — 원본 다운로드 (${g.items.length})`; root.appendChild(hh);
+  const hh = document.createElement('h2'); hh.textContent = `${g.group} — 원본 다운로드 (${g.items.length})`; root.appendChild(hh);
   const box = document.createElement('div');
   for (const it of g.items) {
     const a = document.createElement('a'); a.className = 'btn sec'; a.href = m.base + it.file; a.download = it.name;

@@ -25,7 +25,7 @@ export async function initBend(ctx) {
 
   // ---------- UI ----------
   const sec = document.createElement('details'); sec.open = true; sec.id = 'bendSec';
-  sec.innerHTML = `<summary>🛠 절곡 순서 (G3 · 레이저 → 절곡만)</summary><div>
+  sec.innerHTML = `<summary>🛠 절곡 순서 (G5 · 레이저 → 절곡만)</summary><div>
     <button id="bendMode">▶ 절곡 순서 모드 켜기</button>
     <p class="dim" id="bendNote"></p>
     <div id="bendOpts" hidden>
@@ -34,7 +34,7 @@ export async function initBend(ctx) {
       <div id="bendInfo" style="font-size:12px"></div>
     </div></div>`;
   $('side').prepend(sec);
-  $('bendNote').textContent = data.process + ' · ' + [data.material, data.t && data.t + 'T', data.Ri != null && 'Ri' + data.Ri].filter(Boolean).join(' ') + ' · 06 ' + data.rev + ' 단계 데이터(G3 본 모델 전, 참고용)';
+  $('bendNote').textContent = data.process + ' · ' + [data.material, data.t && data.t + 'T', data.Ri != null && 'Ri' + data.Ri].filter(Boolean).join(' ') + ' · 06 ' + data.rev + ' 단계 데이터(시제작 위치 맞춤 전용 · 강도 미달)';
   const dock = document.createElement('div'); dock.id = 'bendDock'; dock.className = 'asmdock2'; dock.hidden = true;
   dock.innerHTML = `<div class="asm-ctl"><button id="bPrev" title="이전 단계">⏮</button><button id="bPlay" title="재생/일시정지">▶</button><button id="bNext" title="다음 단계">⏭</button>
     <input type="range" id="bScrub" min="0" max="1000" value="0" aria-label="타임라인"><select id="bSpeed" aria-label="속도"><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></div>`;

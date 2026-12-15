@@ -1,272 +1,246 @@
 {
-  "generated": "2026-12-16T02:08:04",
+  "generated": "2026-12-16T02:10:55",
   "unit": "mm",
   "parts": [
     {
-      "id": "06_bracket/RevG1/T6/B02L",
+      "id": "06_bracket/RevG5/T6/B02L",
       "name": "B02L · 6T",
-      "file": "06_bracket/RevG1/T6/B02L.stl",
-      "step": "06_bracket/RevG1/T6/B02L.step",
+      "file": "06_bracket/RevG5/T6/B02L.stl",
+      "step": "06_bracket/RevG5/T6/B02L.step",
       "category": "bracket",
-      "hidden": true,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "hidden": false,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        1442.83,
-        199.09,
-        10.4
+        1415.0,
+        147.0,
+        10.0
       ],
       "bbox_max": [
-        1904.0,
-        709.91,
-        88.0
+        1875.92,
+        710.0,
+        45.0
       ],
       "size": [
-        461.17,
-        510.81,
-        77.6
+        460.92,
+        563.0,
+        35.0
       ],
-      "triangles": 29168,
-      "size_bytes": 1458484,
-      "glb": "glb/06_bracket/RevG1/T6/B02L.glb",
-      "glb_size": 90696
+      "triangles": 6530,
+      "size_bytes": 326584,
+      "glb": "glb/06_bracket/RevG5/T6/B02L.glb",
+      "glb_size": 22416
     },
     {
-      "id": "06_bracket/RevG1/T6/B02R",
+      "id": "06_bracket/RevG5/T6/B02R",
       "name": "B02R · 6T",
-      "file": "06_bracket/RevG1/T6/B02R.stl",
-      "step": "06_bracket/RevG1/T6/B02R.step",
+      "file": "06_bracket/RevG5/T6/B02R.stl",
+      "step": "06_bracket/RevG5/T6/B02R.step",
       "category": "bracket",
-      "hidden": true,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "hidden": false,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        1440.83,
-        -712.91,
-        10.4
+        1415.0,
+        -710.0,
+        10.71
       ],
       "bbox_max": [
-        1904.0,
-        -202.09,
-        88.0
+        1875.3,
+        -147.0,
+        47.0
       ],
       "size": [
-        463.17,
-        510.81,
-        77.6
+        460.3,
+        563.0,
+        36.29
       ],
-      "triangles": 29204,
-      "size_bytes": 1460284,
-      "glb": "glb/06_bracket/RevG1/T6/B02R.glb",
-      "glb_size": 90868
+      "triangles": 6530,
+      "size_bytes": 326584,
+      "glb": "glb/06_bracket/RevG5/T6/B02R.glb",
+      "glb_size": 22480
     },
     {
-      "id": "06_bracket/RevG1/T6/B03L",
+      "id": "06_bracket/RevG5/T6/B03L",
       "name": "B03L · 6T",
-      "file": "06_bracket/RevG1/T6/B03L.stl",
-      "step": "06_bracket/RevG1/T6/B03L.step",
+      "file": "06_bracket/RevG5/T6/B03L.stl",
+      "step": "06_bracket/RevG5/T6/B03L.step",
       "category": "bracket",
-      "hidden": true,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "hidden": false,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        466.5,
-        20.0,
-        13.62
+        300.7,
+        8.0,
+        4.0
       ],
       "bbox_max": [
-        936.5,
-        595.91,
-        93.0
+        908.7,
+        587.0,
+        50.0
       ],
       "size": [
-        470.0,
-        575.91,
-        79.38
+        608.0,
+        579.0,
+        46.0
       ],
-      "triangles": 60716,
-      "size_bytes": 3035884,
-      "glb": "glb/06_bracket/RevG1/T6/B03L.glb",
-      "glb_size": 184368
+      "triangles": 8010,
+      "size_bytes": 400584,
+      "glb": "glb/06_bracket/RevG5/T6/B03L.glb",
+      "glb_size": 27128
     },
     {
-      "id": "06_bracket/RevG1/T6/B03R",
+      "id": "06_bracket/RevG5/T6/B03R",
       "name": "B03R · 6T",
-      "file": "06_bracket/RevG1/T6/B03R.stl",
-      "step": "06_bracket/RevG1/T6/B03R.step",
+      "file": "06_bracket/RevG5/T6/B03R.stl",
+      "step": "06_bracket/RevG5/T6/B03R.step",
       "category": "bracket",
-      "hidden": true,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "hidden": false,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        466.5,
-        -596.91,
-        13.62
+        300.7,
+        -587.0,
+        6.0
       ],
       "bbox_max": [
-        936.5,
-        -20.0,
-        93.0
+        908.7,
+        -8.0,
+        52.0
       ],
       "size": [
-        470.0,
-        576.91,
-        79.38
+        608.0,
+        579.0,
+        46.0
       ],
-      "triangles": 60716,
-      "size_bytes": 3035884,
-      "glb": "glb/06_bracket/RevG1/T6/B03R.glb",
-      "glb_size": 184308
+      "triangles": 8010,
+      "size_bytes": 400584,
+      "glb": "glb/06_bracket/RevG5/T6/B03R.glb",
+      "glb_size": 26932
     },
     {
-      "id": "06_bracket/RevG1/T6/seat1_lower_trial",
+      "id": "06_bracket/RevG5/T6/seat1_lower_trial",
       "name": "seat1_lower_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat1_lower_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat1_lower_trial.stl",
       "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 1,
       "bbox_min": [
-        1442.83,
-        199.09,
-        10.4
+        1415.0,
+        261.0,
+        45.0
       ],
       "bbox_max": [
-        1908.88,
-        709.91,
-        88.0
+        1725.0,
+        571.0,
+        77.0
       ],
       "size": [
-        466.06,
-        510.81,
-        77.6
+        310.0,
+        310.0,
+        32.0
       ],
-      "triangles": 32222,
-      "size_bytes": 1611184,
-      "layout_shift": [
-        -184,
-        -38.5,
-        -11
-      ],
-      "glb": "glb/06_bracket/RevG1/T6/seat1_lower_trial.glb",
-      "glb_size": 100780
+      "triangles": 2648,
+      "size_bytes": 132484,
+      "glb": "glb/06_bracket/RevG5/T6/seat1_lower_trial.glb",
+      "glb_size": 10248
     },
     {
-      "id": "06_bracket/RevG1/T6/seat2_lower_trial",
+      "id": "06_bracket/RevG5/T6/seat2_lower_trial",
       "name": "seat2_lower_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat2_lower_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat2_lower_trial.stl",
       "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 2,
       "bbox_min": [
-        1440.83,
-        -712.91,
-        10.4
+        1415.0,
+        -571.0,
+        47.0
       ],
       "bbox_max": [
-        1908.88,
-        -202.09,
-        88.0
+        1725.0,
+        -261.0,
+        79.0
       ],
       "size": [
-        468.06,
-        510.81,
-        77.6
+        310.0,
+        310.0,
+        32.0
       ],
-      "triangles": 32258,
-      "size_bytes": 1612984,
-      "layout_shift": [
-        -184,
-        41.5,
-        -9
-      ],
-      "glb": "glb/06_bracket/RevG1/T6/seat2_lower_trial.glb",
-      "glb_size": 101344
+      "triangles": 2648,
+      "size_bytes": 132484,
+      "glb": "glb/06_bracket/RevG5/T6/seat2_lower_trial.glb",
+      "glb_size": 10232
     },
     {
-      "id": "06_bracket/RevG1/T6/seat3_lower_trial",
+      "id": "06_bracket/RevG5/T6/seat3_lower_trial",
       "name": "seat3_lower_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat3_lower_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat3_lower_trial.stl",
       "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 3,
       "bbox_min": [
-        466.5,
-        20.0,
-        13.62
+        387.7,
+        36.0,
+        50.0
       ],
       "bbox_max": [
-        936.5,
-        595.91,
-        98.0
+        837.7,
+        468.0,
+        87.0
       ],
       "size": [
-        470.0,
-        575.91,
-        84.38
+        450.0,
+        432.0,
+        37.0
       ],
-      "triangles": 64828,
-      "size_bytes": 3241484,
-      "layout_shift": [
-        -88.8,
-        0,
-        -11
-      ],
-      "display_triangles": 23995,
-      "orig": "orig/06_bracket/RevG1/T6/seat3_lower_trial.stl",
-      "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
-      "glb": "glb/06_bracket/RevG1/T6/seat3_lower_trial.glb",
-      "glb_size": 195376
+      "triangles": 4120,
+      "size_bytes": 206084,
+      "glb": "glb/06_bracket/RevG5/T6/seat3_lower_trial.glb",
+      "glb_size": 14116
     },
     {
-      "id": "06_bracket/RevG1/T6/seat4_lower_trial",
+      "id": "06_bracket/RevG5/T6/seat4_lower_trial",
       "name": "seat4_lower_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat4_lower_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat4_lower_trial.stl",
       "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 4,
       "bbox_min": [
-        466.5,
-        -596.91,
-        13.62
+        387.7,
+        -468.0,
+        52.0
       ],
       "bbox_max": [
-        936.5,
-        -20.0,
-        98.0
+        837.7,
+        -36.0,
+        89.0
       ],
       "size": [
-        470.0,
-        576.91,
-        84.38
+        450.0,
+        432.0,
+        37.0
       ],
-      "triangles": 64830,
-      "size_bytes": 3241584,
-      "layout_shift": [
-        -88.8,
-        0,
-        -9
-      ],
-      "display_triangles": 23920,
-      "orig": "orig/06_bracket/RevG1/T6/seat4_lower_trial.stl",
-      "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
-      "glb": "glb/06_bracket/RevG1/T6/seat4_lower_trial.glb",
-      "glb_size": 196464
+      "triangles": 4120,
+      "size_bytes": 206084,
+      "glb": "glb/06_bracket/RevG5/T6/seat4_lower_trial.glb",
+      "glb_size": 14152
     },
     {
       "id": "02_interior/ref_doors/door_inner_ref_L",
@@ -2528,24 +2502,24 @@
       "glb_size": 11044
     },
     {
-      "id": "06_bracket/RevG1/T6/seat1_upper_trial",
+      "id": "06_bracket/RevG5/T6/seat1_upper_trial",
       "name": "seat1_upper_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat1_upper_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat1_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 1,
       "bbox_min": [
-        1468.98,
-        144.42,
-        87.97
+        1284.98,
+        105.96,
+        76.97
       ],
       "bbox_max": [
-        2038.98,
-        764.54,
-        1031.12
+        1854.98,
+        726.08,
+        1020.12
       ],
       "size": [
         570.0,
@@ -2558,28 +2532,28 @@
         "variant": "T6",
         "seat": 1
       },
-      "glb": "glb/06_bracket/RevG1/T6/seat1_upper_trial.glb",
-      "glb_size": 71680
+      "glb": "glb/06_bracket/RevG5/T6/seat1_upper_trial.glb",
+      "glb_size": 72232
     },
     {
-      "id": "06_bracket/RevG1/T6/seat2_upper_trial",
+      "id": "06_bracket/RevG5/T6/seat2_upper_trial",
       "name": "seat2_upper_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat2_upper_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat2_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 2,
       "bbox_min": [
-        1468.98,
-        -767.58,
-        87.97
+        1284.98,
+        -726.08,
+        78.97
       ],
       "bbox_max": [
-        2038.98,
-        -147.46,
-        1031.12
+        1854.98,
+        -105.96,
+        1022.12
       ],
       "size": [
         570.0,
@@ -2592,76 +2566,76 @@
         "variant": "T6",
         "seat": 2
       },
-      "glb": "glb/06_bracket/RevG1/T6/seat2_upper_trial.glb",
+      "glb": "glb/06_bracket/RevG5/T6/seat2_upper_trial.glb",
       "glb_size": 71680
     },
     {
-      "id": "06_bracket/RevG1/T6/seat3_upper_trial",
+      "id": "06_bracket/RevG5/T6/seat3_upper_trial",
       "name": "seat3_upper_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat3_upper_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat3_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 3,
       "bbox_min": [
-        416.48,
-        2.92,
-        97.97
+        327.68,
+        2.96,
+        86.97
       ],
       "bbox_max": [
-        986.48,
-        623.04,
-        1041.12
+        897.68,
+        623.08,
+        1030.12
       ],
       "size": [
         570.0,
         620.12,
         943.15
       ],
-      "triangles": 21316,
-      "size_bytes": 1065884,
+      "triangles": 21152,
+      "size_bytes": 1057684,
       "hifi": {
         "variant": "T6",
         "seat": 3
       },
-      "glb": "glb/06_bracket/RevG1/T6/seat3_upper_trial.glb",
-      "glb_size": 71968
+      "glb": "glb/06_bracket/RevG5/T6/seat3_upper_trial.glb",
+      "glb_size": 70844
     },
     {
-      "id": "06_bracket/RevG1/T6/seat4_upper_trial",
+      "id": "06_bracket/RevG5/T6/seat4_upper_trial",
       "name": "seat4_upper_trial · 6T",
-      "file": "06_bracket/RevG1/T6/seat4_upper_trial.stl",
+      "file": "06_bracket/RevG5/T6/seat4_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 4,
       "bbox_min": [
-        416.48,
+        327.68,
         -623.08,
-        97.97
+        88.97
       ],
       "bbox_max": [
-        986.48,
+        897.68,
         -2.96,
-        1041.12
+        1032.12
       ],
       "size": [
         570.0,
         620.12,
         943.15
       ],
-      "triangles": 21174,
-      "size_bytes": 1058784,
+      "triangles": 21156,
+      "size_bytes": 1057884,
       "hifi": {
         "variant": "T6",
         "seat": 4
       },
-      "glb": "glb/06_bracket/RevG1/T6/seat4_upper_trial.glb",
-      "glb_size": 71356
+      "glb": "glb/06_bracket/RevG5/T6/seat4_upper_trial.glb",
+      "glb_size": 70240
     },
     {
       "id": "05_seat_upper/seat_upper_max",
@@ -2726,145 +2700,259 @@
   ],
   "drawings": [
     {
-      "name": "06_RevG1_T6.pdf",
-      "file": "drawings/RevG1/06_RevG1_T6.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지",
-      "size_bytes": 955421
+      "name": "06_RevG5_T6.pdf",
+      "file": "drawings/RevG5/06_RevG5_T6.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
+      "size_bytes": 4377956
     },
     {
-      "name": "B02L_RevG1_T6.dxf",
-      "file": "drawings/RevG1/T6/B02L_RevG1_T6.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 813492
+      "name": "FEM_G5.pdf",
+      "file": "drawings/RevG5/FEM_G5.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
+      "size_bytes": 1935086
     },
     {
-      "name": "B02L_RevG1_T6.pdf",
-      "file": "drawings/RevG1/T6/B02L_RevG1_T6.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 159386
+      "name": "press_sequence.pdf",
+      "file": "drawings/RevG5/press_sequence.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
+      "size_bytes": 1804826
     },
     {
-      "name": "B02L_RevG1_T6_flat.dxf",
-      "file": "drawings/RevG1/T6/B02L_RevG1_T6_flat.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 32514
+      "name": "two_stage.pdf",
+      "file": "drawings/RevG5/two_stage.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
+      "size_bytes": 91119
     },
     {
-      "name": "B02R_RevG1_T6.dxf",
-      "file": "drawings/RevG1/T6/B02R_RevG1_T6.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 812204
+      "name": "B02L_G5.dxf",
+      "file": "drawings/RevG5/T6/B02L_G5.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 172342
     },
     {
-      "name": "B02R_RevG1_T6.pdf",
-      "file": "drawings/RevG1/T6/B02R_RevG1_T6.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 159691
+      "name": "B02L_G5.pdf",
+      "file": "drawings/RevG5/T6/B02L_G5.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 98203
     },
     {
-      "name": "B02R_RevG1_T6_flat.dxf",
-      "file": "drawings/RevG1/T6/B02R_RevG1_T6_flat.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 32560
+      "name": "B02L_G5_flat.dxf",
+      "file": "drawings/RevG5/T6/B02L_G5_flat.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 30406
     },
     {
-      "name": "B03L_RevG1_T6.dxf",
-      "file": "drawings/RevG1/T6/B03L_RevG1_T6.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 1082952
+      "name": "B02L_press_1.pdf",
+      "file": "drawings/RevG5/T6/B02L_press_1.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 233367
     },
     {
-      "name": "B03L_RevG1_T6.pdf",
-      "file": "drawings/RevG1/T6/B03L_RevG1_T6.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 175824
+      "name": "B02L_press_2.pdf",
+      "file": "drawings/RevG5/T6/B02L_press_2.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 252599
     },
     {
-      "name": "B03L_RevG1_T6_flat.dxf",
-      "file": "drawings/RevG1/T6/B03L_RevG1_T6_flat.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 33234
+      "name": "B02R_G5.dxf",
+      "file": "drawings/RevG5/T6/B02R_G5.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 172348
     },
     {
-      "name": "B03R_RevG1_T6.dxf",
-      "file": "drawings/RevG1/T6/B03R_RevG1_T6.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 1081746
+      "name": "B02R_G5.pdf",
+      "file": "drawings/RevG5/T6/B02R_G5.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 98474
     },
     {
-      "name": "B03R_RevG1_T6.pdf",
-      "file": "drawings/RevG1/T6/B03R_RevG1_T6.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 175963
+      "name": "B02R_G5_flat.dxf",
+      "file": "drawings/RevG5/T6/B02R_G5_flat.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 30355
     },
     {
-      "name": "B03R_RevG1_T6_flat.dxf",
-      "file": "drawings/RevG1/T6/B03R_RevG1_T6_flat.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 34094
+      "name": "B02R_press_1.pdf",
+      "file": "drawings/RevG5/T6/B02R_press_1.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 233393
     },
     {
-      "name": "G05_assembly.dxf",
-      "file": "drawings/RevG1/T6/G05_assembly.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 92309
+      "name": "B02R_press_2.pdf",
+      "file": "drawings/RevG5/T6/B02R_press_2.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 250302
     },
     {
-      "name": "G05_assembly.pdf",
-      "file": "drawings/RevG1/T6/G05_assembly.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 112262
+      "name": "B03L_G5.dxf",
+      "file": "drawings/RevG5/T6/B03L_G5.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 199510
     },
     {
-      "name": "G06_limits.dxf",
-      "file": "drawings/RevG1/T6/G06_limits.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 39536
+      "name": "B03L_G5.pdf",
+      "file": "drawings/RevG5/T6/B03L_G5.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 100073
     },
     {
-      "name": "G06_limits.pdf",
-      "file": "drawings/RevG1/T6/G06_limits.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 97861
+      "name": "B03L_G5_flat.dxf",
+      "file": "drawings/RevG5/T6/B03L_G5_flat.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 32764
     },
     {
-      "name": "G07_marks.dxf",
-      "file": "drawings/RevG1/T6/G07_marks.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 48949
+      "name": "B03L_press_1.pdf",
+      "file": "drawings/RevG5/T6/B03L_press_1.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 226857
     },
     {
-      "name": "G07_marks.pdf",
-      "file": "drawings/RevG1/T6/G07_marks.pdf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 81437
+      "name": "B03L_press_2.pdf",
+      "file": "drawings/RevG5/T6/B03L_press_2.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 223229
     },
     {
-      "name": "B02L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "file": "drawings/RevG1/T6/laser/B02L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 27643
+      "name": "B03L_press_3.pdf",
+      "file": "drawings/RevG5/T6/B03L_press_3.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 181630
     },
     {
-      "name": "B02R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "file": "drawings/RevG1/T6/laser/B02R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 27681
+      "name": "B03R_G5.dxf",
+      "file": "drawings/RevG5/T6/B03R_G5.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 199205
     },
     {
-      "name": "B03L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "file": "drawings/RevG1/T6/laser/B03L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 28028
+      "name": "B03R_G5.pdf",
+      "file": "drawings/RevG5/T6/B03R_G5.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 100120
     },
     {
-      "name": "B03R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "file": "drawings/RevG1/T6/laser/B03R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
-      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 28580
+      "name": "B03R_G5_flat.dxf",
+      "file": "drawings/RevG5/T6/B03R_G5_flat.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 32747
+    },
+    {
+      "name": "B03R_press_1.pdf",
+      "file": "drawings/RevG5/T6/B03R_press_1.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 230602
+    },
+    {
+      "name": "B03R_press_2.pdf",
+      "file": "drawings/RevG5/T6/B03R_press_2.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 225387
+    },
+    {
+      "name": "B03R_press_3.pdf",
+      "file": "drawings/RevG5/T6/B03R_press_3.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 180997
+    },
+    {
+      "name": "FEM_G5_B02.pdf",
+      "file": "drawings/RevG5/T6/FEM_G5_B02.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 872110
+    },
+    {
+      "name": "FEM_G5_B03.pdf",
+      "file": "drawings/RevG5/T6/FEM_G5_B03.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 1130645
+    },
+    {
+      "name": "G501.dxf",
+      "file": "drawings/RevG5/T6/G501.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 61941
+    },
+    {
+      "name": "G501.pdf",
+      "file": "drawings/RevG5/T6/G501.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 82760
+    },
+    {
+      "name": "G502.dxf",
+      "file": "drawings/RevG5/T6/G502.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 528549
+    },
+    {
+      "name": "G502.pdf",
+      "file": "drawings/RevG5/T6/G502.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 111755
+    },
+    {
+      "name": "G503.dxf",
+      "file": "drawings/RevG5/T6/G503.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 34287
+    },
+    {
+      "name": "G503.pdf",
+      "file": "drawings/RevG5/T6/G503.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 95064
+    },
+    {
+      "name": "G504.dxf",
+      "file": "drawings/RevG5/T6/G504.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 44307
+    },
+    {
+      "name": "G504.pdf",
+      "file": "drawings/RevG5/T6/G504.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 81187
+    },
+    {
+      "name": "G505.dxf",
+      "file": "drawings/RevG5/T6/G505.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 30579
+    },
+    {
+      "name": "G505.pdf",
+      "file": "drawings/RevG5/T6/G505.pdf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 91505
+    },
+    {
+      "name": "B02L_G5_SS400_T6_Q1_CUT.dxf",
+      "file": "drawings/RevG5/T6/laser/B02L_G5_SS400_T6_Q1_CUT.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 26208
+    },
+    {
+      "name": "B02R_G5_SS400_T6_Q1_CUT.dxf",
+      "file": "drawings/RevG5/T6/laser/B02R_G5_SS400_T6_Q1_CUT.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 26164
+    },
+    {
+      "name": "B03L_G5_SS400_T6_Q1_CUT.dxf",
+      "file": "drawings/RevG5/T6/laser/B03L_G5_SS400_T6_Q1_CUT.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 27776
+    },
+    {
+      "name": "B03R_G5_SS400_T6_Q1_CUT.dxf",
+      "file": "drawings/RevG5/T6/laser/B03R_G5_SS400_T6_Q1_CUT.dxf",
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 27767
     }
   ],
-  "warning": "⚠ 절곡 불가 확인 — Rev G3(직선 독립 탭·고강도 햇 단면) 작업 중, 참고용",
+  "warning": "⚠ Rev G5 시제작(위치 맞춤 전용) — 강도 미달, 탑승·주행 금지",
   "door_ref": {
     "source": "02 trace.md §11 (2026-12-16) — 닫힌 슬라이딩도어 안쪽 면 재구성(door_inner_ref_L/R, 검사·참고 전용)",
     "basis": "05 hifi seat_upper_L/R 상부 전체 삼각형, RevG4 장착면 (1570,+416,77)/(1570,−416,79), 전동 슬라이드 0·직립·발판 수납, 정면 +X",
@@ -3018,91 +3106,49 @@
       ]
     },
     {
-      "group": "Rev G1 시제작 자료 · 양산 템플릿 · PET 전사판 (탑승·주행 금지)",
+      "group": "Rev G5 시제작 자료 (위치 맞춤 전용 · 강도 미달 · 탑승·주행 금지)",
       "items": [
         {
-          "name": "06_RevG1_prototype.zip",
-          "file": "g1/06_RevG1_prototype.zip",
-          "size_bytes": 16445680,
+          "name": "06_RevG5_final.zip",
+          "file": "g5/06_RevG5_final.zip",
+          "size_bytes": 51798596,
           "note": "도면 묶음(전체 zip)"
         },
         {
-          "name": "06_RevG1_T6.pdf",
-          "file": "g1/06_RevG1_T6.pdf",
-          "size_bytes": 955421,
-          "note": "시제품 A3 7쪽"
+          "name": "06_RevG5_T6.pdf",
+          "file": "g5/06_RevG5_T6.pdf",
+          "size_bytes": 4377956,
+          "note": "합본 PDF(표지에 16개 하중 결과)"
         },
         {
-          "name": "G07_marks.pdf",
-          "file": "g1/G07_marks.pdf",
-          "size_bytes": 81437,
-          "note": "G07 기록표(전사표) PDF"
+          "name": "press_sequence.pdf",
+          "file": "g5/press_sequence.pdf",
+          "size_bytes": 1804826,
+          "note": "프레스 브레이크 순서·공구표"
         },
         {
-          "name": "G07_marks.dxf",
-          "file": "g1/G07_marks.dxf",
-          "size_bytes": 48949,
-          "note": "G07 기록표(전사표) DXF"
+          "name": "two_stage.pdf",
+          "file": "g5/two_stage.pdf",
+          "size_bytes": 91119,
+          "note": "2단 절곡"
         },
         {
-          "name": "marks_blank.csv",
-          "file": "g1/marks_blank.csv",
-          "size_bytes": 478,
-          "note": "빈 XY 기록 CSV"
+          "name": "FEM_G5.pdf",
+          "file": "g5/FEM_G5.pdf",
+          "size_bytes": 1935086,
+          "note": "FEM 결과(강도 미달)"
         },
         {
-          "name": "example.csv",
-          "file": "g1/example.csv",
-          "size_bytes": 904,
-          "note": "공칭 예시 CSV(프로그램 시험 전용)"
-        },
-        {
-          "name": "B02L_XY_frame.dxf",
-          "file": "g1/transfer/B02L_XY_frame.dxf",
-          "size_bytes": 46684,
-          "note": "투명 PET 1T 전사판(창판) DXF"
-        },
-        {
-          "name": "B02R_XY_frame.dxf",
-          "file": "g1/transfer/B02R_XY_frame.dxf",
-          "size_bytes": 46684,
-          "note": "투명 PET 1T 전사판(창판) DXF"
-        },
-        {
-          "name": "B03L_XY_frame.dxf",
-          "file": "g1/transfer/B03L_XY_frame.dxf",
-          "size_bytes": 47825,
-          "note": "투명 PET 1T 전사판(창판) DXF"
-        },
-        {
-          "name": "B03R_XY_frame.dxf",
-          "file": "g1/transfer/B03R_XY_frame.dxf",
-          "size_bytes": 47799,
-          "note": "투명 PET 1T 전사판(창판) DXF"
-        },
-        {
-          "name": "XY_slider.dxf",
-          "file": "g1/transfer/XY_slider.dxf",
-          "size_bytes": 19454,
-          "note": "투명 PET 1T 전사판(창판) DXF"
-        },
-        {
-          "name": "G1P_A_set.pdf",
-          "file": "g1/G1P_A_set.pdf",
-          "size_bytes": 735340,
-          "note": "양산 템플릿 A안 결합 도면(차량 M10)"
-        },
-        {
-          "name": "G1P_B_set.pdf",
-          "file": "g1/G1P_B_set.pdf",
-          "size_bytes": 735227,
-          "note": "양산 템플릿 B안 결합 도면(차량 M12)"
+          "name": "angle_table.csv",
+          "file": "g5/angle_table.csv",
+          "size_bytes": 10150,
+          "note": "각도 조정자료"
         }
       ],
-      "guide": {
-        "name": "양산 템플릿 사용법 (G07 전사표)",
-        "file": "guide_g1.html"
-      }
+      "primary": [
+        "06_RevG5_final.zip",
+        "06_RevG5_T6.pdf"
+      ]
     }
   ],
   "seat_layout": {
@@ -3166,6 +3212,6 @@
     "scale": 1000,
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
-  "initial_bytes": 3361812,
-  "glb_total_bytes": 4857388
+  "initial_bytes": 2913864,
+  "glb_total_bytes": 3859200
 }

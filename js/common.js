@@ -15,7 +15,7 @@ export async function loadManifest() {
   return { parts: [], base: '', label: '없음', sample: false };
 }
 
-export const BRACKET_WARN = '⚠ 절곡 불가 확인 — Rev G3(직선 독립 탭·고강도 햇 단면) 작업 중, 참고용';
+export const BRACKET_WARN = '⚠ Rev G5 시제작(위치 맞춤 전용) — 강도 미달, 탑승·주행 금지';
 export const CAT = {
   interior: { name: '차량 실내', color: 0x9aa7b4 },
   rail: { name: '큰 레일', color: 0xe0a030 },
