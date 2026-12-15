@@ -5,7 +5,7 @@
 <link rel="stylesheet" href="css/style.css"></head>
 <body>
 <header><h1>스타리아 리무진시트</h1>
-<nav><a href="index.html">3D 뷰어</a><a href="parts.html" class="on">부품 목록 · 다운로드</a></nav></header>
+<nav><a href="index.html">3D 뷰어</a><a href="parts.html" class="on">부품 목록 · 다운로드</a><a href="drawings.html">도면</a></nav></header>
 <div id="banner" hidden></div>
 <main>
 <div id="field"></div>
@@ -59,7 +59,7 @@ for (const g of (m.downloads || [])) {
   root.appendChild(box);
 }
 if (drawings.length) {
-  const h = document.createElement('h2'); h.textContent = `도면 (${drawings.length})`; root.appendChild(h);
+  const h = document.createElement('h2'); h.textContent = `도면 (${drawings.length})`; h.innerHTML += ' <a class="btn" href="drawings.html">도면 탭에서 보기(PDF·DXF 뷰어·비교)</a>'; root.appendChild(h);
   const box = document.createElement('div');
   for (const d of drawings) {
     const a = document.createElement('a'); a.className = 'btn dwg'; a.href = m.base + d.file;

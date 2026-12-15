@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T02:13:51",
+  "generated": "2026-12-16T02:23:59",
   "unit": "mm",
   "parts": [
     {
@@ -2702,256 +2702,2507 @@
     {
       "name": "06_RevG5_T6.pdf",
       "file": "drawings/RevG5/06_RevG5_T6.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
-      "size_bytes": 4377956
+      "size_bytes": 4377956,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "FEM_G5.pdf",
       "file": "drawings/RevG5/FEM_G5.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
-      "size_bytes": 1935086
+      "size_bytes": 1935086,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "press_sequence.pdf",
       "file": "drawings/RevG5/press_sequence.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
-      "size_bytes": 1804826
+      "size_bytes": 1804826,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "two_stage.pdf",
       "file": "drawings/RevG5/two_stage.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지",
-      "size_bytes": 91119
+      "size_bytes": 91119,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_G5.dxf",
       "file": "drawings/RevG5/T6/B02L_G5.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 172342
+      "size_bytes": 172342,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_G5.pdf",
       "file": "drawings/RevG5/T6/B02L_G5.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 98203
+      "size_bytes": 98203,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_G5_flat.dxf",
       "file": "drawings/RevG5/T6/B02L_G5_flat.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 30406
+      "size_bytes": 30406,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_press_1.pdf",
       "file": "drawings/RevG5/T6/B02L_press_1.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 233367
+      "size_bytes": 233367,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_press_2.pdf",
       "file": "drawings/RevG5/T6/B02L_press_2.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 252599
+      "size_bytes": 252599,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_G5.dxf",
       "file": "drawings/RevG5/T6/B02R_G5.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 172348
+      "size_bytes": 172348,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_G5.pdf",
       "file": "drawings/RevG5/T6/B02R_G5.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 98474
+      "size_bytes": 98474,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_G5_flat.dxf",
       "file": "drawings/RevG5/T6/B02R_G5_flat.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 30355
+      "size_bytes": 30355,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_press_1.pdf",
       "file": "drawings/RevG5/T6/B02R_press_1.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 233393
+      "size_bytes": 233393,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_press_2.pdf",
       "file": "drawings/RevG5/T6/B02R_press_2.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 250302
+      "size_bytes": 250302,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_G5.dxf",
       "file": "drawings/RevG5/T6/B03L_G5.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 199510
+      "size_bytes": 199510,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_G5.pdf",
       "file": "drawings/RevG5/T6/B03L_G5.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 100073
+      "size_bytes": 100073,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_G5_flat.dxf",
       "file": "drawings/RevG5/T6/B03L_G5_flat.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 32764
+      "size_bytes": 32764,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_press_1.pdf",
       "file": "drawings/RevG5/T6/B03L_press_1.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 226857
+      "size_bytes": 226857,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_press_2.pdf",
       "file": "drawings/RevG5/T6/B03L_press_2.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 223229
+      "size_bytes": 223229,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_press_3.pdf",
       "file": "drawings/RevG5/T6/B03L_press_3.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 181630
+      "size_bytes": 181630,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_G5.dxf",
       "file": "drawings/RevG5/T6/B03R_G5.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 199205
+      "size_bytes": 199205,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_G5.pdf",
       "file": "drawings/RevG5/T6/B03R_G5.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 100120
+      "size_bytes": 100120,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_G5_flat.dxf",
       "file": "drawings/RevG5/T6/B03R_G5_flat.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 32747
+      "size_bytes": 32747,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_press_1.pdf",
       "file": "drawings/RevG5/T6/B03R_press_1.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 230602
+      "size_bytes": 230602,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_press_2.pdf",
       "file": "drawings/RevG5/T6/B03R_press_2.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 225387
+      "size_bytes": 225387,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_press_3.pdf",
       "file": "drawings/RevG5/T6/B03R_press_3.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 180997
+      "size_bytes": 180997,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "FEM_G5_B02.pdf",
       "file": "drawings/RevG5/T6/FEM_G5_B02.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 872110
+      "size_bytes": 872110,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "FEM_G5_B03.pdf",
       "file": "drawings/RevG5/T6/FEM_G5_B03.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 1130645
+      "size_bytes": 1130645,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G501.dxf",
       "file": "drawings/RevG5/T6/G501.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 61941
+      "size_bytes": 61941,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G501.pdf",
       "file": "drawings/RevG5/T6/G501.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 82760
+      "size_bytes": 82760,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G502.dxf",
       "file": "drawings/RevG5/T6/G502.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 528549
+      "size_bytes": 528549,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G502.pdf",
       "file": "drawings/RevG5/T6/G502.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 111755
+      "size_bytes": 111755,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G503.dxf",
       "file": "drawings/RevG5/T6/G503.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 34287
+      "size_bytes": 34287,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G503.pdf",
       "file": "drawings/RevG5/T6/G503.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 95064
+      "size_bytes": 95064,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G504.dxf",
       "file": "drawings/RevG5/T6/G504.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 44307
+      "size_bytes": 44307,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G504.pdf",
       "file": "drawings/RevG5/T6/G504.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 81187
+      "size_bytes": 81187,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G505.dxf",
       "file": "drawings/RevG5/T6/G505.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 30579
+      "size_bytes": 30579,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "G505.pdf",
       "file": "drawings/RevG5/T6/G505.pdf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 91505
+      "size_bytes": 91505,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02L_G5_SS400_T6_Q1_CUT.dxf",
       "file": "drawings/RevG5/T6/laser/B02L_G5_SS400_T6_Q1_CUT.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 26208
+      "size_bytes": 26208,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B02R_G5_SS400_T6_Q1_CUT.dxf",
       "file": "drawings/RevG5/T6/laser/B02R_G5_SS400_T6_Q1_CUT.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 26164
+      "size_bytes": 26164,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03L_G5_SS400_T6_Q1_CUT.dxf",
       "file": "drawings/RevG5/T6/laser/B03L_G5_SS400_T6_Q1_CUT.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 27776
+      "size_bytes": 27776,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     },
     {
       "name": "B03R_G5_SS400_T6_Q1_CUT.dxf",
       "file": "drawings/RevG5/T6/laser/B03R_G5_SS400_T6_Q1_CUT.dxf",
-      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지 · 6T 안",
-      "size_bytes": 27767
+      "size_bytes": 27767,
+      "note": "Rev G5 · 시제작(위치 맞춤 전용) · 강도 미달 · 탑승·주행 금지"
     }
   ],
+  "drawing_sets": [
+    {
+      "rev": "RevB",
+      "label": "Rev B",
+      "files": [
+        {
+          "name": "06_RevB.pdf",
+          "file": "drawings/RevB/06_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 346142,
+          "part": "06",
+          "variant": "합본",
+          "dir": ""
+        },
+        {
+          "name": "B02-P_RevB.pdf",
+          "file": "drawings/RevB/B02-P_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 47920,
+          "part": "B02-P",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "B02L_RevB.pdf",
+          "file": "drawings/RevB/B02L_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 53014,
+          "part": "B02L",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "B02R_RevB.pdf",
+          "file": "drawings/RevB/B02R_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 52979,
+          "part": "B02R",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "B03-A_RevB.pdf",
+          "file": "drawings/RevB/B03-A_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 46681,
+          "part": "B03-A",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "B03-B_RevB.pdf",
+          "file": "drawings/RevB/B03-B_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 46704,
+          "part": "B03-B",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "B03L_RevB.pdf",
+          "file": "drawings/RevB/B03L_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 52397,
+          "part": "B03L",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "B03R_RevB.pdf",
+          "file": "drawings/RevB/B03R_RevB.pdf",
+          "rev": "RevB",
+          "kind": "pdf",
+          "size_bytes": 52391,
+          "part": "B03R",
+          "variant": "",
+          "dir": ""
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevC",
+      "label": "Rev C",
+      "files": [
+        {
+          "name": "06_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/06_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 380018,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T3"
+        },
+        {
+          "name": "B02-P_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/B02-P_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 51493,
+          "part": "B02-P",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02L_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/B02L_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58866,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02R_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/B02R_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58824,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-A_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/B03-A_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 50136,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-B_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/B03-B_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 50161,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03L_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/B03L_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58311,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03R_RevC_T3.pdf",
+          "file": "drawings/RevC/T3/B03R_RevC_T3.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58234,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "06_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/06_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 379994,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T6"
+        },
+        {
+          "name": "B02-P_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/B02-P_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 51493,
+          "part": "B02-P",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/B02L_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58830,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/B02R_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58824,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-A_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/B03-A_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 50137,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-B_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/B03-B_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 50161,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/B03L_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58275,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevC_T6.pdf",
+          "file": "drawings/RevC/T6/B03R_RevC_T6.pdf",
+          "rev": "RevC",
+          "kind": "pdf",
+          "size_bytes": 58281,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevC1",
+      "label": "Rev C1",
+      "files": [
+        {
+          "name": "06_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/06_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 383310,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T3"
+        },
+        {
+          "name": "B02-P_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/B02-P_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 52128,
+          "part": "B02-P",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02L_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/B02L_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 59524,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02R_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/B02R_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 59479,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-A_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/B03-A_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 50162,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-B_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/B03-B_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 50193,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03L_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/B03L_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 58957,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03R_RevC1_T3.pdf",
+          "file": "drawings/RevC1/T3/B03R_RevC1_T3.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 58893,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "06_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/06_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 383280,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T6"
+        },
+        {
+          "name": "B02-P_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/B02-P_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 52127,
+          "part": "B02-P",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/B02L_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 59492,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/B02R_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 59478,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-A_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/B03-A_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 50160,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-B_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/B03-B_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 50192,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/B03L_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 58920,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevC1_T6.pdf",
+          "file": "drawings/RevC1/T6/B03R_RevC1_T6.pdf",
+          "rev": "RevC1",
+          "kind": "pdf",
+          "size_bytes": 58937,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevD",
+      "label": "Rev D",
+      "files": [
+        {
+          "name": "06_RevD_rail_sections.pdf",
+          "file": "drawings/RevD/06_RevD_rail_sections.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 134630,
+          "part": "06",
+          "variant": "rail_sections",
+          "dir": ""
+        },
+        {
+          "name": "06_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/06_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 462143,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T3"
+        },
+        {
+          "name": "B00-S_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B00-S_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 47886,
+          "part": "B00-S",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02-K_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B02-K_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 50526,
+          "part": "B02-K",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02-P_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B02-P_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 51633,
+          "part": "B02-P",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02L_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B02L_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 54828,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02R_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B02R_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 54820,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-A_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B03-A_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 49739,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-B_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B03-B_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 49763,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03L_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B03L_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 55385,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03R_RevD_T3.pdf",
+          "file": "drawings/RevD/T3/B03R_RevD_T3.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 55383,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "06_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/06_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 462126,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T6"
+        },
+        {
+          "name": "B00-S_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B00-S_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 47886,
+          "part": "B00-S",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02-K_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B02-K_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 50522,
+          "part": "B02-K",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02-P_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B02-P_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 51632,
+          "part": "B02-P",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B02L_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 54871,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B02R_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 54816,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-A_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B03-A_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 49737,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-B_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B03-B_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 49761,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B03L_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 55370,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevD_T6.pdf",
+          "file": "drawings/RevD/T6/B03R_RevD_T6.pdf",
+          "rev": "RevD",
+          "kind": "pdf",
+          "size_bytes": 55351,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevE",
+      "label": "Rev E",
+      "files": [
+        {
+          "name": "06_RevE_T3.pdf",
+          "file": "drawings/RevE/T3/06_RevE_T3.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 395828,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T3"
+        },
+        {
+          "name": "B02L_RevE_T3.pdf",
+          "file": "drawings/RevE/T3/B02L_RevE_T3.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 71297,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B02R_RevE_T3.pdf",
+          "file": "drawings/RevE/T3/B02R_RevE_T3.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 71226,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-A_RevE_T3.pdf",
+          "file": "drawings/RevE/T3/B03-A_RevE_T3.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 47975,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03-B_RevE_T3.pdf",
+          "file": "drawings/RevE/T3/B03-B_RevE_T3.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 47992,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03L_RevE_T3.pdf",
+          "file": "drawings/RevE/T3/B03L_RevE_T3.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 81201,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "B03R_RevE_T3.pdf",
+          "file": "drawings/RevE/T3/B03R_RevE_T3.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 81202,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T3"
+        },
+        {
+          "name": "06_RevE_T6.pdf",
+          "file": "drawings/RevE/T6/06_RevE_T6.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 397471,
+          "part": "06",
+          "variant": "합본",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_RevE_T6.pdf",
+          "file": "drawings/RevE/T6/B02L_RevE_T6.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 71699,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevE_T6.pdf",
+          "file": "drawings/RevE/T6/B02R_RevE_T6.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 71860,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-A_RevE_T6.pdf",
+          "file": "drawings/RevE/T6/B03-A_RevE_T6.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 47973,
+          "part": "B03-A",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03-B_RevE_T6.pdf",
+          "file": "drawings/RevE/T6/B03-B_RevE_T6.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 47991,
+          "part": "B03-B",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevE_T6.pdf",
+          "file": "drawings/RevE/T6/B03L_RevE_T6.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 81532,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevE_T6.pdf",
+          "file": "drawings/RevE/T6/B03R_RevE_T6.pdf",
+          "rev": "RevE",
+          "kind": "pdf",
+          "size_bytes": 81481,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevF",
+      "label": "Rev F",
+      "files": [
+        {
+          "name": "B02L_RevF_T6.pdf",
+          "file": "drawings/RevF/T6/B02L_RevF_T6.pdf",
+          "rev": "RevF",
+          "kind": "pdf",
+          "size_bytes": 72059,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevF_T6.pdf",
+          "file": "drawings/RevF/T6/B02R_RevF_T6.pdf",
+          "rev": "RevF",
+          "kind": "pdf",
+          "size_bytes": 72189,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevF_T6.pdf",
+          "file": "drawings/RevF/T6/B03L_RevF_T6.pdf",
+          "rev": "RevF",
+          "kind": "pdf",
+          "size_bytes": 82006,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevF_T6.pdf",
+          "file": "drawings/RevF/T6/B03R_RevF_T6.pdf",
+          "rev": "RevF",
+          "kind": "pdf",
+          "size_bytes": 81981,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevG",
+      "label": "Rev G",
+      "files": [
+        {
+          "name": "06_RevG_T6.pdf",
+          "file": "drawings/RevG/06_RevG_T6.pdf",
+          "rev": "RevG",
+          "kind": "pdf",
+          "size_bytes": 838088,
+          "part": "06",
+          "variant": "합본",
+          "dir": ""
+        },
+        {
+          "name": "B02L_RevG_T6.pdf",
+          "file": "drawings/RevG/T6/B02L_RevG_T6.pdf",
+          "rev": "RevG",
+          "kind": "pdf",
+          "size_bytes": 160525,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevG_T6.pdf",
+          "file": "drawings/RevG/T6/B02R_RevG_T6.pdf",
+          "rev": "RevG",
+          "kind": "pdf",
+          "size_bytes": 160922,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevG_T6.pdf",
+          "file": "drawings/RevG/T6/B03L_RevG_T6.pdf",
+          "rev": "RevG",
+          "kind": "pdf",
+          "size_bytes": 155563,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevG_T6.pdf",
+          "file": "drawings/RevG/T6/B03R_RevG_T6.pdf",
+          "rev": "RevG",
+          "kind": "pdf",
+          "size_bytes": 155941,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G05_assembly.pdf",
+          "file": "drawings/RevG/T6/G05_assembly.pdf",
+          "rev": "RevG",
+          "kind": "pdf",
+          "size_bytes": 114122,
+          "part": "G05",
+          "variant": "assembly",
+          "dir": "T6"
+        },
+        {
+          "name": "G06_limits.pdf",
+          "file": "drawings/RevG/T6/G06_limits.pdf",
+          "rev": "RevG",
+          "kind": "pdf",
+          "size_bytes": 97036,
+          "part": "G06",
+          "variant": "limits",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevG1",
+      "label": "Rev G1",
+      "files": [
+        {
+          "name": "06_RevG1_T6.pdf",
+          "file": "drawings/RevG1/06_RevG1_T6.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 955421,
+          "part": "06",
+          "variant": "합본",
+          "dir": ""
+        },
+        {
+          "name": "B02L_RevG1_T6.pdf",
+          "file": "drawings/RevG1/T6/B02L_RevG1_T6.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 159386,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevG1_T6.pdf",
+          "file": "drawings/RevG1/T6/B02R_RevG1_T6.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 159691,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevG1_T6.pdf",
+          "file": "drawings/RevG1/T6/B03L_RevG1_T6.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 175824,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevG1_T6.pdf",
+          "file": "drawings/RevG1/T6/B03R_RevG1_T6.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 175963,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G05_assembly.pdf",
+          "file": "drawings/RevG1/T6/G05_assembly.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 112262,
+          "part": "G05",
+          "variant": "assembly",
+          "dir": "T6"
+        },
+        {
+          "name": "G06_limits.pdf",
+          "file": "drawings/RevG1/T6/G06_limits.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 97861,
+          "part": "G06",
+          "variant": "limits",
+          "dir": "T6"
+        },
+        {
+          "name": "G07_marks.pdf",
+          "file": "drawings/RevG1/T6/G07_marks.pdf",
+          "rev": "RevG1",
+          "kind": "pdf",
+          "size_bytes": 81437,
+          "part": "G07",
+          "variant": "marks",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevG2",
+      "label": "Rev G2",
+      "files": [
+        {
+          "name": "06_RevG2_T6.pdf",
+          "file": "drawings/RevG2/06_RevG2_T6.pdf",
+          "rev": "RevG2",
+          "kind": "pdf",
+          "size_bytes": 689082,
+          "part": "06",
+          "variant": "합본",
+          "dir": ""
+        },
+        {
+          "name": "B02L_RevG2_T6.pdf",
+          "file": "drawings/RevG2/T6/B02L_RevG2_T6.pdf",
+          "rev": "RevG2",
+          "kind": "pdf",
+          "size_bytes": 167117,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_RevG2_T6.pdf",
+          "file": "drawings/RevG2/T6/B02R_RevG2_T6.pdf",
+          "rev": "RevG2",
+          "kind": "pdf",
+          "size_bytes": 170460,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_RevG2_T6.pdf",
+          "file": "drawings/RevG2/T6/B03L_RevG2_T6.pdf",
+          "rev": "RevG2",
+          "kind": "pdf",
+          "size_bytes": 175550,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_RevG2_T6.pdf",
+          "file": "drawings/RevG2/T6/B03R_RevG2_T6.pdf",
+          "rev": "RevG2",
+          "kind": "pdf",
+          "size_bytes": 179016,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G2_05_contact.pdf",
+          "file": "drawings/RevG2/T6/G2_05_contact.pdf",
+          "rev": "RevG2",
+          "kind": "pdf",
+          "size_bytes": 93655,
+          "part": "G2",
+          "variant": "05_contact",
+          "dir": "T6"
+        },
+        {
+          "name": "G2_06_limits.pdf",
+          "file": "drawings/RevG2/T6/G2_06_limits.pdf",
+          "rev": "RevG2",
+          "kind": "pdf",
+          "size_bytes": 97521,
+          "part": "G2",
+          "variant": "06_limits",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevG3",
+      "label": "Rev G3",
+      "files": [
+        {
+          "name": "06_RevG3_T6.pdf",
+          "file": "drawings/RevG3/06_RevG3_T6.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 1864954,
+          "part": "06",
+          "variant": "합본",
+          "dir": ""
+        },
+        {
+          "name": "press_sequence.pdf",
+          "file": "drawings/RevG3/press_sequence.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 1475529,
+          "part": "press",
+          "variant": "sequence",
+          "dir": ""
+        },
+        {
+          "name": "B02L_G3.pdf",
+          "file": "drawings/RevG3/T6/B02L_G3.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 102939,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_formed.pdf",
+          "file": "drawings/RevG3/T6/B02L_formed.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 96159,
+          "part": "B02L",
+          "variant": "formed",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_press_1.pdf",
+          "file": "drawings/RevG3/T6/B02L_press_1.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 213952,
+          "part": "B02L",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_G3.pdf",
+          "file": "drawings/RevG3/T6/B02R_G3.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 103127,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_formed.pdf",
+          "file": "drawings/RevG3/T6/B02R_formed.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 96354,
+          "part": "B02R",
+          "variant": "formed",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_press_1.pdf",
+          "file": "drawings/RevG3/T6/B02R_press_1.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 214386,
+          "part": "B02R",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_G3.pdf",
+          "file": "drawings/RevG3/T6/B03L_G3.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 104857,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_formed.pdf",
+          "file": "drawings/RevG3/T6/B03L_formed.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 93417,
+          "part": "B03L",
+          "variant": "formed",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_1.pdf",
+          "file": "drawings/RevG3/T6/B03L_press_1.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 214282,
+          "part": "B03L",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_2.pdf",
+          "file": "drawings/RevG3/T6/B03L_press_2.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 226173,
+          "part": "B03L",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_3.pdf",
+          "file": "drawings/RevG3/T6/B03L_press_3.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 253769,
+          "part": "B03L",
+          "variant": "press_3",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_G3.pdf",
+          "file": "drawings/RevG3/T6/B03R_G3.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 104818,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_formed.pdf",
+          "file": "drawings/RevG3/T6/B03R_formed.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 93582,
+          "part": "B03R",
+          "variant": "formed",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_1.pdf",
+          "file": "drawings/RevG3/T6/B03R_press_1.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 217001,
+          "part": "B03R",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_2.pdf",
+          "file": "drawings/RevG3/T6/B03R_press_2.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 224717,
+          "part": "B03R",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_3.pdf",
+          "file": "drawings/RevG3/T6/B03R_press_3.pdf",
+          "rev": "RevG3",
+          "kind": "pdf",
+          "size_bytes": 253760,
+          "part": "B03R",
+          "variant": "press_3",
+          "dir": "T6"
+        }
+      ],
+      "latest": false,
+      "dxf_included": false
+    },
+    {
+      "rev": "RevG4",
+      "label": "Rev G4",
+      "files": [
+        {
+          "name": "06_RevG4_T6.pdf",
+          "file": "drawings/RevG4/06_RevG4_T6.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 6250851,
+          "part": "06",
+          "variant": "합본",
+          "dir": ""
+        },
+        {
+          "name": "FEM_G3_G4.pdf",
+          "file": "drawings/RevG4/FEM_G3_G4.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 3886693,
+          "part": "FEM",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "press_sequence.pdf",
+          "file": "drawings/RevG4/press_sequence.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 2087265,
+          "part": "press",
+          "variant": "sequence",
+          "dir": ""
+        },
+        {
+          "name": "B02L_G4.dxf",
+          "file": "drawings/RevG4/T6/B02L_G4.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 139970,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_G4.pdf",
+          "file": "drawings/RevG4/T6/B02L_G4.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 96654,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_G4_flat.dxf",
+          "file": "drawings/RevG4/T6/B02L_G4_flat.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 28112,
+          "part": "B02L",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_press_1.pdf",
+          "file": "drawings/RevG4/T6/B02L_press_1.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 216391,
+          "part": "B02L",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_press_2.pdf",
+          "file": "drawings/RevG4/T6/B02L_press_2.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 241353,
+          "part": "B02L",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B02LZ_G4.dxf",
+          "file": "drawings/RevG4/T6/B02LZ_G4.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 118087,
+          "part": "B02LZ",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02LZ_G4.pdf",
+          "file": "drawings/RevG4/T6/B02LZ_G4.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 96418,
+          "part": "B02LZ",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02LZ_G4_flat.dxf",
+          "file": "drawings/RevG4/T6/B02LZ_G4_flat.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 26087,
+          "part": "B02LZ",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B02LZ_press_1.pdf",
+          "file": "drawings/RevG4/T6/B02LZ_press_1.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 211198,
+          "part": "B02LZ",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B02LZ_press_2.pdf",
+          "file": "drawings/RevG4/T6/B02LZ_press_2.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 118170,
+          "part": "B02LZ",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_G4.dxf",
+          "file": "drawings/RevG4/T6/B02R_G4.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 140099,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_G4.pdf",
+          "file": "drawings/RevG4/T6/B02R_G4.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 96855,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_G4_flat.dxf",
+          "file": "drawings/RevG4/T6/B02R_G4_flat.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 28092,
+          "part": "B02R",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_press_1.pdf",
+          "file": "drawings/RevG4/T6/B02R_press_1.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 216755,
+          "part": "B02R",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_press_2.pdf",
+          "file": "drawings/RevG4/T6/B02R_press_2.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 242065,
+          "part": "B02R",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B02RZ_G4.dxf",
+          "file": "drawings/RevG4/T6/B02RZ_G4.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 116436,
+          "part": "B02RZ",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02RZ_G4.pdf",
+          "file": "drawings/RevG4/T6/B02RZ_G4.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 96547,
+          "part": "B02RZ",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02RZ_G4_flat.dxf",
+          "file": "drawings/RevG4/T6/B02RZ_G4_flat.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 25255,
+          "part": "B02RZ",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B02RZ_press_1.pdf",
+          "file": "drawings/RevG4/T6/B02RZ_press_1.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 211427,
+          "part": "B02RZ",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B02RZ_press_2.pdf",
+          "file": "drawings/RevG4/T6/B02RZ_press_2.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 115492,
+          "part": "B02RZ",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_G4.dxf",
+          "file": "drawings/RevG4/T6/B03L_G4.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 162559,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_G4.pdf",
+          "file": "drawings/RevG4/T6/B03L_G4.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 98213,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_G4_flat.dxf",
+          "file": "drawings/RevG4/T6/B03L_G4_flat.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 30243,
+          "part": "B03L",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_1.pdf",
+          "file": "drawings/RevG4/T6/B03L_press_1.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 211399,
+          "part": "B03L",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_2.pdf",
+          "file": "drawings/RevG4/T6/B03L_press_2.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 214126,
+          "part": "B03L",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_3.pdf",
+          "file": "drawings/RevG4/T6/B03L_press_3.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 173033,
+          "part": "B03L",
+          "variant": "press_3",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_G4.dxf",
+          "file": "drawings/RevG4/T6/B03R_G4.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 162367,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_G4.pdf",
+          "file": "drawings/RevG4/T6/B03R_G4.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 98220,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_G4_flat.dxf",
+          "file": "drawings/RevG4/T6/B03R_G4_flat.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 30249,
+          "part": "B03R",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_1.pdf",
+          "file": "drawings/RevG4/T6/B03R_press_1.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 213970,
+          "part": "B03R",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_2.pdf",
+          "file": "drawings/RevG4/T6/B03R_press_2.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 214914,
+          "part": "B03R",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_3.pdf",
+          "file": "drawings/RevG4/T6/B03R_press_3.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 173502,
+          "part": "B03R",
+          "variant": "press_3",
+          "dir": "T6"
+        },
+        {
+          "name": "FEM_G3_B02.pdf",
+          "file": "drawings/RevG4/T6/FEM_G3_B02.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 725785,
+          "part": "FEM",
+          "variant": "B02",
+          "dir": "T6"
+        },
+        {
+          "name": "FEM_G4_B02.pdf",
+          "file": "drawings/RevG4/T6/FEM_G4_B02.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 772253,
+          "part": "FEM",
+          "variant": "B02",
+          "dir": "T6"
+        },
+        {
+          "name": "FEM_G4_B02Z.pdf",
+          "file": "drawings/RevG4/T6/FEM_G4_B02Z.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 419854,
+          "part": "FEM",
+          "variant": "B02Z",
+          "dir": "T6"
+        },
+        {
+          "name": "FEM_G3_B03.pdf",
+          "file": "drawings/RevG4/T6/FEM_G3_B03.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 1092894,
+          "part": "FEM",
+          "variant": "B03",
+          "dir": "T6"
+        },
+        {
+          "name": "FEM_G4_B03.pdf",
+          "file": "drawings/RevG4/T6/FEM_G4_B03.pdf",
+          "rev": "RevG4",
+          "kind": "pdf",
+          "size_bytes": 1104556,
+          "part": "FEM",
+          "variant": "B03",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_G4_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG4/T6/laser/B02L_G4_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 23912,
+          "part": "B02L",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B02LZ_G4_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG4/T6/laser/B02LZ_G4_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 23137,
+          "part": "B02LZ",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B02R_G4_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG4/T6/laser/B02R_G4_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 23900,
+          "part": "B02R",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B02RZ_G4_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG4/T6/laser/B02RZ_G4_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 22506,
+          "part": "B02RZ",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B03L_G4_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG4/T6/laser/B03L_G4_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 25251,
+          "part": "B03L",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B03R_G4_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG4/T6/laser/B03R_G4_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG4",
+          "kind": "dxf",
+          "size_bytes": 25269,
+          "part": "B03R",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        }
+      ],
+      "latest": false,
+      "dxf_included": true
+    },
+    {
+      "rev": "RevG5",
+      "label": "Rev G5",
+      "files": [
+        {
+          "name": "06_RevG5_T6.pdf",
+          "file": "drawings/RevG5/06_RevG5_T6.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 4377956,
+          "part": "06",
+          "variant": "합본",
+          "dir": ""
+        },
+        {
+          "name": "FEM_G5.pdf",
+          "file": "drawings/RevG5/FEM_G5.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 1935086,
+          "part": "FEM",
+          "variant": "",
+          "dir": ""
+        },
+        {
+          "name": "press_sequence.pdf",
+          "file": "drawings/RevG5/press_sequence.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 1804826,
+          "part": "press",
+          "variant": "sequence",
+          "dir": ""
+        },
+        {
+          "name": "two_stage.pdf",
+          "file": "drawings/RevG5/two_stage.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 91119,
+          "part": "two",
+          "variant": "stage",
+          "dir": ""
+        },
+        {
+          "name": "B02L_G5.dxf",
+          "file": "drawings/RevG5/T6/B02L_G5.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 172342,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_G5.pdf",
+          "file": "drawings/RevG5/T6/B02L_G5.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 98203,
+          "part": "B02L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_G5_flat.dxf",
+          "file": "drawings/RevG5/T6/B02L_G5_flat.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 30406,
+          "part": "B02L",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_press_1.pdf",
+          "file": "drawings/RevG5/T6/B02L_press_1.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 233367,
+          "part": "B02L",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_press_2.pdf",
+          "file": "drawings/RevG5/T6/B02L_press_2.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 252599,
+          "part": "B02L",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_G5.dxf",
+          "file": "drawings/RevG5/T6/B02R_G5.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 172348,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_G5.pdf",
+          "file": "drawings/RevG5/T6/B02R_G5.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 98474,
+          "part": "B02R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_G5_flat.dxf",
+          "file": "drawings/RevG5/T6/B02R_G5_flat.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 30355,
+          "part": "B02R",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_press_1.pdf",
+          "file": "drawings/RevG5/T6/B02R_press_1.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 233393,
+          "part": "B02R",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B02R_press_2.pdf",
+          "file": "drawings/RevG5/T6/B02R_press_2.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 250302,
+          "part": "B02R",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_G5.dxf",
+          "file": "drawings/RevG5/T6/B03L_G5.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 199510,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_G5.pdf",
+          "file": "drawings/RevG5/T6/B03L_G5.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 100073,
+          "part": "B03L",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_G5_flat.dxf",
+          "file": "drawings/RevG5/T6/B03L_G5_flat.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 32764,
+          "part": "B03L",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_1.pdf",
+          "file": "drawings/RevG5/T6/B03L_press_1.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 226857,
+          "part": "B03L",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_2.pdf",
+          "file": "drawings/RevG5/T6/B03L_press_2.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 223229,
+          "part": "B03L",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03L_press_3.pdf",
+          "file": "drawings/RevG5/T6/B03L_press_3.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 181630,
+          "part": "B03L",
+          "variant": "press_3",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_G5.dxf",
+          "file": "drawings/RevG5/T6/B03R_G5.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 199205,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_G5.pdf",
+          "file": "drawings/RevG5/T6/B03R_G5.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 100120,
+          "part": "B03R",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_G5_flat.dxf",
+          "file": "drawings/RevG5/T6/B03R_G5_flat.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 32747,
+          "part": "B03R",
+          "variant": "flat",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_1.pdf",
+          "file": "drawings/RevG5/T6/B03R_press_1.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 230602,
+          "part": "B03R",
+          "variant": "press_1",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_2.pdf",
+          "file": "drawings/RevG5/T6/B03R_press_2.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 225387,
+          "part": "B03R",
+          "variant": "press_2",
+          "dir": "T6"
+        },
+        {
+          "name": "B03R_press_3.pdf",
+          "file": "drawings/RevG5/T6/B03R_press_3.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 180997,
+          "part": "B03R",
+          "variant": "press_3",
+          "dir": "T6"
+        },
+        {
+          "name": "FEM_G5_B02.pdf",
+          "file": "drawings/RevG5/T6/FEM_G5_B02.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 872110,
+          "part": "FEM",
+          "variant": "B02",
+          "dir": "T6"
+        },
+        {
+          "name": "FEM_G5_B03.pdf",
+          "file": "drawings/RevG5/T6/FEM_G5_B03.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 1130645,
+          "part": "FEM",
+          "variant": "B03",
+          "dir": "T6"
+        },
+        {
+          "name": "G501.dxf",
+          "file": "drawings/RevG5/T6/G501.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 61941,
+          "part": "G501",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G501.pdf",
+          "file": "drawings/RevG5/T6/G501.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 82760,
+          "part": "G501",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G502.dxf",
+          "file": "drawings/RevG5/T6/G502.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 528549,
+          "part": "G502",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G502.pdf",
+          "file": "drawings/RevG5/T6/G502.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 111755,
+          "part": "G502",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G503.dxf",
+          "file": "drawings/RevG5/T6/G503.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 34287,
+          "part": "G503",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G503.pdf",
+          "file": "drawings/RevG5/T6/G503.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 95064,
+          "part": "G503",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G504.dxf",
+          "file": "drawings/RevG5/T6/G504.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 44307,
+          "part": "G504",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G504.pdf",
+          "file": "drawings/RevG5/T6/G504.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 81187,
+          "part": "G504",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G505.dxf",
+          "file": "drawings/RevG5/T6/G505.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 30579,
+          "part": "G505",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "G505.pdf",
+          "file": "drawings/RevG5/T6/G505.pdf",
+          "rev": "RevG5",
+          "kind": "pdf",
+          "size_bytes": 91505,
+          "part": "G505",
+          "variant": "",
+          "dir": "T6"
+        },
+        {
+          "name": "B02L_G5_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG5/T6/laser/B02L_G5_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 26208,
+          "part": "B02L",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B02R_G5_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG5/T6/laser/B02R_G5_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 26164,
+          "part": "B02R",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B03L_G5_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG5/T6/laser/B03L_G5_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 27776,
+          "part": "B03L",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        },
+        {
+          "name": "B03R_G5_SS400_T6_Q1_CUT.dxf",
+          "file": "drawings/RevG5/T6/laser/B03R_G5_SS400_T6_Q1_CUT.dxf",
+          "rev": "RevG5",
+          "kind": "dxf",
+          "size_bytes": 27767,
+          "part": "B03R",
+          "variant": "SS400_Q1_CUT",
+          "dir": "T6/laser"
+        }
+      ],
+      "latest": true,
+      "dxf_included": true
+    }
+  ],
+  "drawing_std": {
+    "file": "drawings/STANDARD.md",
+    "layers": {
+      "FRAME": {
+        "kind": "윤곽선",
+        "use": "도면 영역",
+        "aci": "4 하늘",
+        "ltype": "CONTINUOUS"
+      },
+      "OUTLINE": {
+        "kind": "외형선",
+        "use": "보이는 부분의 모양",
+        "aci": "3 초록",
+        "ltype": "CONTINUOUS"
+      },
+      "HIDDEN": {
+        "kind": "숨은선",
+        "use": "보이지 않는 부분",
+        "aci": "2 노랑",
+        "ltype": "HIDDEN (점선)"
+      },
+      "CENTER": {
+        "kind": "기준선/피치선",
+        "use": "위치 기준·피치",
+        "aci": "1",
+        "ltype": "CENTER"
+      },
+      "DIM": {
+        "kind": "치수선·치수보조선·지시선",
+        "use": "치수 기입",
+        "aci": "1 빨강 (또는 5 파랑)",
+        "ltype": "CONTINUOUS"
+      },
+      "HATCH": {
+        "kind": "해칭",
+        "use": "절단면",
+        "aci": "1",
+        "ltype": "CONTINUOUS"
+      },
+      "CUTLINE": {
+        "kind": "절단선",
+        "use": "단면 절단 위치",
+        "aci": "1",
+        "ltype": "CENTER"
+      },
+      "PHANTOM": {
+        "kind": "가상선(전·후 형상)",
+        "use": "인접 부품·가동 한계",
+        "aci": "6 마젠타",
+        "ltype": "PHANTOM"
+      },
+      "BEND": {
+        "kind": "절곡선(전개도)",
+        "use": "전개도의 굽힘 중심선(방향·각도·R 주기 부착)",
+        "aci": "6 마젠타 [결정]",
+        "ltype": "CENTER"
+      },
+      "BREAK": {
+        "kind": "파단선",
+        "use": "일부 생략",
+        "aci": "1",
+        "ltype": "CONTINUOUS"
+      },
+      "TEXT": {
+        "kind": "문자·주기",
+        "use": "표 §4",
+        "aci": "7 흰/검정",
+        "ltype": "—"
+      },
+      "TITLE": {
+        "kind": "표제란·부품란",
+        "use": "표제란",
+        "aci": "7",
+        "ltype": "CONTINUOUS"
+      },
+      "HOLD_NONCUT": {
+        "kind": "기준 참고(추정치·확인필요)",
+        "use": "**확인 필요 표시**",
+        "aci": "8 회색",
+        "ltype": "DASHED [결정]"
+      }
+    }
+  },
   "warning": "⚠ Rev G5 시제작(위치 맞춤 전용) — 강도 미달, 탑승·주행 금지",
   "door_ref": {
     "source": "02 trace.md §11 (2026-12-16) — 닫힌 슬라이딩도어 안쪽 면 재구성(door_inner_ref_L/R, 검사·참고 전용)",

@@ -151,3 +151,22 @@ table.ch-t { display:table; width:auto; font-size:12px; margin:4px 0; } table.ch
 .ch-received { background:#dce8ff; color:#103a80; } .ch-assigned { background:#e6dcff; color:#40206e; } .ch-in_progress { background:#fff0c9; color:#6b4a00; }
 .ch-done { background:#d3f0dc; color:#0f5a28; } .ch-hold { background:#fadada; color:#7a1414; } .ch-wait, .ch-note { background:var(--btn); }
 .ch-li { padding:6px 0; border-bottom:1px solid var(--line); font-size:13px; }
+
+/* 도면 탭 */
+body.dwg-page { display:flex; flex-direction:column; height:100%; }
+#dwgApp { display:flex; flex:1; min-height:0; }
+#dList { width:300px; overflow:auto; background:var(--panel); border-right:1px solid var(--line); padding:8px 12px; }
+#dSearch { width:100%; background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:6px 8px; font:inherit; margin-bottom:6px; }
+.d-files { display:flex; flex-direction:column; } .d-file { display:block; padding:3px 4px; color:var(--fg); text-decoration:none; font-size:12.5px; border-radius:4px; word-break:break-all; }
+.d-file:hover { background:var(--btn); } .d-file.on { background:var(--acc); color:#fff; } .d-file.on .dim { color:#e0ecff; }
+.d-k { display:inline-block; font-size:10px; padding:0 4px; border-radius:3px; background:#b3261e; color:#fff; } .d-k.dk-dxf { background:#1f6fd1; }
+#dMain { flex:1; min-width:0; display:flex; flex-direction:column; }
+#dBar { display:flex; align-items:center; gap:10px; flex-wrap:wrap; padding:6px 12px; border-bottom:1px solid var(--line); background:var(--panel); }
+#dPanes { flex:1; display:flex; min-height:0; } #dPanes .d-pane { flex:1; min-width:0; display:flex; flex-direction:column; border-right:1px solid var(--line); }
+.d-pane-h { padding:4px 10px; font-size:13px; border-bottom:1px solid var(--line); } .d-pane-b { flex:1; min-height:0; display:flex; flex-direction:column; }
+.d-tool { display:flex; gap:6px; align-items:center; flex-wrap:wrap; padding:5px 8px; border-bottom:1px solid var(--line); } .d-tool button { padding:3px 9px; font-size:12px; } .d-tool .pg { font-size:12px; min-width:54px; text-align:center; }
+.d-scroll { flex:1; overflow:auto; background:#777; padding:8px; } .d-scroll canvas { background:#fff; display:block; margin:0 auto; }
+.d-dxf { flex:1; display:flex; min-height:0; } .d-cv { flex:1; min-width:0; position:relative; } .d-cv canvas { position:absolute; inset:0; touch-action:none; cursor:crosshair; }
+.d-layers { width:230px; overflow:auto; border-left:1px solid var(--line); padding:6px 8px; font-size:12px; } .d-ly { display:block; margin:2px 0; } .d-ly i { display:inline-block; width:12px; height:12px; border:1px solid var(--line); vertical-align:middle; margin:0 4px; }
+.d-ks { background:#2e9e5b; color:#fff; font-size:10px; padding:0 4px; border-radius:3px; }
+@media (max-width: 760px) { #dwgApp { flex-direction:column; } #dList { width:100%; max-height:35%; border-right:0; border-bottom:1px solid var(--line); } #dList.collapsed { max-height:44px; overflow:hidden; } #dPanes { flex-direction:column; } .d-layers { width:120px; } }

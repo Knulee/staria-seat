@@ -17,7 +17,10 @@ function inline(s) {
   s = s.replace(/(^|[\s(])((?:https?:\/\/[^\s<)]+)|(?:models\/[^\s<)，,]+))/g, (m, p, u) => p + link(u, u));
   return s;
 }
+const isDwg = (u) => /^models\/.*\.(pdf|dxf)(\?|$)/i.test(u);
+const dwgUrl = (u, cmp) => 'drawings.html?f=' + encodeURIComponent(u) + (cmp ? '&cmp=' + encodeURIComponent(cmp) : '');
 function link(u, t) {
+  if (isDwg(u)) return `<a href="${dwgUrl(u)}">${t}</a>`;   // 도면은 도면 탭에서 열기
   const dl = /^models\//.test(u) ? ` download="${u.split('/').pop()}"` : ' target="_blank" rel="noopener noreferrer"';
   return `<a href="${u}"${dl}>${t}</a>`;
 }
@@ -63,7 +66,7 @@ function cardHtml(m) {
   const st = m.crStatus || (m.cr ? 'received' : null);
   let h = `<div class="ch-card"><div class="ch-card-h"><b>${esc(m.cr || '요청')}</b> ${st ? chip(st) : '<span class="ch-chip ch-wait">접수 확인 중</span>'}${m.dept ? ` <span class="dim">· ${esc(m.dept)}</span>` : ''}</div>`;
   h += `<div class="ch-card-b">${esc(m.text).replace(/\n/g, '<br>')}</div>`;
-  if (m.history && m.history.length) h += '<ul class="ch-tl">' + m.history.map(x => `<li>${chip(x.status)} ${x.msg ? esc(x.msg) : ''}${(x.links || []).map(l => ` <a href="${esc(l.url)}"${/^models\//.test(l.url) ? ` download="${esc(l.url.split('/').pop())}"` : ' target="_blank" rel="noopener noreferrer"'}>${esc(l.title)}</a>`).join('')}<span class="dim"> ${new Date(x.ts * 1000 || x.t || Date.now()).toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' })}</span></li>`).join('') + '</ul>';
+  if (m.history && m.history.length) h += '<ul class="ch-tl">' + m.history.map(x => `<li>${chip(x.status)} ${x.msg ? esc(x.msg) : ''}${(x.links || []).map(l => isDwg(l.url) ? ` <a href="${dwgUrl(l.url)}">${esc(l.title)}</a>` : ` <a href="${esc(l.url)}"${/^models\//.test(l.url) ? ` download="${esc(l.url.split('/').pop())}"` : ' target="_blank" rel="noopener noreferrer"'}>${esc(l.title)}</a>`).join('')}${x.drawing ? ` <a class="ch-dwg" href="${dwgUrl(x.drawing)}">📐 변경된 도면</a>` : ''}${x.drawing && x.prev_drawing ? ` <a class="ch-dwg" href="${dwgUrl(x.drawing, x.prev_drawing)}">↔ 이전 리비전과 비교</a>` : ''}<span class="dim"> ${new Date(x.ts * 1000 || x.t || Date.now()).toLocaleTimeString('ko-KR', { hour: '2-digit', minute: '2-digit' })}</span></li>`).join('') + '</ul>';
   return h + '</div>';
 }
 function render() {
@@ -98,7 +101,7 @@ function onOut(d) {
     if (!m) { m = { id: d.id || 'stub_' + d.cr, kind: 'request', text: '(이 기기에 요청문 없음 — 다른 기기/브라우저에서 보낸 요청)', ts: (d.ts || 0) * 1000, status: 'ack', stub: true }; msgs.push(m); }
     m.cr = d.cr; m.kind = 'request'; if (d.dept) m.dept = d.dept; if (d.status !== 'note') m.crStatus = d.status;
     m.history ||= [];
-    if (!m.history.some(x => x.ts === d.ts && x.status === d.status && x.msg === d.msg)) m.history.push({ status: d.status, msg: d.msg || '', links: d.links || [], ts: d.ts || 0 });
+    if (!m.history.some(x => x.ts === d.ts && x.status === d.status && x.msg === d.msg)) m.history.push({ status: d.status, msg: d.msg || '', links: d.links || [], drawing: d.drawing || '', prev_drawing: d.prev_drawing || '', ts: d.ts || 0 });
     lastHb = Math.max(lastHb, Date.now() - 1000); save(msgs); render(); setStat(); return;
   }
   const m = msgs.find(x => x.id === d.id); if (!m) return;
