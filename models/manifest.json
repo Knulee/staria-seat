@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T20:20:36",
+  "generated": "2026-12-15T20:22:53",
   "unit": "mm",
   "parts": [
     {
@@ -605,22 +605,22 @@
   ],
   "drawings": [
     {
-      "name": "B02",
+      "name": "B02.dxf",
       "file": "drawings/B02.dxf",
       "size_bytes": 103414
     },
     {
-      "name": "B02",
+      "name": "B02.pdf",
       "file": "drawings/B02.pdf",
       "size_bytes": 44595
     },
     {
-      "name": "B03",
+      "name": "B03.dxf",
       "file": "drawings/B03.dxf",
       "size_bytes": 103370
     },
     {
-      "name": "B03",
+      "name": "B03.pdf",
       "file": "drawings/B03.pdf",
       "size_bytes": 44392
     }

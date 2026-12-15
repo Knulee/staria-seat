@@ -29,6 +29,7 @@ export function md(text) {
     out.push(line.trim() ? '<p>' + inline(line.replace(/^#+\s*/, '')) + '</p>' : '');
   }
   if (list) out.push('</ul>');
+  if (tbl) out.push('</table>');
   return out.join('');
 }
 
