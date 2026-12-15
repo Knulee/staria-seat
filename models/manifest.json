@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:15:11",
+  "generated": "2026-12-16T01:23:39",
   "unit": "mm",
   "parts": [
     {
@@ -247,6 +247,66 @@
       "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
       "glb": "glb/06_bracket/RevG1/T6/seat4_lower_trial.glb",
       "glb_size": 196464
+    },
+    {
+      "id": "02_interior/ref_doors/door_closed_L",
+      "name": "door_closed_L",
+      "file": "02_interior/ref_doors/door_closed_L.stl",
+      "step": null,
+      "category": "doorref",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1401.5,
+        858.0,
+        -0.0
+      ],
+      "bbox_max": [
+        2468.5,
+        969.0,
+        693.0
+      ],
+      "size": [
+        1067.0,
+        111.0,
+        693.0
+      ],
+      "triangles": 7052,
+      "size_bytes": 352684,
+      "glb": "glb/02_interior/ref_doors/door_closed_L.glb",
+      "glb_size": 21704
+    },
+    {
+      "id": "02_interior/ref_doors/door_closed_R",
+      "name": "door_closed_R",
+      "file": "02_interior/ref_doors/door_closed_R.stl",
+      "step": null,
+      "category": "doorref",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1401.5,
+        -969.0,
+        -0.0
+      ],
+      "bbox_max": [
+        2468.5,
+        -858.0,
+        693.0
+      ],
+      "size": [
+        1067.0,
+        111.0,
+        693.0
+      ],
+      "triangles": 7052,
+      "size_bytes": 352684,
+      "glb": "glb/02_interior/ref_doors/door_closed_R.glb",
+      "glb_size": 21628
     },
     {
       "id": "09_fasteners/FB_M10x1.25x25",
@@ -2812,5 +2872,5 @@
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
   "initial_bytes": 3354848,
-  "glb_total_bytes": 4756540
+  "glb_total_bytes": 4799872
 }
