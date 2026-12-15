@@ -53,7 +53,7 @@ export function initChrome() {
   };
   h.appendChild(b);
   const n = document.createElement('div'); n.id = 'notice';
-  n.innerHTML = '※ 치수는 실측 전 가정값을 포함합니다. · <a href="parts.html"><b>현장 측정표 (먼저 재주세요)</b></a>';
+  n.textContent = '※ 치수는 실측 전 가정값을 포함합니다.';
   h.after(n);
 }
 initChrome();
