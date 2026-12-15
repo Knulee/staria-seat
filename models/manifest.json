@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T20:34:57",
+  "generated": "2026-12-15T20:35:26",
   "unit": "mm",
   "parts": [
     {
@@ -305,7 +305,7 @@
       "file": "06_bracket/seat1_lower.stl",
       "step": "06_bracket/seat1_lower.step",
       "category": "bracket",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 1,
       "bbox_min": [
@@ -332,7 +332,7 @@
       "file": "06_bracket/seat2_lower.stl",
       "step": "06_bracket/seat2_lower.step",
       "category": "bracket",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 2,
       "bbox_min": [
@@ -359,7 +359,7 @@
       "file": "06_bracket/seat3_lower.stl",
       "step": "06_bracket/seat3_lower.step",
       "category": "bracket",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 3,
       "bbox_min": [
@@ -386,7 +386,7 @@
       "file": "06_bracket/seat4_lower.stl",
       "step": "06_bracket/seat4_lower.step",
       "category": "bracket",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 4,
       "bbox_min": [
@@ -1304,7 +1304,7 @@
       "file": "06_bracket/seat1_upper.stl",
       "step": null,
       "category": "seat",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 1,
       "bbox_min": [
@@ -1331,7 +1331,7 @@
       "file": "06_bracket/seat2_upper.stl",
       "step": null,
       "category": "seat",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 2,
       "bbox_min": [
@@ -1358,7 +1358,7 @@
       "file": "06_bracket/seat3_upper.stl",
       "step": null,
       "category": "seat",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 3,
       "bbox_min": [
@@ -1385,7 +1385,7 @@
       "file": "06_bracket/seat4_upper.stl",
       "step": null,
       "category": "seat",
-      "hidden": true,
+      "hidden": false,
       "note": "검토용 Rev A",
       "seat": 4,
       "bbox_min": [
