@@ -1,34 +1,7 @@
 {
-  "generated": "2026-12-15T20:35:26",
+  "generated": "2026-12-15T20:39:53",
   "unit": "mm",
   "parts": [
-    {
-      "id": "06_bracket/B02",
-      "name": "B02",
-      "file": "06_bracket/B02.stl",
-      "step": "06_bracket/B02.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "검토용 Rev A",
-      "seat": null,
-      "bbox_min": [
-        -210.0,
-        -215.0,
-        0.0
-      ],
-      "bbox_max": [
-        210.0,
-        215.0,
-        48.0
-      ],
-      "size": [
-        420.0,
-        430.0,
-        48.0
-      ],
-      "triangles": 4648,
-      "size_bytes": 232484
-    },
     {
       "id": "06_bracket/B02-P",
       "name": "B02-P",
@@ -36,7 +9,7 @@
       "step": "06_bracket/B02-P.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -249.0,
@@ -63,7 +36,7 @@
       "step": "06_bracket/B02L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -210.0,
@@ -71,12 +44,12 @@
         0.0
       ],
       "bbox_max": [
-        350.0,
+        365.0,
         310.0,
         38.0
       ],
       "size": [
-        560.0,
+        575.0,
         530.0,
         38.0
       ],
@@ -90,7 +63,7 @@
       "step": "06_bracket/B02R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -210.0,
@@ -98,44 +71,17 @@
         0.0
       ],
       "bbox_max": [
-        350.0,
+        365.0,
         220.0,
         38.0
       ],
       "size": [
-        560.0,
+        575.0,
         530.0,
         38.0
       ],
       "triangles": 6600,
       "size_bytes": 330084
-    },
-    {
-      "id": "06_bracket/B03",
-      "name": "B03",
-      "file": "06_bracket/B03.stl",
-      "step": "06_bracket/B03.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "검토용 Rev A",
-      "seat": null,
-      "bbox_min": [
-        -210.0,
-        -215.0,
-        0.0
-      ],
-      "bbox_max": [
-        210.0,
-        215.0,
-        56.0
-      ],
-      "size": [
-        420.0,
-        430.0,
-        56.0
-      ],
-      "triangles": 4648,
-      "size_bytes": 232484
     },
     {
       "id": "06_bracket/B03-A",
@@ -144,7 +90,7 @@
       "step": "06_bracket/B03-A.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -225.0,
@@ -171,7 +117,7 @@
       "step": "06_bracket/B03-B.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -225.0,
@@ -198,7 +144,7 @@
       "step": "06_bracket/B03L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -225.0,
@@ -225,7 +171,7 @@
       "step": "06_bracket/B03R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -225.0,
@@ -252,7 +198,7 @@
       "step": "06_bracket/lower_front.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -249.0,
@@ -279,7 +225,7 @@
       "step": "06_bracket/lower_rear.step",
       "category": "bracket",
       "hidden": true,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": null,
       "bbox_min": [
         -225.0,
@@ -306,10 +252,10 @@
       "step": "06_bracket/seat1_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 1,
       "bbox_min": [
-        1681.0,
+        1666.0,
         200.0,
         42.0
       ],
@@ -319,7 +265,7 @@
         117.0
       ],
       "size": [
-        599.0,
+        614.0,
         530.0,
         75.0
       ],
@@ -333,10 +279,10 @@
       "step": "06_bracket/seat2_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 2,
       "bbox_min": [
-        1681.0,
+        1666.0,
         -730.0,
         42.0
       ],
@@ -346,7 +292,7 @@
         117.0
       ],
       "size": [
-        599.0,
+        614.0,
         530.0,
         75.0
       ],
@@ -360,7 +306,7 @@
       "step": "06_bracket/seat3_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 3,
       "bbox_min": [
         600.0,
@@ -387,7 +333,7 @@
       "step": "06_bracket/seat4_lower.step",
       "category": "bracket",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 4,
       "bbox_min": [
         600.0,
@@ -1305,15 +1251,15 @@
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 1,
       "bbox_min": [
-        1645.0,
+        1630.0,
         110.0,
         117.0
       ],
       "bbox_max": [
-        2215.0,
+        2200.0,
         730.0,
         962.0
       ],
@@ -1332,15 +1278,15 @@
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 2,
       "bbox_min": [
-        1645.0,
+        1630.0,
         -730.0,
         117.0
       ],
       "bbox_max": [
-        2215.0,
+        2200.0,
         -110.0,
         962.0
       ],
@@ -1359,7 +1305,7 @@
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 3,
       "bbox_min": [
         540.0,
@@ -1386,7 +1332,7 @@
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "검토용 Rev A",
+      "note": "Rev B · 검토용 (가공 보류)",
       "seat": 4,
       "bbox_min": [
         540.0,
@@ -1463,28 +1409,94 @@
   ],
   "drawings": [
     {
-      "name": "B02.dxf",
-      "file": "drawings/B02.dxf",
-      "note": "검토용 Rev A",
-      "size_bytes": 103414
+      "name": "06_RevB.pdf",
+      "file": "drawings/06_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 346142
     },
     {
-      "name": "B02.pdf",
-      "file": "drawings/B02.pdf",
-      "note": "검토용 Rev A",
-      "size_bytes": 44595
+      "name": "B02-P_RevB.dxf",
+      "file": "drawings/B02-P_RevB.dxf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 110846
     },
     {
-      "name": "B03.dxf",
-      "file": "drawings/B03.dxf",
-      "note": "검토용 Rev A",
-      "size_bytes": 103370
+      "name": "B02-P_RevB.pdf",
+      "file": "drawings/B02-P_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 47920
     },
     {
-      "name": "B03.pdf",
-      "file": "drawings/B03.pdf",
-      "note": "검토용 Rev A",
-      "size_bytes": 44392
+      "name": "B02L_RevB.dxf",
+      "file": "drawings/B02L_RevB.dxf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 187839
+    },
+    {
+      "name": "B02L_RevB.pdf",
+      "file": "drawings/B02L_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 53014
+    },
+    {
+      "name": "B02R_RevB.dxf",
+      "file": "drawings/B02R_RevB.dxf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 186784
+    },
+    {
+      "name": "B02R_RevB.pdf",
+      "file": "drawings/B02R_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 52979
+    },
+    {
+      "name": "B03-A_RevB.dxf",
+      "file": "drawings/B03-A_RevB.dxf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 70420
+    },
+    {
+      "name": "B03-A_RevB.pdf",
+      "file": "drawings/B03-A_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 46681
+    },
+    {
+      "name": "B03-B_RevB.dxf",
+      "file": "drawings/B03-B_RevB.dxf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 70476
+    },
+    {
+      "name": "B03-B_RevB.pdf",
+      "file": "drawings/B03-B_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 46704
+    },
+    {
+      "name": "B03L_RevB.dxf",
+      "file": "drawings/B03L_RevB.dxf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 177742
+    },
+    {
+      "name": "B03L_RevB.pdf",
+      "file": "drawings/B03L_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 52397
+    },
+    {
+      "name": "B03R_RevB.dxf",
+      "file": "drawings/B03R_RevB.dxf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 177883
+    },
+    {
+      "name": "B03R_RevB.pdf",
+      "file": "drawings/B03R_RevB.pdf",
+      "note": "Rev B · 검토용 (가공 보류)",
+      "size_bytes": 52391
     }
   ]
 }

@@ -22,7 +22,7 @@ export const CAT = {
   fixed_used: { name: '고정 브라켓 (사용)', color: 0xc8503c },
   fixed_unused: { name: '고정 브라켓 (미사용)', color: 0x8a8f94, opacity: 0.35 },
   seat: { name: '시트', color: 0x3f7fd0 },
-  bracket: { name: '시트 하부·브라켓 (검토용 Rev A)', color: 0x4fb286 },
+  bracket: { name: '시트 하부·브라켓 (Rev B · 검토용)', color: 0x4fb286 },
   other: { name: '기타', color: 0x8bbf6a },
 };
 export const fmt = (v) => Number(v).toLocaleString('ko-KR', { maximumFractionDigits: 1 });
