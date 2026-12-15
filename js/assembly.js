@@ -8,7 +8,7 @@ const easeIO = (x) => x * x * (3 - 2 * x);
 const $ = (id) => document.getElementById(id);
 
 export async function initAssembly(ctx) {
-  const { scene, camera, controls, items, seatGroups, man, frameHooks } = ctx;
+  const { scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes } = ctx;
   let seq;
   try {
     const r = await fetch(man.base + 'assembly_sequence.json', { cache: 'no-cache' });
@@ -35,57 +35,64 @@ export async function initAssembly(ctx) {
 
   // ---------- 볼트 모델(임시: 원통 + 육각 머리) ----------
   const boltRoot = new THREE.Group(); boltRoot.visible = false; scene.add(boltRoot);
-  const mBolt = () => new THREE.MeshStandardMaterial({ color: 0x9aa3ad, metalness: 0.6, roughness: 0.4 });
-  const mNut = () => new THREE.MeshStandardMaterial({ color: 0xc9b25a, metalness: 0.5, roughness: 0.5 });
-  const mWash = () => new THREE.MeshStandardMaterial({ color: 0xcfd3d8, metalness: 0.6, roughness: 0.35 });
+  const mBolt = () => new THREE.MeshStandardMaterial({ color: 0x9aa3ad, metalness: 0.6, roughness: 0.4, flatShading: true });
+  const mNut = () => new THREE.MeshStandardMaterial({ color: 0xc9b25a, metalness: 0.5, roughness: 0.5, flatShading: true });
+  const mWash = () => new THREE.MeshStandardMaterial({ color: 0xcfd3d8, metalness: 0.6, roughness: 0.35, flatShading: true });
   const zcyl = (rt, h, seg, y0) => { const g = new THREE.CylinderGeometry(rt, rt, h, seg); g.rotateX(Math.PI / 2); g.translate(0, 0, y0 + h / 2); return g; };
   const hexR = (af) => af / Math.sqrt(3);
   const bolts = [];
   let order = 0;
-  const geo = (id) => { const it = id && byId.get(id); return it ? it.mesh.geometry : null; };
-  const zext = (g) => { g.computeBoundingBox(); return g.boundingBox; };
-  const mk = (g, mat) => new THREE.Mesh(g, mat);
-  seq.steps.forEach((s, si) => {
-    let k = 0;
-    for (const bs of s.bolts) {
-      const F = seq.fasteners[bs.fastener];
-      if (seq.real_fasteners && F.bolt && geo(F.bolt)) {
+  let built = false;
+  function buildBolts() {
+    if (built) return; built = true;
+    const geo = (id) => { const it = id && byId.get(id); return it ? it.mesh.geometry : null; };
+    const zext = (g) => { g.computeBoundingBox(); return g.boundingBox; };
+    const mk = (g, mat) => new THREE.Mesh(g, mat);
+    seq.steps.forEach((s, si) => {
+      let k = 0;
+      for (const bs of s.bolts) {
+        const F = seq.fasteners[bs.fastener];
+        if (seq.real_fasteners && F.bolt && geo(F.bolt)) {
+          for (const [idx, at] of bs.at.entries()) {
+            const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
+            if (bs.tilts) g.rotation.y = bs.tilts[idx] * Math.PI / 180;   // 링너트 경사(51°)
+            const hg = new THREE.Group(); hg.position.z = bs.inner_dz || 0; g.add(hg);
+            const gw = geo(F.washer), gn = geo(F.nut);
+            const wt = gw ? zext(gw).max.z : 0, nh = gn ? zext(gn).max.z : 0;
+            const washer = gw ? mk(gw, mWash()) : null;
+            const bolt = new THREE.Group(); bolt.add(mk(geo(F.bolt), mBolt())); bolt.userData.baseZ = wt;
+            const zb = (bs.stack_bottom_z ?? 0) - at[2];
+            const washer2 = gw && gn ? mk(gw, mWash()) : null;
+            let nut = null;
+            if (gn) { nut = new THREE.Group(); const nm = mk(gn, mNut()); nm.rotation.x = Math.PI; nut.add(nm); }   // 뒤집어 아래에서 체결
+            if (washer2) { washer2.userData.baseZ = zb - wt; }
+            if (nut) { nut.userData.baseZ = zb - wt; }
+            bolt.position.z = wt;
+            [washer, bolt, washer2, nut].forEach(o => { if (o) hg.add(o); });
+            boltRoot.add(g);
+            bolts.push({ g, washer, bolt, washer2, nut, si, k: k++, wt, real: true, zb, spec: bs, F });
+          }
+          continue;
+        }
+        const f = F.model;
+        const L = bs.length || f.length;
         for (const at of bs.at) {
           const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
-          const gw = geo(F.washer), gn = geo(F.nut);
-          const wt = gw ? zext(gw).max.z : 0, nh = gn ? zext(gn).max.z : 0;
-          const washer = gw ? mk(gw, mWash()) : null;
-          const bolt = new THREE.Group(); bolt.add(mk(geo(F.bolt), mBolt())); bolt.userData.baseZ = wt;
-          const zb = (bs.stack_bottom_z ?? 0) - at[2];
-          const washer2 = gw && gn ? mk(gw, mWash()) : null;
-          const nut = gn ? mk(gn, mNut()) : null;
-          if (washer2) { washer2.userData.baseZ = zb - wt; }
-          if (nut) { nut.userData.baseZ = zb - wt - nh; }
-          bolt.position.z = wt;
-          [washer, bolt, washer2, nut].forEach(o => { if (o) g.add(o); });
+          const wt = bs.washer ? f.washer_t : 0;
+          const washer = bs.washer ? new THREE.Mesh(zcyl(f.washer_od / 2, f.washer_t, 24, 0), mWash()) : null;
+          const bolt = new THREE.Group();
+          const head = new THREE.Mesh(zcyl(hexR(f.head_af), f.head_h, 6, wt), mBolt());
+          const shank = new THREE.Mesh(zcyl(f.d / 2, L, 16, wt - L), mBolt());
+          bolt.add(head, shank);
+          let nut = null;
+          if (bs.nut) { nut = new THREE.Mesh(zcyl(hexR(f.nut_af), f.nut_h, 6, wt - L + 4), mNut()); }
+          [washer, bolt, nut].forEach(o => { if (o) g.add(o); });
           boltRoot.add(g);
-          bolts.push({ g, washer, bolt, washer2, nut, si, k: k++, wt, real: true, zb, spec: bs, F });
+          bolts.push({ g, washer, bolt, nut, si, k: k++, wt, nutZ: nut ? nut.position.z : 0, spec: bs });
         }
-        continue;
       }
-      const f = F.model;
-      const L = bs.length || f.length;
-      for (const at of bs.at) {
-        const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
-        const wt = bs.washer ? f.washer_t : 0;
-        const washer = bs.washer ? new THREE.Mesh(zcyl(f.washer_od / 2, f.washer_t, 24, 0), mWash()) : null;
-        const bolt = new THREE.Group();
-        const head = new THREE.Mesh(zcyl(hexR(f.head_af), f.head_h, 6, wt), mBolt());
-        const shank = new THREE.Mesh(zcyl(f.d / 2, L, 16, wt - L), mBolt());
-        bolt.add(head, shank);
-        let nut = null;
-        if (bs.nut) { nut = new THREE.Mesh(zcyl(hexR(f.nut_af), f.nut_h, 6, wt - L + 4), mNut()); }
-        [washer, bolt, nut].forEach(o => { if (o) g.add(o); });
-        boltRoot.add(g);
-        bolts.push({ g, washer, bolt, nut, si, k: k++, wt, nutZ: nut ? nut.position.z : 0, spec: bs });
-      }
-    }
-  });
+    });
+  }
   // 배선 마커
   const markers = (seq.markers || []).map(m => {
     const mesh = new THREE.Mesh(new THREE.SphereGeometry(22, 16, 12), new THREE.MeshBasicMaterial({ color: 0xff2fa0, depthTest: false, transparent: true, opacity: 0.9 }));
@@ -132,7 +139,12 @@ export async function initAssembly(ctx) {
   function seekEnd(i) { seek(seq.steps[i].e - 0.001); }
   const curIndex = () => { let c = 0; seq.steps.forEach((s, i) => { if (t >= s.s) c = i; }); return c; };
 
-  function enter() {
+  async function enter() {
+    modes.forEach(m => m.on() && m.name !== 'assembly' && m.leave());
+    const mb = $('asmMode'); mb.textContent = '부품 불러오는 중…'; mb.disabled = true;
+    const need = [...seq.base_parts, ...seq.steps.flatMap(s => s.parts.map(p => p.id)), ...Object.values(seq.rotation.sweeps || {}).flatMap(o => Object.values(o)), ...(seq.fastener_ids || []), ...(seq.wire_parts || [])];
+    try { await ensure(need); } finally { mb.disabled = false; }
+    buildBolts();
     saved = items.map(it => ({ it, vis: it.mesh.visible, op: it.mesh.material.opacity, em: it.mesh.material.emissive.getHex(), dw: it.mesh.material.depthWrite, col: it.mesh.material.color.getHex() }));
     saved.groups = [...seatGroups.values()].map(g => [g, g.position.x]);
     seatGroups.forEach(g => { g.position.x = 0; });
@@ -151,6 +163,7 @@ export async function initAssembly(ctx) {
     $('asmMode').textContent = '▶ 조립 순서 모드 켜기'; $('asmMode').classList.remove('on');
     $('hud').textContent = '';
   }
+  modes.push({ name: 'assembly', on: () => on, leave });
   $('asmMode').onclick = () => on ? leave() : enter();
   $('asmPlay').onclick = () => { if (t >= T - 0.01) { seek(0); } manualRot = null; setPlaying(!playing); };
   $('asmPrev').onclick = () => { setPlaying(false); const c = curIndex(); if (c === 0) seek(0); else seekEnd(c - 1); };
@@ -222,7 +235,7 @@ export async function initAssembly(ctx) {
       }
     }
     const rs = seq.rotation.results.L?.[slide];
-    $('asmGap').textContent = rs ? `1열 등받이와의 최소 간격: ${fmt(rs.min_gap_mm)} mm · 교차 부피 ${fmt(rs.intersection_mm3)} mm³ (${rs.intersection_mm3 > 0 ? '간섭' : '간섭 없음'}) · 회전 반경 ${fmt(rs.radius_mm)} mm. 공칭 형상 검토이며 실차 확인 필요.` : '';
+    $('asmGap').textContent = rs ? `회전 반경 ${fmt(rs.radius_mm)} mm · 교차 부피 ${fmt(rs.intersection_mm3)} mm³ (${rs.intersection_mm3 > 0 ? '간섭' : '간섭 없음'})${rs.min_gap_mm != null ? ' · 근접 검사 ' + (rs.min_gap_mm >= 60 ? '상한 60 mm 안에서 접촉 없음' : '최소 간격 ' + fmt(rs.min_gap_mm) + ' mm') : ''}. 공칭 형상 검토이며 실차 확인 필요.` : '';
     // 볼트
     const big = o.big ? 3 : 1;
     for (const b of bolts) {

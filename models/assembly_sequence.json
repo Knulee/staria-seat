@@ -1,18 +1,10 @@
 {
- "version": 1,
+ "version": 2,
  "status": "draft",
- "source": "06 RevD · T3 · 09 체결부품",
- "variant": "T3",
- "notice": "체결부품은 09 KS 모델(bom.yaml)입니다. 차량 쪽 나사 M10×1.25 는 가정이라 실물 확인이 필요하고, 볼트 위치는 레일 키홀·시트 슬롯 기준 가정입니다. 가공·장착 보류.",
+ "source": "06 RevE · T6 · 09 체결부품",
+ "variant": "T6",
  "real_fasteners": true,
- "fastener_ids": [
-  "09_fasteners/FB_M10x1.25x25",
-  "09_fasteners/FB_M10x1.25x30",
-  "09_fasteners/FW_M12",
-  "09_fasteners/HB_M12x1.75x30",
-  "09_fasteners/NY_M12x1.75"
- ],
- "rail_top_z": 8,
+ "notice": "06 Rev E(일체 절곡판)·09 KS 체결부품 기준입니다. 차량 쪽 나사 M10×1.25 는 가정이라 실물 확인이 필요합니다. 가공·장착 보류.",
  "base_parts": [
   "03_rails/rail_fixed_used",
   "02_interior/interior_carpet",
@@ -46,78 +38,8 @@
   "03_rails/rail_small_channel"
  ],
  "fasteners": {
-  "S2_slot": {
-   "label": "시트 쪽: 시트 하부 판↔어댑터",
-   "vehicle": false,
-   "bolt": "09_fasteners/HB_M12x1.75x30",
-   "washer": "09_fasteners/FW_M12",
-   "nut": "09_fasteners/NY_M12x1.75",
-   "items": [
-    {
-     "id": "HB_M12x1.75x30",
-     "desc": "6각 볼트 M12×1.75(보통나사) L30",
-     "standard": "KS B 1002 (ISO 4017/4014)",
-     "grade": "10.9",
-     "qty_per": 1
-    },
-    {
-     "id": "FW_M12",
-     "desc": "평와셔 M12 (13/24/2.5)",
-     "standard": "KS B 1326 (중형)",
-     "grade": "경도 200HV 이상",
-     "qty_per": 2
-    },
-    {
-     "id": "NY_M12x1.75",
-     "desc": "나일론 인서트 록너트 M12×1.75 (DIN 985형, 10종)",
-     "standard": "KS B 1012 계열 / DIN 985",
-     "grade": "10",
-     "qty_per": 1
-    }
-   ],
-   "torque": "85~95 N·m (8.7~9.7 kgf·m)",
-   "assumed": false,
-   "assumed_text": "",
-   "note": "슬롯 13 → 판 쪽 와셔 필수(슬롯 126 길이; 와셔 Φ24 로 슬롯 폭 13 을 덮음). 장공은 사각와셔 권장",
-   "grip_mm": 13
-  },
-  "S3_big": {
-   "label": "시트 쪽: 시트 하부 판↔어댑터",
-   "vehicle": false,
-   "bolt": "09_fasteners/HB_M12x1.75x30",
-   "washer": "09_fasteners/FW_M12",
-   "nut": "09_fasteners/NY_M12x1.75",
-   "items": [
-    {
-     "id": "HB_M12x1.75x30",
-     "desc": "6각 볼트 M12×1.75(보통나사) L30",
-     "standard": "KS B 1002 (ISO 4017/4014)",
-     "grade": "10.9",
-     "qty_per": 1
-    },
-    {
-     "id": "FW_M12",
-     "desc": "평와셔 M12 (13/24/2.5)",
-     "standard": "KS B 1326 (중형)",
-     "grade": "경도 200HV 이상",
-     "qty_per": 2
-    },
-    {
-     "id": "NY_M12x1.75",
-     "desc": "나일론 인서트 록너트 M12×1.75 (DIN 985형, 10종)",
-     "standard": "KS B 1012 계열 / DIN 985",
-     "grade": "10",
-     "qty_per": 1
-    }
-   ],
-   "torque": "85~95 N·m (8.7~9.7 kgf·m)",
-   "assumed": false,
-   "assumed_text": "",
-   "note": "",
-   "grip_mm": 11
-  },
   "V2_ring": {
-   "label": "차량 쪽: 어댑터↔차량 링너트",
+   "label": "차량 쪽: 절곡판↔차량 링너트(51° 경사)",
    "vehicle": true,
    "bolt": "09_fasteners/FB_M10x1.25x30",
    "washer": null,
@@ -133,20 +55,18 @@
    ],
    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
    "assumed": true,
-   "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)",
-   "note": "",
-   "grip_mm": 6
+   "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)"
   },
   "V3_ring": {
-   "label": "차량 쪽: 어댑터↔차량 링너트",
+   "label": "차량 쪽: 절곡판↔차량 링너트(51° 경사)",
    "vehicle": true,
-   "bolt": "09_fasteners/FB_M10x1.25x25",
+   "bolt": "09_fasteners/FB_M10x1.25x30",
    "washer": null,
    "nut": null,
    "items": [
     {
-     "id": "FB_M10x1.25x25",
-     "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L25 — 차량 링너트 체결(M10 가정)",
+     "id": "FB_M10x1.25x30",
+     "desc": "6각 플랜지 볼트 M10×1.25(가는나사) L30 — 차량 링너트 체결(M10 가정)",
      "standard": "DIN 6921 / ISO 4162 (현대 11254-10xxx 계열 동형)",
      "grade": "10.9",
      "qty_per": 1
@@ -154,9 +74,73 @@
    ],
    "torque": "45~55 N·m (4.6~5.6 kgf·m)",
    "assumed": true,
-   "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)",
-   "note": "",
-   "grip_mm": 3
+   "assumed_text": "차량 쪽 나사 M10×1.25 는 가정 — 실물 확인 필요 (대안 M12×1.25)"
+  },
+  "S2_slot": {
+   "label": "시트 쪽: 시트 하부 판↔절곡판",
+   "vehicle": false,
+   "bolt": "09_fasteners/HB_M12x1.75x35",
+   "washer": "09_fasteners/FW_M12",
+   "nut": "09_fasteners/NY_M12x1.75",
+   "items": [
+    {
+     "id": "HB_M12x1.75x35",
+     "desc": "6각 볼트 M12×1.75(보통나사) L35",
+     "standard": "KS B 1002 (ISO 4017/4014)",
+     "grade": "10.9",
+     "qty_per": 1
+    },
+    {
+     "id": "FW_M12",
+     "desc": "평와셔 M12 (13/24/2.5)",
+     "standard": "KS B 1326 (중형)",
+     "grade": "경도 200HV 이상",
+     "qty_per": 2
+    },
+    {
+     "id": "NY_M12x1.75",
+     "desc": "나일론 인서트 록너트 M12×1.75 (DIN 985형, 10종)",
+     "standard": "KS B 1012 계열 / DIN 985",
+     "grade": "10",
+     "qty_per": 1
+    }
+   ],
+   "torque": "85~95 N·m (8.7~9.7 kgf·m)",
+   "assumed": false,
+   "assumed_text": ""
+  },
+  "S3_big": {
+   "label": "시트 쪽: 시트 하부 판↔절곡판",
+   "vehicle": false,
+   "bolt": "09_fasteners/HB_M12x1.75x30",
+   "washer": "09_fasteners/FW_M12",
+   "nut": "09_fasteners/NY_M12x1.75",
+   "items": [
+    {
+     "id": "HB_M12x1.75x30",
+     "desc": "6각 볼트 M12×1.75(보통나사) L30",
+     "standard": "KS B 1002 (ISO 4017/4014)",
+     "grade": "10.9",
+     "qty_per": 1
+    },
+    {
+     "id": "FW_M12",
+     "desc": "평와셔 M12 (13/24/2.5)",
+     "standard": "KS B 1326 (중형)",
+     "grade": "경도 200HV 이상",
+     "qty_per": 2
+    },
+    {
+     "id": "NY_M12x1.75",
+     "desc": "나일론 인서트 록너트 M12×1.75 (DIN 985형, 10종)",
+     "standard": "KS B 1012 계열 / DIN 985",
+     "grade": "10",
+     "qty_per": 1
+    }
+   ],
+   "torque": "85~95 N·m (8.7~9.7 kgf·m)",
+   "assumed": false,
+   "assumed_text": ""
   }
  },
  "steps": [
@@ -212,20 +196,19 @@
      -1500,
      940
     ]
-   },
-   "ghost_style": true
+   }
   },
   {
    "id": "s3",
-   "title": "③ 2열 좌 어댑터 + 차량 쪽 볼트",
-   "desc": "어댑터 플레이트를 고정 브라켓 위에 놓고 차량 링너트에 플랜지 볼트를 체결합니다(체결 중에는 어댑터를 반투명으로 보여 줍니다). 볼트 위치는 레일 키홀 기준 가정입니다.",
+   "title": "③ 2열 좌 절곡판 + 차량 쪽 볼트",
+   "desc": "일체 절곡판을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중에는 판을 반투명으로 보여 줍니다). 위치는 06 Rev E 계산값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevD/T3/B02L",
+     "id": "06_bracket/RevE/T6/B02L",
      "place": [
-      1915.0,
-      420.0,
-      52.0
+      1672.5,
+      454.5,
+      57
      ],
      "explode": [
       0,
@@ -240,39 +223,46 @@
      "fastener": "V2_ring",
      "at": [
       [
-       1733,
-       534,
-       55
+       1484,
+       648,
+       23
       ],
       [
-       2207,
-       534,
-       55
+       1861,
+       648,
+       23
       ],
       [
-       1963,
+       1484,
        261,
-       55
+       23
       ],
       [
-       2195,
+       1861,
        261,
-       55
+       23
       ]
      ],
+     "tilts": [
+      -51,
+      51,
+      -51,
+      51
+     ],
+     "inner_dz": 6,
      "seat": 1,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 57
     }
    ],
    "camera": {
     "target": [
-     1965,
-     470,
+     1672,
+     454,
      60
     ],
     "pos": [
-     1365,
-     -430,
+     1072,
+     -446,
      660
     ]
    },
@@ -280,15 +270,15 @@
   },
   {
    "id": "s4",
-   "title": "④ 2열 우 어댑터 + 차량 쪽 볼트",
-   "desc": "어댑터 플레이트를 고정 브라켓 위에 놓고 차량 링너트에 플랜지 볼트를 체결합니다(체결 중에는 어댑터를 반투명으로 보여 줍니다). 볼트 위치는 레일 키홀 기준 가정입니다.",
+   "title": "④ 2열 우 절곡판 + 차량 쪽 볼트",
+   "desc": "일체 절곡판을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중에는 판을 반투명으로 보여 줍니다). 위치는 06 Rev E 계산값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevD/T3/B02R",
+     "id": "06_bracket/RevE/T6/B02R",
      "place": [
-      1915.0,
-      -420.0,
-      52.0
+      1672.5,
+      -457.5,
+      57
      ],
      "explode": [
       0,
@@ -303,39 +293,46 @@
      "fastener": "V2_ring",
      "at": [
       [
-       1733,
-       -535,
-       55
+       1484,
+       -264,
+       21
       ],
       [
-       2207,
-       -535,
-       55
+       1861,
+       -264,
+       21
       ],
       [
-       1963,
-       -263,
-       55
+       1482,
+       -651,
+       25
       ],
       [
-       2195,
-       -263,
-       55
+       1859,
+       -651,
+       25
       ]
      ],
+     "tilts": [
+      -51,
+      51,
+      -51,
+      51
+     ],
+     "inner_dz": 6,
      "seat": 2,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 57
     }
    ],
    "camera": {
     "target": [
-     1965,
-     -470,
+     1672,
+     -458,
      60
     ],
     "pos": [
-     1365,
-     -1370,
+     1072,
+     -1358,
      660
     ]
    },
@@ -343,15 +340,15 @@
   },
   {
    "id": "s5",
-   "title": "⑤ 3열 좌 · 3열 우 어댑터 + 차량 쪽 볼트",
-   "desc": "어댑터 플레이트를 고정 브라켓 위에 놓고 차량 링너트에 플랜지 볼트를 체결합니다(체결 중에는 어댑터를 반투명으로 보여 줍니다). 볼트 위치는 레일 키홀 기준 가정입니다.",
+   "title": "⑤ 3열 좌 · 3열 우 절곡판 + 차량 쪽 볼트",
+   "desc": "일체 절곡판을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중에는 판을 반투명으로 보여 줍니다). 위치는 06 Rev E 계산값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevD/T3/B03L",
+     "id": "06_bracket/RevE/T6/B03L",
      "place": [
-      825.0,
-      315.0,
-      52.0
+      701.5,
+      315,
+      49
      ],
      "explode": [
       0,
@@ -361,11 +358,11 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevD/T3/B03R",
+     "id": "06_bracket/RevE/T6/B03R",
      "place": [
-      825.0,
-      -315.0,
-      52.0
+      701.5,
+      -315,
+      49
      ],
      "explode": [
       0,
@@ -380,65 +377,79 @@
      "fastener": "V3_ring",
      "at": [
       [
-       785,
+       510,
        534,
-       55
+       28
       ],
       [
-       1022,
+       887,
        534,
-       55
+       28
       ],
       [
-       785,
+       513,
        261,
-       55
+       28
       ],
       [
-       1022,
+       890,
        261,
-       55
+       28
       ]
      ],
+     "tilts": [
+      -51,
+      51,
+      -51,
+      51
+     ],
+     "inner_dz": 6,
      "seat": 3,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 49
     },
     {
      "fastener": "V3_ring",
      "at": [
       [
-       785,
-       -535,
-       55
-      ],
-      [
-       1022,
-       -535,
-       55
-      ],
-      [
-       785,
+       513,
        -263,
-       55
+       28
       ],
       [
-       1022,
+       890,
        -263,
-       55
+       28
+      ],
+      [
+       510,
+       -535,
+       30
+      ],
+      [
+       887,
+       -535,
+       30
       ]
      ],
+     "tilts": [
+      -51,
+      51,
+      -51,
+      51
+     ],
+     "inner_dz": 6,
      "seat": 4,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 49
     }
    ],
    "camera": {
     "target": [
-     835,
+     702,
      0,
      60
     ],
     "pos": [
-     235,
+     102,
      -900,
      660
     ]
@@ -447,11 +458,11 @@
   },
   {
    "id": "s6",
-   "title": "⑥ 시트 하부(회전판·브래킷형) + 시트 쪽 볼트·너트",
-   "desc": "시트 하부를 어댑터 위에 얹고 볼트+와셔를 위에서, 와셔+나일론 너트를 아래에서 체결합니다(체결 중에는 하부를 반투명으로 보여 줍니다). 3열 Φ8 소구멍 6개(M6, 선택)는 표시하지 않았습니다. 볼트 위치는 가정입니다.",
+   "title": "⑥ 시트 하부 + 시트 쪽 볼트·너트",
+   "desc": "시트 하부를 절곡판 위에 얹고 볼트+와셔를 위에서, 와셔+나일론 너트를 아래에서 체결합니다(2열 슬롯 4개/석, 3열 구멍 2개/석, 체결 중 하부 반투명). 3열 Φ8 소구멍(M6, 선택)은 표시하지 않았습니다.",
    "parts": [
     {
-     "id": "06_bracket/RevD/T3/seat1_lower",
+     "id": "06_bracket/RevE/T6/seat1_lower",
      "place": [
       0,
       0,
@@ -465,7 +476,7 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevD/T3/seat2_lower",
+     "id": "06_bracket/RevE/T6/seat2_lower",
      "place": [
       0,
       0,
@@ -479,7 +490,7 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevD/T3/seat3_lower",
+     "id": "06_bracket/RevE/T6/seat3_lower",
      "place": [
       0,
       0,
@@ -493,7 +504,7 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevD/T3/seat4_lower",
+     "id": "06_bracket/RevE/T6/seat4_lower",
      "place": [
       0,
       0,
@@ -512,101 +523,101 @@
      "fastener": "S2_slot",
      "at": [
       [
-       1756.0,
-       270.0,
-       60
+       1594.2122,
+       356.2122,
+       68
       ],
       [
-       1756.0,
-       670.0,
-       60
+       1594.2122,
+       552.7878000000001,
+       68
       ],
       [
-       2174.0,
-       270.0,
-       60
+       1790.7878,
+       356.2122,
+       68
       ],
       [
-       2174.0,
-       670.0,
-       60
+       1790.7878,
+       552.7878000000001,
+       68
       ]
      ],
      "seat": 1,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 57
     },
     {
      "fastener": "S2_slot",
      "at": [
       [
-       1756.0,
-       -670.0,
-       60
+       1594.2122,
+       -555.7878000000001,
+       68
       ],
       [
-       1756.0,
-       -270.0,
-       60
+       1594.2122,
+       -359.2122,
+       68
       ],
       [
-       2174.0,
-       -670.0,
-       60
+       1790.7878,
+       -555.7878000000001,
+       68
       ],
       [
-       2174.0,
-       -270.0,
-       60
+       1790.7878,
+       -359.2122,
+       68
       ]
      ],
      "seat": 2,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 57
     },
     {
      "fastener": "S3_big",
      "at": [
       [
-       835.0,
-       183.0,
-       60
+       884.5,
+       457.5,
+       58
       ],
       [
-       835.0,
-       518.0,
-       60
+       884.5,
+       122.5,
+       58
       ]
      ],
      "seat": 3,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 49
     },
     {
      "fastener": "S3_big",
      "at": [
       [
-       835.0,
-       -518.0,
-       60
+       884.5,
+       -457.5,
+       58
       ],
       [
-       835.0,
-       -183.0,
-       60
+       884.5,
+       -122.5,
+       58
       ]
      ],
      "seat": 4,
-     "stack_bottom_z": 52
+     "stack_bottom_z": 49
     }
    ],
    "camera": {
     "target": [
-     1400,
-     0,
-     80
+     1187,
+     -1,
+     54
     ],
     "pos": [
-     100,
-     -1500,
-     1080
+     -113,
+     -1501,
+     1054
     ]
    },
    "xray": true
@@ -617,7 +628,7 @@
    "desc": "시트 상부(4개 동일)를 하부 위에 올립니다.",
    "parts": [
     {
-     "id": "06_bracket/RevD/T3/seat1_upper",
+     "id": "06_bracket/RevE/T6/seat1_upper",
      "place": [
       0,
       0,
@@ -631,7 +642,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevD/T3/seat2_upper",
+     "id": "06_bracket/RevE/T6/seat2_upper",
      "place": [
       0,
       0,
@@ -645,7 +656,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevD/T3/seat3_upper",
+     "id": "06_bracket/RevE/T6/seat3_upper",
      "place": [
       0,
       0,
@@ -659,7 +670,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevD/T3/seat4_upper",
+     "id": "06_bracket/RevE/T6/seat4_upper",
      "place": [
       0,
       0,
@@ -676,22 +687,51 @@
    "bolts": [],
    "camera": {
     "target": [
-     1400,
-     0,
-     80
+     1187,
+     -1,
+     54
     ],
     "pos": [
-     -100,
-     -1900,
-     1180
+     -313,
+     -1901,
+     1154
     ]
    }
   },
   {
    "id": "s8",
    "title": "⑧ 배선 통과",
-   "desc": "시트 하부 후방의 배선 출구 위치를 표시합니다. 실제 위치는 미정이라 하부 후방 중앙으로 가정했습니다.",
-   "parts": [],
+   "desc": "시트 하부 아래의 배선 출구(분홍 점)와 2열 배선 경로(분홍 선)를 표시합니다. 06 Rev E 하니스 검토값입니다.",
+   "parts": [
+    {
+     "id": "sweep/RevE/T6/wire_B02L",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "rotz": 0
+    },
+    {
+     "id": "sweep/RevE/T6/wire_B02R",
+     "place": [
+      0,
+      0,
+      0
+     ],
+     "explode": [
+      0,
+      0,
+      0
+     ],
+     "rotz": 0
+    }
+   ],
    "bolts": [],
    "markers": [
     "wire1",
@@ -701,14 +741,14 @@
    ],
    "camera": {
     "target": [
-     1400,
+     1700,
      0,
-     80
+     100
     ],
     "pos": [
-     -100,
-     -1700,
-     980
+     400,
+     -1500,
+     1000
     ]
    },
    "duration": 3
@@ -720,15 +760,14 @@
    "parts": [],
    "bolts": [],
    "rotate": true,
-   "show_sweeps": true,
    "camera": {
     "target": [
-     1915,
+     1700,
      0,
      300
     ],
     "pos": [
-     615,
+     400,
      -1800,
      1400
     ]
@@ -739,114 +778,121 @@
  "markers": [
   {
    "id": "wire1",
-   "label": "2열 좌 배선 출구 (위치 미정)",
+   "label": "2열 좌 배선 출구",
    "at": [
-    1666.0,
-    470.0,
-    84.5
+    1868,
+    529,
+    7
    ]
   },
   {
    "id": "wire2",
-   "label": "2열 우 배선 출구 (위치 미정)",
+   "label": "2열 우 배선 출구",
    "at": [
-    1666.0,
-    -470.0,
-    84.5
+    1879,
+    -474,
+    9
    ]
   },
   {
    "id": "wire3",
-   "label": "3열 좌 배선 출구 (위치 미정)",
+   "label": "3열 좌 배선 출구",
    "at": [
-    600.0,
-    350.5,
-    76.5
+    589,
+    520,
+    12
    ]
   },
   {
    "id": "wire4",
-   "label": "3열 우 배선 출구 (위치 미정)",
+   "label": "3열 우 배선 출구",
    "at": [
-    600.0,
-    -350.5,
-    76.5
+    588,
+    -521,
+    18
    ]
   }
  ],
+ "fastener_ids": [
+  "09_fasteners/FB_M10x1.25x30",
+  "09_fasteners/FW_M12",
+  "09_fasteners/HB_M12x1.75x30",
+  "09_fasteners/HB_M12x1.75x35",
+  "09_fasteners/NY_M12x1.75"
+ ],
  "rotation": {
   "left": [
-   "06_bracket/RevD/T3/seat1_lower",
-   "06_bracket/RevD/T3/seat1_upper"
+   "06_bracket/RevE/T6/seat1_lower",
+   "06_bracket/RevE/T6/seat1_upper"
   ],
   "right": [
-   "06_bracket/RevD/T3/seat2_lower",
-   "06_bracket/RevD/T3/seat2_upper"
+   "06_bracket/RevE/T6/seat2_lower",
+   "06_bracket/RevE/T6/seat2_upper"
   ],
   "pivots": {
    "L": [
-    1915.0,
-    420.0
+    1692.5,
+    454.5
    ],
    "R": [
-    1915.0,
-    -420.0
+    1692.5,
+    -457.5
    ]
   },
   "sweeps": {
    "L": {
-    "front": "sweep/RevD/T3/L_front",
-    "neutral": "sweep/RevD/T3/L_neutral",
-    "rear": "sweep/RevD/T3/L_rear"
+    "rear": "sweep/RevE/T6/L_-100",
+    "neutral": "sweep/RevE/T6/L_0",
+    "front": "sweep/RevE/T6/L_100"
    },
    "R": {
-    "front": "sweep/RevD/T3/R_front",
-    "neutral": "sweep/RevD/T3/R_neutral",
-    "rear": "sweep/RevD/T3/R_rear"
+    "rear": "sweep/RevE/T6/R_-100",
+    "neutral": "sweep/RevE/T6/R_0",
+    "front": "sweep/RevE/T6/R_100"
    }
   },
   "results": {
    "L": {
+    "rear": {
+     "slide_mm": -100,
+     "radius_mm": 484.6,
+     "intersection_mm3": 0,
+     "min_gap_mm": 60.0
+    },
     "neutral": {
      "slide_mm": 0,
-     "radius_mm": 397.8,
-     "intersection_mm3": 0.0,
-     "min_gap_mm": 137.2
+     "radius_mm": 411.0,
+     "intersection_mm3": 0,
+     "min_gap_mm": 60.0
     },
     "front": {
      "slide_mm": 100,
-     "radius_mm": 442.0,
-     "intersection_mm3": 0.0,
-     "min_gap_mm": 118.5
-    },
-    "rear": {
-     "slide_mm": -100,
-     "radius_mm": 473.2,
-     "intersection_mm3": 0.0,
-     "min_gap_mm": 62.5
+     "radius_mm": 481.6,
+     "intersection_mm3": 0,
+     "min_gap_mm": 60.0
     }
    },
    "R": {
+    "rear": {
+     "slide_mm": -100,
+     "radius_mm": 484.6,
+     "intersection_mm3": 0,
+     "min_gap_mm": 60.0
+    },
     "neutral": {
      "slide_mm": 0,
-     "radius_mm": 397.8,
-     "intersection_mm3": 0.0,
-     "min_gap_mm": 137.2
+     "radius_mm": 411.0,
+     "intersection_mm3": 0,
+     "min_gap_mm": 60.0
     },
     "front": {
      "slide_mm": 100,
-     "radius_mm": 442.0,
-     "intersection_mm3": 0.0,
-     "min_gap_mm": 118.5
-    },
-    "rear": {
-     "slide_mm": -100,
-     "radius_mm": 473.2,
-     "intersection_mm3": 0.0,
-     "min_gap_mm": 62.5
+     "radius_mm": 481.6,
+     "intersection_mm3": 0,
+     "min_gap_mm": 60.0
     }
    }
   },
-  "note": "회전 범위는 회전체라 각도와 무관하게 같고, 시트 슬라이드 위치(뒤 -100/중립/앞 +100mm)별 1열 등받이와의 간격만 다릅니다."
+  "note": "회전 범위는 회전체라 각도와 무관합니다. 시트 슬라이드 위치(뒤 -100/중립/앞 +100mm)별 회전 반경과 간섭 검사 결과를 표시합니다."
  }
 }

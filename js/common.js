@@ -25,6 +25,8 @@ export const CAT = {
   seat: { name: '시트', color: 0x3f7fd0 },
   bracket: { name: '시트 하부·브라켓 (Rev C · 검토용)', color: 0x4fb286 },
   fastener: { name: 'KS 체결부품 (09, 조립 순서용)', color: 0xb8bcc2 },
+  wire: { name: '배선 경로 (Rev E)', color: 0xff2fa0 },
+  manikin: { name: '착석 마네킹 (05, 정지 착석용)', color: 0xe0b090 },
   other: { name: '기타', color: 0x8bbf6a },
 };
 export const fmt = (v) => Number(v).toLocaleString('ko-KR', { maximumFractionDigits: 1 });

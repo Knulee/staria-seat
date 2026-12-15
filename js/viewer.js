@@ -1,9 +1,13 @@
 import * as THREE from 'three';
 import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { STLLoader } from 'three/addons/loaders/STLLoader.js';
+import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
+import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { loadManifest, CAT, fmt, banner } from './common.js';
 import { initAssembly } from './assembly.js';
+import { initIngress } from './ingress.js';
 const frameHooks = [];
+const modes = [];   // 조립 순서 / 승하차: 한 번에 하나만 켜짐
 
 const $ = (id) => document.getElementById(id);
 const view = $('view');
@@ -52,9 +56,10 @@ document.querySelectorAll('[data-v]').forEach(b => b.onclick = () => setView(b.d
 // ---------- 로드 ----------
 const man = await loadManifest();
 banner(man);
-const loader = new STLLoader();
-let loaded = 0;
-$('loading').textContent = man.parts.length ? `불러오는 중 0/${man.parts.length}` : '';
+const stlLoader = new STLLoader();
+const gltfLoader = new GLTFLoader(); gltfLoader.setMeshoptDecoder(MeshoptDecoder);
+const T0 = performance.now();
+window.__loadStats = { firstMeshMs: null, defaultDoneMs: null, bytes: 0, parts: 0 };
 
 function groupFor(p) {
   if (p.seat == null || !['seat', 'bracket'].includes(p.category)) return world;
@@ -63,45 +68,105 @@ function groupFor(p) {
   return seatGroups.get(k);
 }
 
-await Promise.all(man.parts.map(p => new Promise(res => {
-  loader.load(man.base + p.file, geo => {
-    const cat = CAT[p.category] ? p.category : 'other';
-    const mat = new THREE.MeshStandardMaterial({
-      color: CAT[cat].color, metalness: 0.1, roughness: 0.75, side: THREE.DoubleSide,
-      transparent: true, opacity: CAT[cat].opacity ?? 1, clippingPlanes: [], depthWrite: (CAT[cat].opacity ?? 1) >= 1,
-    });
-    const mesh = new THREE.Mesh(geo, mat);
-    groupFor(p).add(mesh);
-    items.push({ part: p, mesh, cat });
-    mesh.geometry.computeBoundingBox(); if (!p.hidden) bounds.union(mesh.geometry.boundingBox);
-    $('loading').textContent = `불러오는 중 ${++loaded}/${man.parts.length}`; res();
-  }, undefined, () => { $('loading').textContent = `불러오기 실패: ${p.file}`; res(); });
-})));
-$('loading').textContent = '';
+// ---- 진행률 ----
+const prog = { need: 0, got: 0, active: 0 };
+function showProg() {
+  const el = $('loading');
+  if (!prog.active) { el.innerHTML = ''; return; }
+  const pct = prog.need ? Math.min(100, Math.round(prog.got / prog.need * 100)) : 0;
+  el.innerHTML = `불러오는 중 ${(prog.got / 1e6).toFixed(1)} / ${(prog.need / 1e6).toFixed(1)} MB (${pct}%)<div class="bar"><i style="width:${pct}%"></i></div>`;
+}
+async function fetchBuf(url, expected) {
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(r.status + ' ' + url);
+  const reader = r.body && r.body.getReader ? r.body.getReader() : null;
+  if (!reader) { const b = await r.arrayBuffer(); prog.got += b.byteLength; window.__loadStats.bytes += b.byteLength; showProg(); return b; }
+  const chunks = []; let n = 0;
+  for (;;) { const { done, value } = await reader.read(); if (done) break; chunks.push(value); n += value.length; prog.got += value.length; window.__loadStats.bytes += value.length; showProg(); }
+  const out = new Uint8Array(n); let o = 0; for (const c of chunks) { out.set(c, o); o += c.length; }
+  return out.buffer;
+}
+function bake(root) {   // GLB(양자화) → 월드 좌표 float32 지오메트리
+  root.updateMatrixWorld(true);
+  let mesh = null; root.traverse(o => { if (!mesh && o.isMesh) mesh = o; });
+  const g = mesh.geometry, pa = g.attributes.position, n = pa.count, arr = new Float32Array(n * 3);
+  for (let i = 0; i < n; i++) { arr[i * 3] = pa.getX(i); arr[i * 3 + 1] = pa.getY(i); arr[i * 3 + 2] = pa.getZ(i); }
+  const ng = new THREE.BufferGeometry();
+  ng.setAttribute('position', new THREE.BufferAttribute(arr, 3)); ng.setIndex(g.index);
+  ng.applyMatrix4(mesh.matrixWorld);
+  return ng;
+}
+async function fetchGeometry(p) {
+  if (p.glb) {
+    const buf = await fetchBuf(man.base + p.glb, p.glb_size);
+    const gltf = await new Promise((res, rej) => gltfLoader.parse(buf, '', res, rej));
+    return bake(gltf.scene);
+  }
+  const buf = await fetchBuf(man.base + p.file, p.size_bytes);
+  return stlLoader.parse(buf);
+}
+const sizeOf = (p) => p.glb_size || p.size_bytes || 0;
+
+// ---- 부품(Item) 생성: 지오메트리는 필요할 때 로드 ----
+for (const p of man.parts) {
+  const cat = CAT[p.category] ? p.category : 'other';
+  const mat = new THREE.MeshStandardMaterial({
+    color: CAT[cat].color, metalness: 0.1, roughness: 0.75, side: THREE.DoubleSide, flatShading: true,
+    transparent: true, opacity: CAT[cat].opacity ?? 1, clippingPlanes: [], depthWrite: (CAT[cat].opacity ?? 1) >= 1,
+  });
+  const mesh = new THREE.Mesh(new THREE.BufferGeometry(), mat);
+  mesh.visible = false;
+  groupFor(p).add(mesh);
+  const it = { part: p, mesh, cat, loaded: false, want: !p.hidden, promise: null };
+  it.load = () => it.promise ||= (async () => {
+    prog.need += sizeOf(p); prog.active++; showProg();
+    try {
+      it.mesh.geometry = await fetchGeometry(p); it.loaded = true;
+      window.__loadStats.parts++;
+      if (window.__loadStats.firstMeshMs == null) window.__loadStats.firstMeshMs = Math.round(performance.now() - T0);
+      if (it.want) it.mesh.visible = true;
+    } catch (e) { console.error('load', p.id, e); $('loading').textContent = '불러오기 실패: ' + p.name; }
+    finally { prog.active--; showProg(); }
+  })();
+  items.push(it);
+  if (!p.hidden) bounds.union(new THREE.Box3(new THREE.Vector3(...p.bbox_min), new THREE.Vector3(...p.bbox_max)));
+}
+function setShow(it, v) {
+  it.want = v;
+  if (v && !it.loaded) { it.mesh.visible = false; it.load(); } else it.mesh.visible = v && it.loaded;
+}
+const ensure = (ids) => Promise.all(ids.map(id => items.find(i => i.part.id === id)?.load()));
 if (bounds.isEmpty()) bounds.set(new THREE.Vector3(0, -750, 0), new THREE.Vector3(3000, 750, 1200));
 setView('iso');
+// 기본 표시 그룹만 먼저(작은 것부터) 6개씩 병렬 로드
+(async () => {
+  const q = items.filter(i => !i.part.hidden).sort((a, b) => sizeOf(a.part) - sizeOf(b.part));
+  let k = 0;
+  await Promise.all(Array.from({ length: 6 }, async () => { while (k < q.length) await q[k++].load(); }));
+  window.__loadStats.defaultDoneMs = Math.round(performance.now() - T0); window.__loadDone = true;
+})();
 
 // ---------- 부품 패널 ----------
 const partsEl = $('parts');
 for (const c of Object.keys(CAT)) {
   const its = items.filter(i => i.cat === c); if (!its.length) continue;
   const head = document.createElement('div');
-  head.innerHTML = `<div class="row" style="margin-top:6px"><label style="margin:0;flex:1"><input type="checkbox" checked> <span class="sw" style="background:#${CAT[c].color.toString(16)}"></span> <b>${CAT[c].name}</b></label>
+  head.innerHTML = `<div class="row" style="margin-top:6px"><label style="margin:0;flex:1"><input type="checkbox" ${its.every(i => i.part.hidden) ? '' : 'checked'}> <span class="sw" style="background:#${CAT[c].color.toString(16)}"></span> <b>${CAT[c].name}</b></label>
     <input type="range" min="5" max="100" value="${Math.round((CAT[c].opacity ?? 1) * 100)}" title="투명도"></div>`;
   const [chk, rng] = [head.querySelector('input[type=checkbox]'), head.querySelector('input[type=range]')];
   partsEl.appendChild(head);
   const subs = [];
   for (const it of its) {
-    const hideDef = !!it.part.hidden; if (hideDef) it.mesh.visible = false;
+    const hideDef = !!it.part.hidden;
     const row = document.createElement('div'); row.className = 'part-row';
     row.innerHTML = `<input type="checkbox" ${hideDef ? '' : 'checked'}><span class="n" title="${it.part.name}">${it.part.name}${hideDef ? ' (원본/단품, 켜서 보기)' : ''}</span><input type="range" min="5" max="100" value="${Math.round((CAT[it.cat].opacity ?? 1) * 100)}" style="width:70px" title="투명도">`;
     const [c1, r1] = row.querySelectorAll('input');
-    c1.onchange = () => it.mesh.visible = c1.checked;
+    c1.onchange = () => setShow(it, c1.checked);
     r1.oninput = () => it.mesh.material.opacity = r1.value / 100;
-    row.ondblclick = () => { const b = new THREE.Box3().setFromObject(it.mesh); controls.target.copy(b.getCenter(new THREE.Vector3())); };
+    row.ondblclick = () => { const q = it.part; controls.target.set(...q.bbox_min.map((x, i) => (x + q.bbox_max[i]) / 2)); };
     partsEl.appendChild(row); subs.push([c1, r1, it]);
   }
-  chk.onchange = () => subs.forEach(([c1, , it]) => { c1.checked = chk.checked; it.mesh.visible = chk.checked; });
+  chk.onchange = () => subs.forEach(([c1, , it]) => { c1.checked = chk.checked; setShow(it, chk.checked); });
   rng.oninput = () => subs.forEach(([, r1, it]) => { r1.value = rng.value; it.mesh.material.opacity = rng.value / 100; });
 }
 if (!items.length) partsEl.innerHTML = '<p class="dim">표시할 부품이 없습니다.</p>';
@@ -175,5 +240,5 @@ renderer.domElement.addEventListener('pointerup', e => {
 });
 
 (function loop(now) { requestAnimationFrame(loop); frameHooks.forEach(f => f(now || performance.now())); controls.update(); renderer.render(scene, camera); })();
-initAssembly({ scene, camera, controls, items, seatGroups, man, frameHooks }).catch(e => console.error('assembly', e));
+initAssembly({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes }).then(() => initIngress({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes })).catch(e => console.error('assembly/ingress', e));
 window.__viewer = { scene, camera, controls, items, seatGroups, THREE };

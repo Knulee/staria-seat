@@ -98,3 +98,19 @@ table.ch-t { display:table; width:auto; font-size:12px; margin:4px 0; } table.ch
 #asmList li.cur { color:var(--acc); font-weight:700; }
 #chatBtn { bottom:16px; }
 @media (max-width: 760px) { #asmDock { left:6px; right:6px; bottom:6px; padding:6px 8px; } #asmDock .asm-text { max-height:5.5em; } }
+
+#loading { pointer-events:none; background:var(--hud); padding:4px 10px; border-radius:6px; min-width:180px; }
+#loading:empty { display:none; }
+#loading .bar { height:4px; background:var(--line); border-radius:2px; margin-top:3px; overflow:hidden; }
+#loading .bar i { display:block; height:100%; background:var(--acc); }
+
+/* 승하차 */
+#ingDock { position:absolute; left:10px; right:10px; bottom:64px; background:var(--hud); border:1px solid var(--line); border-radius:8px; padding:8px 12px; }
+.ing-t { display:table; width:100%; font-size:12px; border-collapse:collapse; }
+.ing-t tr { display:table-row; border:0; margin:0; padding:0; }
+.ing-t td { display:table-cell; padding:2px 4px; border-bottom:1px solid var(--line); }
+.ing-t tr.bad { background:rgba(255,40,40,.18); color:#d32020; font-weight:700; }
+.ing-t tr.warn { background:rgba(255,160,0,.15); }
+.ing-t td.num { text-align:right; white-space:nowrap; }
+@media (max-width: 760px) { #ingDock { left:6px; right:6px; bottom:6px; } }
+[hidden] { display:none !important; }
