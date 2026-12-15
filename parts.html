@@ -8,6 +8,7 @@
 <nav><a href="index.html">3D 뷰어</a><a href="parts.html" class="on">부품 목록 · 다운로드</a></nav></header>
 <div id="banner" hidden></div>
 <main>
+<div id="field"></div>
 <p class="dim" id="meta"></p>
 <div id="list"></div>
 </main>
@@ -17,6 +18,10 @@ const m = await loadManifest();
 banner(m);
 document.getElementById('meta').textContent = m.parts.length
   ? `${m.label} · 부품 ${m.parts.length}개 · 단위 mm · 좌표: +X 앞, +Y 왼쪽, +Z 위` : '';
+if (m.field_sheet) {
+  const f = m.field_sheet;
+  document.getElementById('field').innerHTML = `<div class="field"><b>📏 ${f.name}</b><br><span class="dim">${f.note} · 실차에서 이 표대로 먼저 측정해 주세요.</span><br><a class="btn" href="${m.base + f.file}" target="_blank" rel="noopener">열기 (PDF)</a><a class="btn" href="${m.base + f.file}" download="${f.file.split('/').pop()}">다운로드</a></div>`;
+}
 const groups = {};
 const drawings = m.drawings || [];
 m.parts.forEach(p => (groups[p.category] ||= []).push(p));

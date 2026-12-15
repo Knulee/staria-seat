@@ -21,6 +21,7 @@ export const CAT = {
   rail_small: { name: '작은 레일', color: 0xd9822b },
   fixed_used: { name: '고정 브라켓 (사용)', color: 0xc8503c },
   fixed_unused: { name: '고정 브라켓 (미사용)', color: 0x8a8f94, opacity: 0.35 },
+  sweep: { name: '2열 회전 범위 (Rev C1, 단순화·반투명)', color: 0xb05fd0, opacity: 0.25 },
   seat: { name: '시트', color: 0x3f7fd0 },
   bracket: { name: '시트 하부·브라켓 (Rev C · 검토용)', color: 0x4fb286 },
   other: { name: '기타', color: 0x8bbf6a },
@@ -49,7 +50,7 @@ export function initChrome() {
   };
   h.appendChild(b);
   const n = document.createElement('div'); n.id = 'notice';
-  n.textContent = '※ 치수는 실측 전 가정값을 포함합니다.';
+  n.innerHTML = '※ 치수는 실측 전 가정값을 포함합니다. · <a href="parts.html"><b>현장 측정표 (먼저 재주세요)</b></a>';
   h.after(n);
 }
 initChrome();

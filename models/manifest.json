@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T21:09:56",
+  "generated": "2026-12-15T21:22:36",
   "unit": "mm",
   "parts": [
     {
@@ -541,7 +541,7 @@
       "step": "06_bracket/RevC/T6/seat1_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 1,
       "bbox_min": [
@@ -597,7 +597,7 @@
       "step": "06_bracket/RevC/T6/seat2_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 2,
       "bbox_min": [
@@ -653,7 +653,7 @@
       "step": "06_bracket/RevC/T6/seat3_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 3,
       "bbox_min": [
@@ -709,7 +709,7 @@
       "step": "06_bracket/RevC/T6/seat4_lower.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
+      "note": "Rev C · 검토용 (가공 보류) · 6T 안 · 상부는 3T 상부 공용",
       "variant": "T6",
       "seat": 4,
       "bbox_min": [
@@ -1683,34 +1683,6 @@
       "size_bytes": 4154084
     },
     {
-      "id": "06_bracket/RevC/T6/seat1_upper",
-      "name": "seat1_upper · 6T",
-      "file": "06_bracket/RevC/T6/seat1_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": 1,
-      "bbox_min": [
-        1630.0,
-        110.0,
-        117.0
-      ],
-      "bbox_max": [
-        2200.0,
-        730.0,
-        962.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 83080,
-      "size_bytes": 4154084
-    },
-    {
       "id": "06_bracket/RevC/T3/seat2_upper",
       "name": "seat2_upper · 3T",
       "file": "06_bracket/RevC/T3/seat2_upper.stl",
@@ -1729,34 +1701,6 @@
         2200.0,
         -110.0,
         959.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 83080,
-      "size_bytes": 4154084
-    },
-    {
-      "id": "06_bracket/RevC/T6/seat2_upper",
-      "name": "seat2_upper · 6T",
-      "file": "06_bracket/RevC/T6/seat2_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": 2,
-      "bbox_min": [
-        1630.0,
-        -730.0,
-        117.0
-      ],
-      "bbox_max": [
-        2200.0,
-        -110.0,
-        962.0
       ],
       "size": [
         570.0,
@@ -1795,34 +1739,6 @@
       "size_bytes": 4154084
     },
     {
-      "id": "06_bracket/RevC/T6/seat3_upper",
-      "name": "seat3_upper · 6T",
-      "file": "06_bracket/RevC/T6/seat3_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": 3,
-      "bbox_min": [
-        540.0,
-        5.0,
-        117.0
-      ],
-      "bbox_max": [
-        1110.0,
-        625.0,
-        962.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 83080,
-      "size_bytes": 4154084
-    },
-    {
       "id": "06_bracket/RevC/T3/seat4_upper",
       "name": "seat4_upper · 3T",
       "file": "06_bracket/RevC/T3/seat4_upper.stl",
@@ -1841,34 +1757,6 @@
         1110.0,
         -5.0,
         959.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 83080,
-      "size_bytes": 4154084
-    },
-    {
-      "id": "06_bracket/RevC/T6/seat4_upper",
-      "name": "seat4_upper · 6T",
-      "file": "06_bracket/RevC/T6/seat4_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": 4,
-      "bbox_min": [
-        540.0,
-        -625.0,
-        117.0
-      ],
-      "bbox_max": [
-        1110.0,
-        -5.0,
-        962.0
       ],
       "size": [
         570.0,
@@ -1933,188 +1821,530 @@
       ],
       "triangles": 83080,
       "size_bytes": 4154084
+    },
+    {
+      "id": "sweep/RevC1/T3/L_front",
+      "name": "L_front · 3T",
+      "file": "sweep/RevC1/T3/L_front.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        1473.04,
+        -21.96,
+        114.0
+      ],
+      "bbox_max": [
+        2356.96,
+        861.96,
+        959.0
+      ],
+      "size": [
+        883.92,
+        883.92,
+        845.0
+      ],
+      "triangles": 16351,
+      "size_bytes": 817634
+    },
+    {
+      "id": "sweep/RevC1/T6/L_front",
+      "name": "L_front · 6T",
+      "file": "sweep/RevC1/T6/L_front.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        1473.01,
+        -21.99,
+        117.0
+      ],
+      "bbox_max": [
+        2356.99,
+        861.99,
+        962.0
+      ],
+      "size": [
+        883.98,
+        883.98,
+        845.0
+      ],
+      "triangles": 16892,
+      "size_bytes": 844684
+    },
+    {
+      "id": "sweep/RevC1/T3/L_neutral",
+      "name": "L_neutral · 3T",
+      "file": "sweep/RevC1/T3/L_neutral.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        1517.38,
+        22.3,
+        114.0
+      ],
+      "bbox_max": [
+        2312.62,
+        817.7,
+        959.0
+      ],
+      "size": [
+        795.25,
+        795.39,
+        845.0
+      ],
+      "triangles": 12943,
+      "size_bytes": 647234
+    },
+    {
+      "id": "sweep/RevC1/T6/L_neutral",
+      "name": "L_neutral · 6T",
+      "file": "sweep/RevC1/T6/L_neutral.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        1517.3,
+        22.23,
+        117.0
+      ],
+      "bbox_max": [
+        2312.7,
+        817.77,
+        962.0
+      ],
+      "size": [
+        795.4,
+        795.54,
+        845.0
+      ],
+      "triangles": 12835,
+      "size_bytes": 641834
+    },
+    {
+      "id": "sweep/RevC1/T3/L_rear",
+      "name": "L_rear · 3T",
+      "file": "sweep/RevC1/T3/L_rear.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        1442.05,
+        -52.95,
+        114.0
+      ],
+      "bbox_max": [
+        2387.95,
+        892.95,
+        959.0
+      ],
+      "size": [
+        945.9,
+        945.9,
+        845.0
+      ],
+      "triangles": 14690,
+      "size_bytes": 734584
+    },
+    {
+      "id": "sweep/RevC1/T6/L_rear",
+      "name": "L_rear · 6T",
+      "file": "sweep/RevC1/T6/L_rear.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        1441.9,
+        -53.1,
+        117.0
+      ],
+      "bbox_max": [
+        2388.1,
+        893.1,
+        962.0
+      ],
+      "size": [
+        946.19,
+        946.19,
+        845.0
+      ],
+      "triangles": 14236,
+      "size_bytes": 711884
+    },
+    {
+      "id": "sweep/RevC1/T3/R_front",
+      "name": "R_front · 3T",
+      "file": "sweep/RevC1/T3/R_front.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        1473.04,
+        -861.96,
+        114.0
+      ],
+      "bbox_max": [
+        2356.96,
+        21.96,
+        959.0
+      ],
+      "size": [
+        883.92,
+        883.92,
+        845.0
+      ],
+      "triangles": 16351,
+      "size_bytes": 817634
+    },
+    {
+      "id": "sweep/RevC1/T6/R_front",
+      "name": "R_front · 6T",
+      "file": "sweep/RevC1/T6/R_front.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        1473.01,
+        -861.99,
+        117.0
+      ],
+      "bbox_max": [
+        2356.99,
+        21.99,
+        962.0
+      ],
+      "size": [
+        883.98,
+        883.98,
+        845.0
+      ],
+      "triangles": 16892,
+      "size_bytes": 844684
+    },
+    {
+      "id": "sweep/RevC1/T3/R_neutral",
+      "name": "R_neutral · 3T",
+      "file": "sweep/RevC1/T3/R_neutral.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        1517.38,
+        -817.7,
+        114.0
+      ],
+      "bbox_max": [
+        2312.62,
+        -22.3,
+        959.0
+      ],
+      "size": [
+        795.25,
+        795.39,
+        845.0
+      ],
+      "triangles": 12943,
+      "size_bytes": 647234
+    },
+    {
+      "id": "sweep/RevC1/T6/R_neutral",
+      "name": "R_neutral · 6T",
+      "file": "sweep/RevC1/T6/R_neutral.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        1517.3,
+        -817.77,
+        117.0
+      ],
+      "bbox_max": [
+        2312.7,
+        -22.23,
+        962.0
+      ],
+      "size": [
+        795.4,
+        795.54,
+        845.0
+      ],
+      "triangles": 12835,
+      "size_bytes": 641834
+    },
+    {
+      "id": "sweep/RevC1/T3/R_rear",
+      "name": "R_rear · 3T",
+      "file": "sweep/RevC1/T3/R_rear.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 3T 안",
+      "variant": "T3",
+      "seat": null,
+      "bbox_min": [
+        1442.05,
+        -892.95,
+        114.0
+      ],
+      "bbox_max": [
+        2387.95,
+        52.95,
+        959.0
+      ],
+      "size": [
+        945.9,
+        945.9,
+        845.0
+      ],
+      "triangles": 14690,
+      "size_bytes": 734584
+    },
+    {
+      "id": "sweep/RevC1/T6/R_rear",
+      "name": "R_rear · 6T",
+      "file": "sweep/RevC1/T6/R_rear.stl",
+      "step": null,
+      "category": "sweep",
+      "hidden": true,
+      "note": "2열 회전 범위 · 단순화 표시본 · Rev C1 · 6T 안",
+      "variant": "T6",
+      "seat": null,
+      "bbox_min": [
+        1441.9,
+        -893.1,
+        117.0
+      ],
+      "bbox_max": [
+        2388.1,
+        53.1,
+        962.0
+      ],
+      "size": [
+        946.19,
+        946.19,
+        845.0
+      ],
+      "triangles": 14236,
+      "size_bytes": 711884
     }
   ],
   "drawings": [
     {
-      "name": "06_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/06_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 380018
+      "name": "06_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/06_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 383310
     },
     {
-      "name": "B02-P_RevC_T3.dxf",
-      "file": "drawings/RevC/T3/B02-P_RevC_T3.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 112357
+      "name": "B02-P_RevC1_T3.dxf",
+      "file": "drawings/RevC1/T3/B02-P_RevC1_T3.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 112348
     },
     {
-      "name": "B02-P_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/B02-P_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 51493
+      "name": "B02-P_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/B02-P_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 52128
     },
     {
-      "name": "B02L_RevC_T3.dxf",
-      "file": "drawings/RevC/T3/B02L_RevC_T3.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 222556
+      "name": "B02L_RevC1_T3.dxf",
+      "file": "drawings/RevC1/T3/B02L_RevC1_T3.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 222571
     },
     {
-      "name": "B02L_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/B02L_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 58866
+      "name": "B02L_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/B02L_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 59524
     },
     {
-      "name": "B02R_RevC_T3.dxf",
-      "file": "drawings/RevC/T3/B02R_RevC_T3.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 221783
+      "name": "B02R_RevC1_T3.dxf",
+      "file": "drawings/RevC1/T3/B02R_RevC1_T3.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 221798
     },
     {
-      "name": "B02R_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/B02R_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 58824
+      "name": "B02R_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/B02R_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 59479
     },
     {
-      "name": "B03-A_RevC_T3.dxf",
-      "file": "drawings/RevC/T3/B03-A_RevC_T3.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 71968
+      "name": "B03-A_RevC1_T3.dxf",
+      "file": "drawings/RevC1/T3/B03-A_RevC1_T3.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 71934
     },
     {
-      "name": "B03-A_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/B03-A_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 50136
+      "name": "B03-A_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/B03-A_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 50162
     },
     {
-      "name": "B03-B_RevC_T3.dxf",
-      "file": "drawings/RevC/T3/B03-B_RevC_T3.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 72024
+      "name": "B03-B_RevC1_T3.dxf",
+      "file": "drawings/RevC1/T3/B03-B_RevC1_T3.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 71990
     },
     {
-      "name": "B03-B_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/B03-B_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 50161
+      "name": "B03-B_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/B03-B_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 50193
     },
     {
-      "name": "B03L_RevC_T3.dxf",
-      "file": "drawings/RevC/T3/B03L_RevC_T3.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 212502
+      "name": "B03L_RevC1_T3.dxf",
+      "file": "drawings/RevC1/T3/B03L_RevC1_T3.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 212517
     },
     {
-      "name": "B03L_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/B03L_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 58311
+      "name": "B03L_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/B03L_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 58957
     },
     {
-      "name": "B03R_RevC_T3.dxf",
-      "file": "drawings/RevC/T3/B03R_RevC_T3.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 212461
+      "name": "B03R_RevC1_T3.dxf",
+      "file": "drawings/RevC1/T3/B03R_RevC1_T3.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 212476
     },
     {
-      "name": "B03R_RevC_T3.pdf",
-      "file": "drawings/RevC/T3/B03R_RevC_T3.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 3T 안",
-      "size_bytes": 58234
+      "name": "B03R_RevC1_T3.pdf",
+      "file": "drawings/RevC1/T3/B03R_RevC1_T3.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 3T 안",
+      "size_bytes": 58893
     },
     {
-      "name": "06_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/06_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 379994
+      "name": "06_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/06_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 383280
     },
     {
-      "name": "B02-P_RevC_T6.dxf",
-      "file": "drawings/RevC/T6/B02-P_RevC_T6.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 112357
+      "name": "B02-P_RevC1_T6.dxf",
+      "file": "drawings/RevC1/T6/B02-P_RevC1_T6.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 112348
     },
     {
-      "name": "B02-P_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/B02-P_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 51493
+      "name": "B02-P_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/B02-P_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 52127
     },
     {
-      "name": "B02L_RevC_T6.dxf",
-      "file": "drawings/RevC/T6/B02L_RevC_T6.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 222612
+      "name": "B02L_RevC1_T6.dxf",
+      "file": "drawings/RevC1/T6/B02L_RevC1_T6.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 222629
     },
     {
-      "name": "B02L_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/B02L_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 58830
+      "name": "B02L_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/B02L_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 59492
     },
     {
-      "name": "B02R_RevC_T6.dxf",
-      "file": "drawings/RevC/T6/B02R_RevC_T6.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 221823
+      "name": "B02R_RevC1_T6.dxf",
+      "file": "drawings/RevC1/T6/B02R_RevC1_T6.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 221840
     },
     {
-      "name": "B02R_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/B02R_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 58824
+      "name": "B02R_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/B02R_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 59478
     },
     {
-      "name": "B03-A_RevC_T6.dxf",
-      "file": "drawings/RevC/T6/B03-A_RevC_T6.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 71968
+      "name": "B03-A_RevC1_T6.dxf",
+      "file": "drawings/RevC1/T6/B03-A_RevC1_T6.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 71934
     },
     {
-      "name": "B03-A_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/B03-A_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 50137
+      "name": "B03-A_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/B03-A_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 50160
     },
     {
-      "name": "B03-B_RevC_T6.dxf",
-      "file": "drawings/RevC/T6/B03-B_RevC_T6.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 72024
+      "name": "B03-B_RevC1_T6.dxf",
+      "file": "drawings/RevC1/T6/B03-B_RevC1_T6.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 71990
     },
     {
-      "name": "B03-B_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/B03-B_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 50161
+      "name": "B03-B_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/B03-B_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 50192
     },
     {
-      "name": "B03L_RevC_T6.dxf",
-      "file": "drawings/RevC/T6/B03L_RevC_T6.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 212804
+      "name": "B03L_RevC1_T6.dxf",
+      "file": "drawings/RevC1/T6/B03L_RevC1_T6.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 212821
     },
     {
-      "name": "B03L_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/B03L_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 58275
+      "name": "B03L_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/B03L_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 58920
     },
     {
-      "name": "B03R_RevC_T6.dxf",
-      "file": "drawings/RevC/T6/B03R_RevC_T6.dxf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 212832
+      "name": "B03R_RevC1_T6.dxf",
+      "file": "drawings/RevC1/T6/B03R_RevC1_T6.dxf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 212848
     },
     {
-      "name": "B03R_RevC_T6.pdf",
-      "file": "drawings/RevC/T6/B03R_RevC_T6.pdf",
-      "note": "Rev C · 검토용 (가공 보류) · 6T 안",
-      "size_bytes": 58281
+      "name": "B03R_RevC1_T6.pdf",
+      "file": "drawings/RevC1/T6/B03R_RevC1_T6.pdf",
+      "note": "Rev C1 · 검토용 (가공 보류) · 6T 안",
+      "size_bytes": 58937
     }
-  ]
+  ],
+  "field_sheet": {
+    "name": "현장 측정표 (먼저 재주세요)",
+    "file": "drawings/field_RevC1.pdf",
+    "size_bytes": 57845,
+    "note": "Rev C1 · 검토용 (가공 보류)"
+  }
 }

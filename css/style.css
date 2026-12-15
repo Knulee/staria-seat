@@ -80,3 +80,7 @@ h2 { font-size:15px; margin:18px 0 6px; }
 #chForm textarea { flex:1; min-width:0; resize:none; background:var(--bg); color:var(--fg); border:1px solid var(--line); border-radius:6px; padding:6px 8px; font:inherit; }
 @media (max-width: 760px) { #chatPanel { inset:0; right:0; bottom:0; width:100%; max-width:none; height:100%; border-radius:0; } }
 table.ch-t { display:table; width:auto; font-size:12px; margin:4px 0; } table.ch-t tr { display:table-row; border:0; margin:0; padding:0; } table.ch-t td { display:table-cell; border:1px solid var(--line); padding:2px 6px; }
+
+.field { background:var(--warn-bg); color:var(--warn-fg); border:2px solid #d9822b; border-radius:8px; padding:12px 14px; margin:0 0 14px; font-size:15px; }
+.field .dim { color:inherit; opacity:.85; }
+#notice a { color:inherit; }
