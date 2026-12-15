@@ -189,7 +189,14 @@ class DxfPane {
   colorOf(p) {
     const L = this.layers[p.layer] || {}; let rgb = p.rgb;
     if (!rgb) { let ci = p.ci; if (ci === undefined || ci === 256 || ci === 0) ci = L.aci; rgb = L.rgb && (p.ci === undefined || p.ci === 256) ? L.rgb : ACI(ci); }
-    return rgb || getComputedStyle(document.body).color;
+    const fg = getComputedStyle(document.body).color;
+    if (!rgb) return fg;
+    // 흰색(ACI 7/255 등)은 배경 대비를 위해 글자색으로 대체, 반대로 어두운 배경에서 검정도 동일
+    const m = /^#([0-9a-f]{6})$/i.exec(rgb) || null; let lum = null;
+    if (m) { const n = parseInt(m[1], 16); lum = (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; }
+    else { const r = /^rgb\((\d+),(\d+),(\d+)\)$/.exec(rgb); if (r) lum = (0.299 * r[1] + 0.587 * r[2] + 0.114 * r[3]) / 255; }
+    if (lum !== null) { const bg = getComputedStyle(document.body).getPropertyValue('--canvas').trim() || '#fff'; const bm = /^#([0-9a-f]{6})$/i.exec(bg); if (bm) { const n = parseInt(bm[1], 16); const bl = (0.299 * (n >> 16) + 0.587 * ((n >> 8) & 255) + 0.114 * (n & 255)) / 255; if (Math.abs(bl - lum) < 0.25) return fg; } }
+    return rgb;
   }
   resize() { const b = this.root.querySelector('.d-cv'); const dpr = window.devicePixelRatio || 1; this.W = b.clientWidth; this.H = b.clientHeight; this.cv.width = this.W * dpr; this.cv.height = this.H * dpr; this.cv.style.width = this.W + 'px'; this.cv.style.height = this.H + 'px'; this.dpr = dpr; }
   bounds() {
