@@ -1,10 +1,10 @@
 {
  "version": 2,
  "status": "draft",
- "source": "06 RevE · T6 · 09 체결부품",
+ "source": "06 RevG1 · T6 · 09 체결부품",
  "variant": "T6",
  "real_fasteners": true,
- "notice": "06 Rev E(일체 절곡판)·09 KS 체결부품 기준입니다. 차량 쪽 나사 M10×1.25 는 가정이라 실물 확인이 필요합니다. 가공·장착 보류.",
+ "notice": "06 Rev G1(시제작·위치 기록용·탑승·주행 금지)·09 KS 체결부품 기준입니다. 차량 쪽 나사 M10×1.25 는 가정이라 실물 확인이 필요합니다. 가공·장착 보류.",
  "base_parts": [
   "03_rails/rail_fixed_used",
   "02_interior/interior_carpet",
@@ -201,14 +201,14 @@
   {
    "id": "s3",
    "title": "③ 2열 좌 절곡판 + 차량 쪽 볼트",
-   "desc": "일체 절곡판을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중에는 판을 반투명으로 보여 줍니다). 위치는 06 Rev E 계산값입니다.",
+   "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevE/T6/B02L",
+     "id": "06_bracket/RevG1/T6/B02L",
      "place": [
-      1672.5,
-      454.5,
-      57
+      0,
+      0,
+      0
      ],
      "explode": [
       0,
@@ -223,45 +223,45 @@
      "fastener": "V2_ring",
      "at": [
       [
-       1484,
-       648,
-       23
-      ],
-      [
        1861,
        648,
        23
       ],
       [
        1484,
+       648,
+       23
+      ],
+      [
+       1861,
        261,
        23
       ],
       [
-       1861,
+       1484,
        261,
        23
       ]
      ],
      "tilts": [
-      -51,
       51,
       -51,
-      51
+      51,
+      -51
      ],
      "inner_dz": 6,
      "seat": 1,
-     "stack_bottom_z": 57
+     "stack_bottom_z": 50
     }
    ],
    "camera": {
     "target": [
-     1672,
+     1754,
      454,
      60
     ],
     "pos": [
-     1072,
+     1154,
      -446,
      660
     ]
@@ -271,14 +271,14 @@
   {
    "id": "s4",
    "title": "④ 2열 우 절곡판 + 차량 쪽 볼트",
-   "desc": "일체 절곡판을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중에는 판을 반투명으로 보여 줍니다). 위치는 06 Rev E 계산값입니다.",
+   "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevE/T6/B02R",
+     "id": "06_bracket/RevG1/T6/B02R",
      "place": [
-      1672.5,
-      -457.5,
-      57
+      0,
+      0,
+      0
      ],
      "explode": [
       0,
@@ -293,45 +293,45 @@
      "fastener": "V2_ring",
      "at": [
       [
-       1484,
-       -264,
-       21
-      ],
-      [
        1861,
        -264,
        21
       ],
       [
-       1482,
-       -651,
-       25
+       1484,
+       -264,
+       21
       ],
       [
        1859,
        -651,
        25
+      ],
+      [
+       1482,
+       -651,
+       25
       ]
      ],
      "tilts": [
-      -51,
       51,
       -51,
-      51
+      51,
+      -51
      ],
      "inner_dz": 6,
      "seat": 2,
-     "stack_bottom_z": 57
+     "stack_bottom_z": 50
     }
    ],
    "camera": {
     "target": [
-     1672,
+     1754,
      -458,
      60
     ],
     "pos": [
-     1072,
+     1154,
      -1358,
      660
     ]
@@ -341,14 +341,14 @@
   {
    "id": "s5",
    "title": "⑤ 3열 좌 · 3열 우 절곡판 + 차량 쪽 볼트",
-   "desc": "일체 절곡판을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중에는 판을 반투명으로 보여 줍니다). 위치는 06 Rev E 계산값입니다.",
+   "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevE/T6/B03L",
+     "id": "06_bracket/RevG1/T6/B03L",
      "place": [
-      701.5,
-      315,
-      49
+      0,
+      0,
+      0
      ],
      "explode": [
       0,
@@ -358,11 +358,11 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevE/T6/B03R",
+     "id": "06_bracket/RevG1/T6/B03R",
      "place": [
-      701.5,
-      -315,
-      49
+      0,
+      0,
+      0
      ],
      "explode": [
       0,
@@ -377,69 +377,69 @@
      "fastener": "V3_ring",
      "at": [
       [
-       510,
-       534,
-       28
-      ],
-      [
        887,
        534,
        28
       ],
       [
-       513,
-       261,
+       510,
+       534,
        28
       ],
       [
        890,
        261,
        28
+      ],
+      [
+       513,
+       261,
+       28
       ]
      ],
      "tilts": [
-      -51,
       51,
       -51,
-      51
+      51,
+      -51
      ],
      "inner_dz": 6,
      "seat": 3,
-     "stack_bottom_z": 49
+     "stack_bottom_z": 55
     },
     {
      "fastener": "V3_ring",
      "at": [
       [
-       513,
-       -263,
-       28
-      ],
-      [
        890,
        -263,
        28
       ],
       [
-       510,
-       -535,
-       30
+       513,
+       -263,
+       28
       ],
       [
        887,
        -535,
        30
+      ],
+      [
+       510,
+       -535,
+       30
       ]
      ],
      "tilts": [
-      -51,
       51,
       -51,
-      51
+      51,
+      -51
      ],
      "inner_dz": 6,
      "seat": 4,
-     "stack_bottom_z": 49
+     "stack_bottom_z": 55
     }
    ],
    "camera": {
@@ -459,10 +459,10 @@
   {
    "id": "s6",
    "title": "⑥ 시트 하부 + 시트 쪽 볼트·너트",
-   "desc": "시트 하부를 절곡판 위에 얹고 볼트+와셔를 위에서, 와셔+나일론 너트를 아래에서 체결합니다(2열 슬롯 4개/석, 3열 구멍 2개/석, 체결 중 하부 반투명). 3열 Φ8 소구멍(M6, 선택)은 표시하지 않았습니다.",
+   "desc": "시트 하부(G1 시제 모델은 판을 포함하므로 이 단계에서 판 단독 표시는 하부로 대체)를 절곡판 위에 얹고 볼트+와셔를 위에서, 와셔+나일론 너트를 아래에서 체결합니다(2열 슬롯 4개/석, 3열 구멍 2개/석, 체결 중 하부 반투명). 3열 Φ8 소구멍(M6, 선택)은 표시하지 않았습니다.",
    "parts": [
     {
-     "id": "06_bracket/RevE/T6/seat1_lower",
+     "id": "06_bracket/RevG1/T6/seat1_lower_trial",
      "place": [
       0,
       0,
@@ -476,7 +476,7 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevE/T6/seat2_lower",
+     "id": "06_bracket/RevG1/T6/seat2_lower_trial",
      "place": [
       0,
       0,
@@ -490,7 +490,7 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevE/T6/seat3_lower",
+     "id": "06_bracket/RevG1/T6/seat3_lower_trial",
      "place": [
       0,
       0,
@@ -504,7 +504,7 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevE/T6/seat4_lower",
+     "id": "06_bracket/RevG1/T6/seat4_lower_trial",
      "place": [
       0,
       0,
@@ -523,104 +523,110 @@
      "fastener": "S2_slot",
      "at": [
       [
-       1594.2122,
-       356.2122,
-       68
+       1852.28784258493,
+       552.7878425849301,
+       61
       ],
       [
-       1594.2122,
-       552.7878000000001,
-       68
+       1655.71215741507,
+       552.7878425849301,
+       61
       ],
       [
-       1790.7878,
-       356.2122,
-       68
+       1655.71215741507,
+       356.2121574150699,
+       61
       ],
       [
-       1790.7878,
-       552.7878000000001,
-       68
+       1852.28784258493,
+       356.2121574150699,
+       61
       ]
      ],
      "seat": 1,
-     "stack_bottom_z": 57
+     "stack_bottom_z": 50
     },
     {
      "fastener": "S2_slot",
      "at": [
       [
-       1594.2122,
-       -555.7878000000001,
-       68
+       1852.28784258493,
+       -359.2121574150699,
+       61
       ],
       [
-       1594.2122,
-       -359.2122,
-       68
+       1655.71215741507,
+       -359.2121574150699,
+       61
       ],
       [
-       1790.7878,
-       -555.7878000000001,
-       68
+       1655.71215741507,
+       -555.7878425849301,
+       61
       ],
       [
-       1790.7878,
-       -359.2122,
-       68
+       1852.28784258493,
+       -555.7878425849301,
+       61
       ]
      ],
      "seat": 2,
-     "stack_bottom_z": 57
+     "stack_bottom_z": 50
     },
     {
      "fastener": "S3_big",
      "at": [
       [
        884.5,
-       457.5,
-       58
+       409.5,
+       64
       ],
       [
        884.5,
-       122.5,
-       58
+       74.5,
+       64
       ]
      ],
      "seat": 3,
-     "stack_bottom_z": 49
+     "stack_bottom_z": 55
     },
     {
      "fastener": "S3_big",
      "at": [
       [
        884.5,
-       -457.5,
-       58
+       -409.5,
+       64
       ],
       [
        884.5,
-       -122.5,
-       58
+       -74.5,
+       64
       ]
      ],
      "seat": 4,
-     "stack_bottom_z": 49
+     "stack_bottom_z": 55
     }
    ],
    "camera": {
     "target": [
-     1187,
+     1188,
      -1,
-     54
+     53
     ],
     "pos": [
-     -113,
+     -112,
      -1501,
-     1054
+     1053
     ]
    },
-   "xray": true
+   "xray": true,
+   "hide_parts": [
+    "06_bracket/RevG1/T6/B02L",
+    "06_bracket/RevG1/T6/B02R",
+    "06_bracket/RevG1/T6/B03L",
+    "06_bracket/RevG1/T6/B03R"
+   ]
   },
   {
    "id": "s7",
@@ -628,7 +634,7 @@
    "desc": "시트 상부(4개 동일)를 하부 위에 올립니다.",
    "parts": [
     {
-     "id": "06_bracket/RevE/T6/seat1_upper",
+     "id": "06_bracket/RevG1/T6/seat1_upper_trial",
      "place": [
       0,
       0,
@@ -642,7 +648,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevE/T6/seat2_upper",
+     "id": "06_bracket/RevG1/T6/seat2_upper_trial",
      "place": [
       0,
       0,
@@ -656,7 +662,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevE/T6/seat3_upper",
+     "id": "06_bracket/RevG1/T6/seat3_upper_trial",
      "place": [
       0,
       0,
@@ -670,7 +676,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevE/T6/seat4_upper",
+     "id": "06_bracket/RevG1/T6/seat4_upper_trial",
      "place": [
       0,
       0,
@@ -687,14 +693,14 @@
    "bolts": [],
    "camera": {
     "target": [
-     1187,
+     1188,
      -1,
-     54
+     53
     ],
     "pos": [
-     -313,
+     -312,
      -1901,
-     1154
+     1153
     ]
    }
   },
@@ -702,42 +708,11 @@
    "id": "s8",
    "title": "⑧ 배선 통과",
    "desc": "시트 하부 아래의 배선 출구(분홍 점)와 2열 배선 경로(분홍 선)를 표시합니다. 06 Rev E 하니스 검토값입니다.",
-   "parts": [
-    {
-     "id": "sweep/RevE/T6/wire_B02L",
-     "place": [
-      0,
-      0,
-      0
-     ],
-     "explode": [
-      0,
-      0,
-      0
-     ],
-     "rotz": 0
-    },
-    {
-     "id": "sweep/RevE/T6/wire_B02R",
-     "place": [
-      0,
-      0,
-      0
-     ],
-     "explode": [
-      0,
-      0,
-      0
-     ],
-     "rotz": 0
-    }
-   ],
+   "parts": [],
    "bolts": [],
    "markers": [
     "wire1",
-    "wire2",
-    "wire3",
-    "wire4"
+    "wire2"
    ],
    "camera": {
     "target": [
@@ -756,7 +731,7 @@
   {
    "id": "s9",
    "title": "⑨ 2열 회전 점검",
-   "desc": "2열 시트를 0~360° 돌려 봅니다. 보라색 반투명이 06 회전체(회전 범위)입니다. 슬라이더로 직접 돌릴 수 있습니다.",
+   "desc": "2열 시트를 0~360° 돌려 봅니다(슬라이더로 직접 조절). 06 보고: 회전은 무인·직립·슬라이드 중립에서만 하며 끝 위치 동시 회전 시 포락이 겹칩니다. 회전 범위는 G06_limits 도면 참조.",
    "parts": [],
    "bolts": [],
    "rotate": true,
@@ -780,36 +755,18 @@
    "id": "wire1",
    "label": "2열 좌 배선 출구",
    "at": [
-    1868,
-    529,
-    7
+    1754,
+    454.5,
+    56
    ]
   },
   {
    "id": "wire2",
    "label": "2열 우 배선 출구",
    "at": [
-    1879,
-    -474,
-    9
-   ]
-  },
-  {
-   "id": "wire3",
-   "label": "3열 좌 배선 출구",
-   "at": [
-    589,
-    520,
-    12
-   ]
-  },
-  {
-   "id": "wire4",
-   "label": "3열 우 배선 출구",
-   "at": [
-    588,
-    -521,
-    18
+    1754,
+    -457.5,
+    56
    ]
   }
  ],
@@ -822,77 +779,25 @@
  ],
  "rotation": {
   "left": [
-   "06_bracket/RevE/T6/seat1_lower",
-   "06_bracket/RevE/T6/seat1_upper"
+   "06_bracket/RevG1/T6/seat1_lower_trial",
+   "06_bracket/RevG1/T6/seat1_upper_trial"
   ],
   "right": [
-   "06_bracket/RevE/T6/seat2_lower",
-   "06_bracket/RevE/T6/seat2_upper"
+   "06_bracket/RevG1/T6/seat2_lower_trial",
+   "06_bracket/RevG1/T6/seat2_upper_trial"
   ],
   "pivots": {
    "L": [
-    1692.5,
+    1754,
     454.5
    ],
    "R": [
-    1692.5,
+    1754,
     -457.5
    ]
   },
-  "sweeps": {
-   "L": {
-    "rear": "sweep/RevE/T6/L_-100",
-    "neutral": "sweep/RevE/T6/L_0",
-    "front": "sweep/RevE/T6/L_100"
-   },
-   "R": {
-    "rear": "sweep/RevE/T6/R_-100",
-    "neutral": "sweep/RevE/T6/R_0",
-    "front": "sweep/RevE/T6/R_100"
-   }
-  },
-  "results": {
-   "L": {
-    "rear": {
-     "slide_mm": -100,
-     "radius_mm": 484.6,
-     "intersection_mm3": 0,
-     "min_gap_mm": 60.0
-    },
-    "neutral": {
-     "slide_mm": 0,
-     "radius_mm": 411.0,
-     "intersection_mm3": 0,
-     "min_gap_mm": 60.0
-    },
-    "front": {
-     "slide_mm": 100,
-     "radius_mm": 481.6,
-     "intersection_mm3": 0,
-     "min_gap_mm": 60.0
-    }
-   },
-   "R": {
-    "rear": {
-     "slide_mm": -100,
-     "radius_mm": 484.6,
-     "intersection_mm3": 0,
-     "min_gap_mm": 60.0
-    },
-    "neutral": {
-     "slide_mm": 0,
-     "radius_mm": 411.0,
-     "intersection_mm3": 0,
-     "min_gap_mm": 60.0
-    },
-    "front": {
-     "slide_mm": 100,
-     "radius_mm": 481.6,
-     "intersection_mm3": 0,
-     "min_gap_mm": 60.0
-    }
-   }
-  },
+  "sweeps": {},
+  "results": {},
   "note": "회전 범위는 회전체라 각도와 무관합니다. 시트 슬라이드 위치(뒤 -100/중립/앞 +100mm)별 회전 반경과 간섭 검사 결과를 표시합니다."
  }
 }

@@ -224,6 +224,8 @@ export async function initAssembly(ctx) {
         if (ghost) it.mesh.matrix.copy(partMatrix({ ...spec, explode: [0, 0, 0] }, 1, centerOf(spec.id), 0, null));
       }
     });
+    // 이후 단계에서 다른 부품에 포함되는 부품 숨김(예: G1 하부 시제 모델은 판을 포함)
+    seq.steps.forEach(s => { if (s.hide_parts && t >= s.s + s.partDur && !o.exp) s.hide_parts.forEach(id => { const it = byId.get(id); if (it) it.mesh.visible = false; }); });
     // 회전 범위(스윕)
     const showSw = (rotStep && t >= rotStep.s) || o.exp && false;
     const slide = $('asmSlide').value;

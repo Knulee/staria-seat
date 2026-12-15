@@ -169,11 +169,15 @@ async function loadHifiBase() {
   return hifiPromise ||= (async () => {
     prog.need += hs.glb_size; prog.active++; showProg();
     try {
-      const buf = await fetchBuf(man.base + hs.glb, hs.glb_size);
-      const gltf = await new Promise((res, rej) => gltfLoader.parse(buf, '', res, rej));
+      const bases = {};
+      for (const side of [...new Set(Object.values(hs.glbs))]) {
+        const buf = await fetchBuf(man.base + side, hs.glb_size);
+        bases[side] = await new Promise((res, rej) => gltfLoader.parse(buf, '', res, rej));
+      }
+      const gltf = Object.values(bases)[0];
       const { RoomEnvironment } = await import('three/addons/environments/RoomEnvironment.js');
       const pm = new THREE.PMREMGenerator(renderer); envTex = pm.fromScene(new RoomEnvironment(), 0.04).texture;
-      seatCtl.base = gltf.scene; seatCtl.ready = true;
+      seatCtl.bases = { L: bases[hs.glbs.L].scene, R: bases[hs.glbs.R].scene }; seatCtl.base = gltf.scene; seatCtl.ready = true;
       items.filter(i => i.part.hifi && i.loaded).forEach(upgradeItem);
       buildSeatUI();
       return gltf;
@@ -185,7 +189,7 @@ function upgradeItem(it) {
   if (it.hifi || !seatCtl.base) return;
   const pl = hs.places[it.part.hifi.variant]?.[String(it.part.hifi.seat)]; if (!pl) return;
   const inner = new THREE.Group(); inner.position.set(...pl); inner.rotation.x = Math.PI / 2; inner.scale.setScalar(hs.scale);
-  const sc = seatCtl.base.clone(true); inner.add(sc);
+  const sc = seatCtl.bases[it.part.hifi.seat % 2 === 1 ? 'L' : 'R'].clone(true); inner.add(sc);   // 차량 왼쪽(+Y) 시트 1·3 = L, 오른쪽 2·4 = R (모니터는 바깥쪽)
   it.nodes = {}; sc.traverse(o => { if (o.name) it.nodes[o.name] = o; if (o.isMesh) { o.material = o.material.clone(); o.material.envMap = envTex; o.material.envMapIntensity = 0.6; o.material.side = THREE.DoubleSide; o.material.userData.t = o.material.transparent; o.material.clippingPlanes = clipOnState ? [clipPlane] : []; } });
   it.hifi = inner; it.mesh.add(inner); if (it.lite) it.lite.visible = false;
   applySeat(it.part.hifi.seat);
@@ -197,6 +201,7 @@ function applySeat(n) {
     if (!it.hifi || it.part.hifi.seat !== n) continue;
     const N = it.nodes, set = (name, axis, val) => { const nd = N[name]; if (nd) { if (!nd.userData.r0) nd.userData.r0 = nd.rotation.clone(); nd.rotation.copy(nd.userData.r0); nd.rotation[axis] += val; } };
     set('backrest', 'z', -(s.tilt || 0) * DEG * TILT_SIGN); set('headrest', 'z', (s.head || 0) * DEG);
+    if (N.head_lift) { if (N.head_lift.userData.y0 === undefined) N.head_lift.userData.y0 = N.head_lift.position.y; N.head_lift.position.y = N.head_lift.userData.y0 + (s.lift || 0) / 1000; }
     set('legrest', 'z', (s.leg ? hs.legrest_assumed_deg : 0) * DEG);
     if (N.swivel) { if (!N.swivel.userData.r0) N.swivel.userData.r0 = N.swivel.rotation.clone(); N.swivel.rotation.copy(N.swivel.userData.r0); N.swivel.rotation.y += (s.swivel || 0) * DEG; }
     if (N.slide) { if (N.slide.userData.p0 === undefined) N.slide.userData.p0 = N.slide.position.x; N.slide.position.x = N.slide.userData.p0 + (s.slide || 0) / 1000; }
@@ -211,16 +216,19 @@ function buildSeatUI() {
     <div class="row"><span class="dim" style="width:48px">대상</span><select id="sSel"><option value="1">2열 좌</option><option value="2">2열 우</option><option value="3">3열 좌</option><option value="4">3열 우</option></select></div>
     <div class="row"><span class="dim" style="width:48px">틸트</span><input type="range" id="sTilt" min="0" max="40" value="0"><span id="sTiltV" class="dim">0°</span></div>
     <div class="row"><span class="dim" style="width:48px">헤드</span><input type="range" id="sHead" min="-20" max="20" value="0"><span id="sHeadV" class="dim">0°</span></div>
+    <div class="row" id="sLiftRow"><span class="dim" style="width:48px">헤드↑</span><input type="range" id="sLift" min="0" max="100" value="0"><span id="sLiftV" class="dim">0 mm</span></div>
+    <div class="dim" id="sTop"></div>
     <div class="row"><span class="dim" style="width:48px">슬라이드</span><input type="range" id="sSlide" min="-100" max="100" step="5" value="0"><span id="sSlideV" class="dim">0</span></div>
     <div class="row"><span class="dim" style="width:48px">회전</span><input type="range" id="sSw" min="0" max="360" value="0"><span id="sSwV" class="dim">0°</span></div>
     <label><input type="checkbox" id="sLeg"> 레그레스트 펼침 (72° <b>가정</b> — 독립 전개 미확인)</label>
-    <p class="dim">회전은 2열만 활성(3열은 회전 기능 없음). 긴 팔걸이+액정은 착석자 오른쪽, 4석 동일(미러 없음).</p></div>`;
+    <p class="dim">회전은 2열만 활성(3열은 회전 기능 없음). 긴 팔걸이+액정(모니터)은 바깥(창문) 쪽: 2열 우·3열 우는 착석자 오른쪽, 2열 좌·3열 좌는 왼쪽. 좌측 2석은 05 seat_upper_L, 우측 2석은 seat_upper_R GLB입니다.</p></div>`;
   $('side').prepend(box);
   const sel = $('sSel'), g = () => +sel.value;
-  const sync = () => { const s = seatCtl.state[g()] || {}; $('sTilt').value = s.tilt || 0; $('sHead').value = s.head || 0; $('sSlide').value = s.slide || 0; $('sSw').value = s.swivel || 0; $('sLeg').checked = !!s.leg; upd(); $('sSw').disabled = g() > 2; };
-  const upd = () => { $('sTiltV').textContent = $('sTilt').value + '°'; $('sHeadV').textContent = $('sHead').value + '°'; $('sSlideV').textContent = $('sSlide').value; $('sSwV').textContent = $('sSw').value + '°'; };
-  const push = () => { seatCtl.set(g(), { tilt: +$('sTilt').value, head: +$('sHead').value, slide: +$('sSlide').value, swivel: +$('sSw').value, leg: $('sLeg').checked }); upd(); };
-  ['sTilt', 'sHead', 'sSlide', 'sSw', 'sLeg'].forEach(id => $(id).oninput = $(id).onchange = push);
+  const sync = () => { const s = seatCtl.state[g()] || {}; $('sTilt').value = s.tilt || 0; $('sHead').value = s.head || 0; $('sSlide').value = s.slide || 0; $('sLift').value = s.lift || 0; $('sSw').value = s.swivel || 0; $('sLeg').checked = !!s.leg; upd(); $('sSw').disabled = g() > 2; };
+  const upd = () => { $('sTiltV').textContent = $('sTilt').value + '°'; $('sHeadV').textContent = $('sHead').value + '°'; $('sLiftV').textContent = $('sLift').value + ' mm'; topZ(); $('sSlideV').textContent = $('sSlide').value; $('sSwV').textContent = $('sSw').value + '°'; };
+  const push = () => { seatCtl.set(g(), { tilt: +$('sTilt').value, head: +$('sHead').value, slide: +$('sSlide').value, swivel: +$('sSw').value, leg: $('sLeg').checked, lift: +$('sLift').value }); upd(); };
+  ['sTilt', 'sHead', 'sLift', 'sSlide', 'sSw', 'sLeg'].forEach(id => $(id).oninput = $(id).onchange = push);
+  const topZ = () => { const it = items.find(i => i.hifi && i.part.hifi.seat === g()); if (!it) return; it.hifi.updateMatrixWorld(true); const bb = new THREE.Box3().setFromObject(it.hifi, true); $('sTop').textContent = `시트 최고 Z ${Math.round(bb.max.z)} mm (정밀 경계)`; $('sLiftRow').hidden = !(it.nodes && it.nodes.head_lift); };
   sel.onchange = sync; sync();
 }
 function setShow(it, v) {

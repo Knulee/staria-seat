@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>스타리아 G1 사용법</title>
+<link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><h1>스타리아 리무진시트</h1>
+<nav><a href="index.html">3D 뷰어</a><a href="parts.html">부품 목록 · 다운로드</a><a href="guide_g1.html" class="on">G1 사용법</a></nav></header>
+<main>
+<div class="field"><b>Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지</b><br>
+이 자료는 실차 위치를 기록·전사하기 위한 설계 템플릿입니다. 양산 승인이나 탑승·주행 근거로 쓸 수 없습니다(06 보고: M10 차량 지압, C1 면취 후 잔폭, 3열 두 주공 피칭 구속 미해결).</div>
+
+<h2>양산 템플릿 사용법 (G07 전사표)</h2>
+<ol>
+<li><b>시제품(G1) 가공</b>: SS400 6T, K0.40, Ri9, 시트당 한 장. 절단에는 <code>T6/laser</code>의 CUT 전용 파일 4개만 씁니다. MARK에는 '위치 기록용' 문구와 기준 십자가가 있습니다(인쇄·얕은 각인용).</li>
+<li><b>이미 만든 Rev G 장공판도 위치 전사에 사용 가능</b>하나, 전개 원점이 G1과 달라 <b>수평 투영 기준 O</b>만 공유합니다. +X는 앞, +Y는 차량 왼쪽(오른쪽도 같은 부호). 2열 O는 배선 Ø80 중심이며, 3열 O 정의 등 세부는 06 Rev G1 보고서를 따릅니다.</li>
+<li><b>투명 PET 1T 전사판(창판)</b>: 차량 탭에 144×74 창을 뚫으면 42 폭의 탭 바닥과 Ø30·37 와셔 지지가 없어지므로, 강판에는 29×13 경사 장공만 두고 큰 창은 <code>transfer/*.dxf</code>의 PET 전사판에 분리했습니다. 판을 떼어 낸 지그에 투명판을 놓고 링 좌면 중심을 표시합니다.</li>
+<li><b>G07 기록표(전사표)</b>의 40개 XY 위치를 <code>marks_blank.csv</code>에 옮겨 <code>marks.csv</code>로 저장합니다. 시트 구멍은 장공의 예정 중심을 기입하고, 차량은 F가 앞·R이 뒤입니다. 링 기울기 길이나 전개 좌표는 넣지 않습니다.</li>
+<li><b>양산 템플릿 생성</b>(06 담당 PC에서 실행): 프로젝트 루트에서 PowerShell로<br>
+<code>$python = (Resolve-Path .venv/Scripts/python.exe).Path</code><br>
+<code>Set-Location shared/models/06_bracket/RevG1</code><br>
+<code>&amp; $python build.py --xy marks.csv --plan A --out ../../../drawings/RevG1/fit_01</code><br>
+<span class="dim">--plan B 는 차량 M12. 단품 PDF·DXF, 전개, CUT 4개와 발주표, 결합본 G1P_set.pdf, 강도·휠하우스 결과(results.json)를 새 폴더에 씁니다. 누락·중복·범위 이탈·형상 충돌이 있으면 출력 전에 중단하며, 생성 성공은 형상·안전 승인이 아닙니다.</span></li>
+<li>시제품은 <b>확대 가공하지 않습니다</b>. 새 판의 차량 쪽은 A(M10)용 Ø11 또는 B(M12)용 Ø13, 시트 쪽은 모두 Y 장공입니다. <code>example.csv</code>는 프로그램 시험 전용입니다.</li>
+</ol>
+
+<h2>장공 요약</h2>
+<table><thead><tr><th>대상</th><th>위치 기록판 G1</th><th>양산 템플릿 G1P</th><th>정상 조정량</th></tr></thead><tbody>
+<tr><td data-l="대상">2열 원판 4점</td><td>Y 29×13</td><td>Y 29×13</td><td>Y ±8</td></tr>
+<tr><td data-l="대상">3열 띠판 2점</td><td>Y 21×13</td><td>Y 21×13</td><td>Y ±4</td></tr>
+<tr><td data-l="대상">3열 보조 6점</td><td>Y 14×8</td><td>Y 13×7, M6 가정</td><td>Y ±3 (구조 하중 제외)</td></tr>
+<tr><td data-l="대상">차량 4점</td><td>경사 길이 방향 29×13</td><td>A Ø11 또는 B Ø13</td><td>접선 ±8</td></tr>
+</tbody></table>
+<p class="dim">3열 앞뒤 날개는 제거되었고(안쪽 비드 2개로 강성 보완), 시트 쪽은 좌우(Y) 장공입니다. 출처: 06 Rev G1 보고서. 모든 값은 공칭 형상 검토이며 실차 확인이 필요합니다.</p>
+<p><a class="btn" href="parts.html">← 부품 목록 · 다운로드 (zip·PET 전사판·G07)</a></p>
+</main>
+<script type="module">import './js/common.js';</script>
+</body></html>

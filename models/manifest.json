@@ -1,726 +1,252 @@
 {
-  "generated": "2026-12-16T00:00:31",
+  "generated": "2026-12-16T00:29:43",
   "unit": "mm",
   "parts": [
     {
-      "id": "06_bracket/RevE/T3/B02L",
-      "name": "B02L · 3T",
-      "file": "06_bracket/RevE/T3/B02L.stl",
-      "step": "06_bracket/RevE/T3/B02L.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -199.64,
-        -205.5,
-        -44.88
-      ],
-      "bbox_max": [
-        199.64,
-        205.5,
-        3.0
-      ],
-      "size": [
-        399.28,
-        411.0,
-        47.88
-      ],
-      "triangles": 6808,
-      "size_bytes": 340484,
-      "glb": "glb/06_bracket/RevE/T3/B02L.glb",
-      "glb_size": 21880
-    },
-    {
-      "id": "06_bracket/RevE/T6/B02L",
+      "id": "06_bracket/RevG1/T6/B02L",
       "name": "B02L · 6T",
-      "file": "06_bracket/RevE/T6/B02L.stl",
-      "step": "06_bracket/RevE/T6/B02L.step",
+      "file": "06_bracket/RevG1/T6/B02L.stl",
+      "step": "06_bracket/RevG1/T6/B02L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        -201.97,
-        -205.5,
-        -44.88
+        1442.83,
+        199.09,
+        10.4
       ],
       "bbox_max": [
-        201.97,
-        205.5,
-        6.0
+        1904.0,
+        709.91,
+        88.0
       ],
       "size": [
-        403.95,
-        411.0,
-        50.88
+        461.17,
+        510.81,
+        77.6
       ],
-      "triangles": 6808,
-      "size_bytes": 340484,
-      "glb": "glb/06_bracket/RevE/T6/B02L.glb",
-      "glb_size": 22644
+      "triangles": 29168,
+      "size_bytes": 1458484,
+      "glb": "glb/06_bracket/RevG1/T6/B02L.glb",
+      "glb_size": 90696
     },
     {
-      "id": "06_bracket/RevE/T3/B02R",
-      "name": "B02R · 3T",
-      "file": "06_bracket/RevE/T3/B02R.stl",
-      "step": "06_bracket/RevE/T3/B02R.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -201.64,
-        -205.5,
-        -46.88
-      ],
-      "bbox_max": [
-        199.64,
-        205.5,
-        3.0
-      ],
-      "size": [
-        401.28,
-        411.0,
-        49.88
-      ],
-      "triangles": 6808,
-      "size_bytes": 340484,
-      "glb": "glb/06_bracket/RevE/T3/B02R.glb",
-      "glb_size": 22444
-    },
-    {
-      "id": "06_bracket/RevE/T6/B02R",
+      "id": "06_bracket/RevG1/T6/B02R",
       "name": "B02R · 6T",
-      "file": "06_bracket/RevE/T6/B02R.stl",
-      "step": "06_bracket/RevE/T6/B02R.step",
+      "file": "06_bracket/RevG1/T6/B02R.stl",
+      "step": "06_bracket/RevG1/T6/B02R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        -203.97,
-        -205.5,
-        -46.88
+        1440.83,
+        -712.91,
+        10.4
       ],
       "bbox_max": [
-        201.97,
-        205.5,
-        6.0
+        1904.0,
+        -202.09,
+        88.0
       ],
       "size": [
-        405.95,
-        411.0,
-        52.88
+        463.17,
+        510.81,
+        77.6
       ],
-      "triangles": 6808,
-      "size_bytes": 340484,
-      "glb": "glb/06_bracket/RevE/T6/B02R.glb",
-      "glb_size": 22652
+      "triangles": 29204,
+      "size_bytes": 1460284,
+      "glb": "glb/06_bracket/RevG1/T6/B02R.glb",
+      "glb_size": 90868
     },
     {
-      "id": "06_bracket/RevE/T3/B03-A",
-      "name": "B03-A · 3T",
-      "file": "06_bracket/RevE/T3/B03-A.stl",
-      "step": "06_bracket/RevE/T3/B03-A.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -225.0,
-        144.0,
-        0.0
-      ],
-      "bbox_max": [
-        225.0,
-        216.0,
-        3.0
-      ],
-      "size": [
-        450.0,
-        72.0,
-        3.0
-      ],
-      "triangles": 2044,
-      "size_bytes": 102284,
-      "glb": "glb/06_bracket/RevE/T3/B03-A.glb",
-      "glb_size": 7120
-    },
-    {
-      "id": "06_bracket/RevE/T6/B03-A",
-      "name": "B03-A · 6T",
-      "file": "06_bracket/RevE/T6/B03-A.stl",
-      "step": "06_bracket/RevE/T6/B03-A.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        -225.0,
-        144.0,
-        0.0
-      ],
-      "bbox_max": [
-        225.0,
-        216.0,
-        3.0
-      ],
-      "size": [
-        450.0,
-        72.0,
-        3.0
-      ],
-      "triangles": 2044,
-      "size_bytes": 102284,
-      "glb": "glb/06_bracket/RevE/T6/B03-A.glb",
-      "glb_size": 7120
-    },
-    {
-      "id": "06_bracket/RevE/T3/B03-B",
-      "name": "B03-B · 3T",
-      "file": "06_bracket/RevE/T3/B03-B.stl",
-      "step": "06_bracket/RevE/T3/B03-B.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -225.0,
-        -216.0,
-        0.0
-      ],
-      "bbox_max": [
-        225.0,
-        -164.0,
-        3.0
-      ],
-      "size": [
-        450.0,
-        52.0,
-        3.0
-      ],
-      "triangles": 2044,
-      "size_bytes": 102284,
-      "glb": "glb/06_bracket/RevE/T3/B03-B.glb",
-      "glb_size": 7176
-    },
-    {
-      "id": "06_bracket/RevE/T6/B03-B",
-      "name": "B03-B · 6T",
-      "file": "06_bracket/RevE/T6/B03-B.stl",
-      "step": "06_bracket/RevE/T6/B03-B.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        -225.0,
-        -216.0,
-        0.0
-      ],
-      "bbox_max": [
-        225.0,
-        -164.0,
-        3.0
-      ],
-      "size": [
-        450.0,
-        52.0,
-        3.0
-      ],
-      "triangles": 2044,
-      "size_bytes": 102284,
-      "glb": "glb/06_bracket/RevE/T6/B03-B.glb",
-      "glb_size": 7176
-    },
-    {
-      "id": "06_bracket/RevE/T3/B03L",
-      "name": "B03L · 3T",
-      "file": "06_bracket/RevE/T3/B03L.stl",
-      "step": "06_bracket/RevE/T3/B03L.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -242.5,
-        -247.5,
-        -31.88
-      ],
-      "bbox_max": [
-        242.5,
-        267.5,
-        3.0
-      ],
-      "size": [
-        485.0,
-        515.0,
-        34.88
-      ],
-      "triangles": 9868,
-      "size_bytes": 493484,
-      "glb": "glb/06_bracket/RevE/T3/B03L.glb",
-      "glb_size": 29928
-    },
-    {
-      "id": "06_bracket/RevE/T6/B03L",
+      "id": "06_bracket/RevG1/T6/B03L",
       "name": "B03L · 6T",
-      "file": "06_bracket/RevE/T6/B03L.stl",
-      "step": "06_bracket/RevE/T6/B03L.step",
+      "file": "06_bracket/RevG1/T6/B03L.stl",
+      "step": "06_bracket/RevG1/T6/B03L.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        -250.0,
-        -255.0,
-        -31.88
+        466.5,
+        20.0,
+        13.62
       ],
       "bbox_max": [
-        250.0,
-        275.0,
-        6.0
+        936.5,
+        595.91,
+        93.0
       ],
       "size": [
-        500.0,
-        530.0,
-        37.88
+        470.0,
+        575.91,
+        79.38
       ],
-      "triangles": 9868,
-      "size_bytes": 493484,
-      "glb": "glb/06_bracket/RevE/T6/B03L.glb",
-      "glb_size": 31216
+      "triangles": 60716,
+      "size_bytes": 3035884,
+      "glb": "glb/06_bracket/RevG1/T6/B03L.glb",
+      "glb_size": 184368
     },
     {
-      "id": "06_bracket/RevE/T3/B03R",
-      "name": "B03R · 3T",
-      "file": "06_bracket/RevE/T3/B03R.stl",
-      "step": "06_bracket/RevE/T3/B03R.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -242.5,
-        -267.5,
-        -31.88
-      ],
-      "bbox_max": [
-        242.5,
-        247.5,
-        3.0
-      ],
-      "size": [
-        485.0,
-        515.0,
-        34.88
-      ],
-      "triangles": 9868,
-      "size_bytes": 493484,
-      "glb": "glb/06_bracket/RevE/T3/B03R.glb",
-      "glb_size": 29944
-    },
-    {
-      "id": "06_bracket/RevE/T6/B03R",
+      "id": "06_bracket/RevG1/T6/B03R",
       "name": "B03R · 6T",
-      "file": "06_bracket/RevE/T6/B03R.stl",
-      "step": "06_bracket/RevE/T6/B03R.step",
+      "file": "06_bracket/RevG1/T6/B03R.stl",
+      "step": "06_bracket/RevG1/T6/B03R.step",
       "category": "bracket",
       "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": null,
       "bbox_min": [
-        -250.0,
-        -275.0,
-        -31.88
+        466.5,
+        -596.91,
+        13.62
       ],
       "bbox_max": [
-        250.0,
-        255.0,
-        6.0
+        936.5,
+        -20.0,
+        93.0
       ],
       "size": [
-        500.0,
-        530.0,
-        37.88
+        470.0,
+        576.91,
+        79.38
       ],
-      "triangles": 9868,
-      "size_bytes": 493484,
-      "glb": "glb/06_bracket/RevE/T6/B03R.glb",
-      "glb_size": 31304
+      "triangles": 60716,
+      "size_bytes": 3035884,
+      "glb": "glb/06_bracket/RevG1/T6/B03R.glb",
+      "glb_size": 184308
     },
     {
-      "id": "06_bracket/RevE/T3/lower_front",
-      "name": "lower_front · 3T",
-      "file": "06_bracket/RevE/T3/lower_front.stl",
-      "step": "06_bracket/RevE/T3/lower_front.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -154.88,
-        -155.0,
-        0.0
-      ],
-      "bbox_max": [
-        154.88,
-        155.0,
-        32.0
-      ],
-      "size": [
-        309.77,
-        310.0,
-        32.0
-      ],
-      "triangles": 3056,
-      "size_bytes": 152884,
-      "glb": "glb/06_bracket/RevE/T3/lower_front.glb",
-      "glb_size": 11528
-    },
-    {
-      "id": "06_bracket/RevE/T6/lower_front",
-      "name": "lower_front · 6T",
-      "file": "06_bracket/RevE/T6/lower_front.stl",
-      "step": "06_bracket/RevE/T6/lower_front.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        -154.88,
-        -155.0,
-        0.0
-      ],
-      "bbox_max": [
-        154.88,
-        155.0,
-        32.0
-      ],
-      "size": [
-        309.77,
-        310.0,
-        32.0
-      ],
-      "triangles": 3056,
-      "size_bytes": 152884,
-      "glb": "glb/06_bracket/RevE/T6/lower_front.glb",
-      "glb_size": 11528
-    },
-    {
-      "id": "06_bracket/RevE/T3/lower_rear",
-      "name": "lower_rear · 3T",
-      "file": "06_bracket/RevE/T3/lower_rear.stl",
-      "step": "06_bracket/RevE/T3/lower_rear.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        -225.0,
-        -231.0,
-        0.0
-      ],
-      "bbox_max": [
-        225.0,
-        201.0,
-        37.0
-      ],
-      "size": [
-        450.0,
-        432.0,
-        37.0
-      ],
-      "triangles": 4120,
-      "size_bytes": 206084,
-      "glb": "glb/06_bracket/RevE/T3/lower_rear.glb",
-      "glb_size": 13984
-    },
-    {
-      "id": "06_bracket/RevE/T6/lower_rear",
-      "name": "lower_rear · 6T",
-      "file": "06_bracket/RevE/T6/lower_rear.stl",
-      "step": "06_bracket/RevE/T6/lower_rear.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        -225.0,
-        -231.0,
-        0.0
-      ],
-      "bbox_max": [
-        225.0,
-        201.0,
-        37.0
-      ],
-      "size": [
-        450.0,
-        432.0,
-        37.0
-      ],
-      "triangles": 4120,
-      "size_bytes": 206084,
-      "glb": "glb/06_bracket/RevE/T6/lower_rear.glb",
-      "glb_size": 13984
-    },
-    {
-      "id": "06_bracket/RevE/T3/seat1_lower",
-      "name": "seat1_lower · 3T",
-      "file": "06_bracket/RevE/T3/seat1_lower.stl",
-      "step": "06_bracket/RevE/T3/seat1_lower.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 1,
-      "bbox_min": [
-        1472.86,
-        249.0,
-        12.12
-      ],
-      "bbox_max": [
-        1872.14,
-        660.0,
-        92.0
-      ],
-      "size": [
-        399.28,
-        411.0,
-        79.88
-      ],
-      "triangles": 9848,
-      "size_bytes": 492484,
-      "glb": "glb/06_bracket/RevE/T3/seat1_lower.glb",
-      "glb_size": 32104
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat1_lower",
-      "name": "seat1_lower · 6T",
-      "file": "06_bracket/RevE/T6/seat1_lower.stl",
-      "step": "06_bracket/RevE/T6/seat1_lower.step",
+      "id": "06_bracket/RevG1/T6/seat1_lower_trial",
+      "name": "seat1_lower_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat1_lower_trial.stl",
+      "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 1,
       "bbox_min": [
-        1470.53,
-        249.0,
-        12.12
+        1442.83,
+        199.09,
+        10.4
       ],
       "bbox_max": [
-        1874.47,
-        660.0,
-        95.0
+        1908.88,
+        709.91,
+        88.0
       ],
       "size": [
-        403.95,
-        411.0,
-        82.88
+        466.06,
+        510.81,
+        77.6
       ],
-      "triangles": 9848,
-      "size_bytes": 492484,
-      "glb": "glb/06_bracket/RevE/T6/seat1_lower.glb",
-      "glb_size": 32904
+      "triangles": 32222,
+      "size_bytes": 1611184,
+      "glb": "glb/06_bracket/RevG1/T6/seat1_lower_trial.glb",
+      "glb_size": 100780
     },
     {
-      "id": "06_bracket/RevE/T3/seat2_lower",
-      "name": "seat2_lower · 3T",
-      "file": "06_bracket/RevE/T3/seat2_lower.stl",
-      "step": "06_bracket/RevE/T3/seat2_lower.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 2,
-      "bbox_min": [
-        1470.86,
-        -663.0,
-        10.12
-      ],
-      "bbox_max": [
-        1872.14,
-        -252.0,
-        92.0
-      ],
-      "size": [
-        401.28,
-        411.0,
-        81.88
-      ],
-      "triangles": 9848,
-      "size_bytes": 492484,
-      "glb": "glb/06_bracket/RevE/T3/seat2_lower.glb",
-      "glb_size": 32636
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat2_lower",
-      "name": "seat2_lower · 6T",
-      "file": "06_bracket/RevE/T6/seat2_lower.stl",
-      "step": "06_bracket/RevE/T6/seat2_lower.step",
+      "id": "06_bracket/RevG1/T6/seat2_lower_trial",
+      "name": "seat2_lower_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat2_lower_trial.stl",
+      "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 2,
       "bbox_min": [
-        1468.53,
-        -663.0,
-        10.12
+        1440.83,
+        -712.91,
+        10.4
       ],
       "bbox_max": [
-        1874.47,
-        -252.0,
-        95.0
+        1908.88,
+        -202.09,
+        88.0
       ],
       "size": [
-        405.95,
-        411.0,
-        84.88
+        468.06,
+        510.81,
+        77.6
       ],
-      "triangles": 9848,
-      "size_bytes": 492484,
-      "glb": "glb/06_bracket/RevE/T6/seat2_lower.glb",
-      "glb_size": 32864
+      "triangles": 32258,
+      "size_bytes": 1612984,
+      "glb": "glb/06_bracket/RevG1/T6/seat2_lower_trial.glb",
+      "glb_size": 101344
     },
     {
-      "id": "06_bracket/RevE/T3/seat3_lower",
-      "name": "seat3_lower · 3T",
-      "file": "06_bracket/RevE/T3/seat3_lower.stl",
-      "step": "06_bracket/RevE/T3/seat3_lower.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 3,
-      "bbox_min": [
-        459.0,
-        67.5,
-        17.12
-      ],
-      "bbox_max": [
-        944.0,
-        582.5,
-        89.0
-      ],
-      "size": [
-        485.0,
-        515.0,
-        71.88
-      ],
-      "triangles": 10948,
-      "size_bytes": 547484,
-      "glb": "glb/06_bracket/RevE/T3/seat3_lower.glb",
-      "glb_size": 34384
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat3_lower",
-      "name": "seat3_lower · 6T",
-      "file": "06_bracket/RevE/T6/seat3_lower.stl",
-      "step": "06_bracket/RevE/T6/seat3_lower.step",
+      "id": "06_bracket/RevG1/T6/seat3_lower_trial",
+      "name": "seat3_lower_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat3_lower_trial.stl",
+      "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 3,
       "bbox_min": [
-        451.5,
-        60.0,
-        17.12
+        466.5,
+        20.0,
+        13.62
       ],
       "bbox_max": [
-        951.5,
-        590.0,
-        92.0
+        936.5,
+        595.91,
+        98.0
       ],
       "size": [
-        500.0,
-        530.0,
-        74.88
+        470.0,
+        575.91,
+        84.38
       ],
-      "triangles": 10948,
-      "size_bytes": 547484,
-      "glb": "glb/06_bracket/RevE/T6/seat3_lower.glb",
-      "glb_size": 34816
+      "triangles": 64828,
+      "size_bytes": 3241484,
+      "display_triangles": 23995,
+      "orig": "orig/06_bracket/RevG1/T6/seat3_lower_trial.stl",
+      "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
+      "glb": "glb/06_bracket/RevG1/T6/seat3_lower_trial.glb",
+      "glb_size": 195376
     },
     {
-      "id": "06_bracket/RevE/T3/seat4_lower",
-      "name": "seat4_lower · 3T",
-      "file": "06_bracket/RevE/T3/seat4_lower.stl",
-      "step": "06_bracket/RevE/T3/seat4_lower.step",
-      "category": "bracket",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 4,
-      "bbox_min": [
-        459.0,
-        -582.5,
-        17.12
-      ],
-      "bbox_max": [
-        944.0,
-        -67.5,
-        89.0
-      ],
-      "size": [
-        485.0,
-        515.0,
-        71.88
-      ],
-      "triangles": 10948,
-      "size_bytes": 547484,
-      "glb": "glb/06_bracket/RevE/T3/seat4_lower.glb",
-      "glb_size": 34312
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat4_lower",
-      "name": "seat4_lower · 6T",
-      "file": "06_bracket/RevE/T6/seat4_lower.stl",
-      "step": "06_bracket/RevE/T6/seat4_lower.step",
+      "id": "06_bracket/RevG1/T6/seat4_lower_trial",
+      "name": "seat4_lower_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat4_lower_trial.stl",
+      "step": null,
       "category": "bracket",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 4,
       "bbox_min": [
-        451.5,
-        -590.0,
-        17.12
+        466.5,
+        -596.91,
+        13.62
       ],
       "bbox_max": [
-        951.5,
-        -60.0,
-        92.0
+        936.5,
+        -20.0,
+        98.0
       ],
       "size": [
-        500.0,
-        530.0,
-        74.88
+        470.0,
+        576.91,
+        84.38
       ],
-      "triangles": 10948,
-      "size_bytes": 547484,
-      "glb": "glb/06_bracket/RevE/T6/seat4_lower.glb",
-      "glb_size": 34872
+      "triangles": 64830,
+      "size_bytes": 3241584,
+      "display_triangles": 23920,
+      "orig": "orig/06_bracket/RevG1/T6/seat4_lower_trial.stl",
+      "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
+      "glb": "glb/06_bracket/RevG1/T6/seat4_lower_trial.glb",
+      "glb_size": 196464
     },
     {
       "id": "09_fasteners/FB_M10x1.25x25",
@@ -2094,22 +1620,22 @@
       "bbox_min": [
         1661.75,
         -651.0,
-        0.0
+        -0.0
       ],
       "bbox_max": [
-        2309.49,
+        2308.22,
         -264.0,
-        1220.0
+        1226.0
       ],
       "size": [
-        647.74,
+        646.47,
         387.0,
-        1220.0
+        1226.0
       ],
-      "triangles": 5632,
-      "size_bytes": 281684,
+      "triangles": 5640,
+      "size_bytes": 282084,
       "glb": "glb/05_seat_upper/manikin/F05_00.glb",
-      "glb_size": 21200
+      "glb_size": 21156
     },
     {
       "id": "05_seat_upper/manikin/F05_20",
@@ -2122,24 +1648,54 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1489.63,
+        1486.22,
         -651.0,
-        0.0
+        -0.0
       ],
       "bbox_max": [
-        2292.49,
+        2291.22,
         -264.0,
-        1197.33
+        1202.09
       ],
       "size": [
-        802.86,
+        805.0,
         387.0,
-        1197.33
+        1202.09
       ],
-      "triangles": 5660,
-      "size_bytes": 283084,
+      "triangles": 5668,
+      "size_bytes": 283484,
       "glb": "glb/05_seat_upper/manikin/F05_20.glb",
-      "glb_size": 21216
+      "glb_size": 21336
+    },
+    {
+      "id": "05_seat_upper/manikin/F05_30",
+      "name": "F05_30",
+      "file": "05_seat_upper/manikin/F05_30.stl",
+      "step": null,
+      "category": "manikin",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1367.69,
+        -651.0,
+        -0.0
+      ],
+      "bbox_max": [
+        2282.72,
+        -264.0,
+        1161.29
+      ],
+      "size": [
+        915.03,
+        387.0,
+        1161.29
+      ],
+      "triangles": 5778,
+      "size_bytes": 288984,
+      "glb": "glb/05_seat_upper/manikin/F05_30.glb",
+      "glb_size": 21684
     },
     {
       "id": "05_seat_upper/manikin/F05_40",
@@ -2152,24 +1708,144 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1261.65,
+        1258.87,
         -651.0,
+        -0.0
+      ],
+      "bbox_max": [
+        2274.22,
+        -264.0,
+        1101.65
+      ],
+      "size": [
+        1015.35,
+        387.0,
+        1101.65
+      ],
+      "triangles": 5696,
+      "size_bytes": 284884,
+      "glb": "glb/05_seat_upper/manikin/F05_40.glb",
+      "glb_size": 21504
+    },
+    {
+      "id": "05_seat_upper/manikin/M180_00",
+      "name": "M180_00",
+      "file": "05_seat_upper/manikin/M180_00.stl",
+      "step": null,
+      "category": "manikin",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1644.14,
+        -711.0,
         0.0
       ],
       "bbox_max": [
-        2275.49,
-        -264.0,
-        1097.98
+        2407.38,
+        -204.0,
+        1359.0
       ],
       "size": [
-        1013.84,
-        387.0,
-        1097.98
+        763.25,
+        507.0,
+        1359.0
       ],
-      "triangles": 5708,
-      "size_bytes": 285484,
-      "glb": "glb/05_seat_upper/manikin/F05_40.glb",
-      "glb_size": 21620
+      "triangles": 5592,
+      "size_bytes": 279684,
+      "glb": "glb/05_seat_upper/manikin/M180_00.glb",
+      "glb_size": 21020
+    },
+    {
+      "id": "05_seat_upper/manikin/M180_20",
+      "name": "M180_20",
+      "file": "05_seat_upper/manikin/M180_20.stl",
+      "step": null,
+      "category": "manikin",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1464.72,
+        -711.0,
+        0.0
+      ],
+      "bbox_max": [
+        2390.38,
+        -204.0,
+        1338.74
+      ],
+      "size": [
+        925.66,
+        507.0,
+        1338.74
+      ],
+      "triangles": 5656,
+      "size_bytes": 282884,
+      "glb": "glb/05_seat_upper/manikin/M180_20.glb",
+      "glb_size": 21272
+    },
+    {
+      "id": "05_seat_upper/manikin/M180_30",
+      "name": "M180_30",
+      "file": "05_seat_upper/manikin/M180_30.stl",
+      "step": null,
+      "category": "manikin",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1327.48,
+        -711.0,
+        0.0
+      ],
+      "bbox_max": [
+        2381.88,
+        -204.0,
+        1295.02
+      ],
+      "size": [
+        1054.4,
+        507.0,
+        1295.02
+      ],
+      "triangles": 5730,
+      "size_bytes": 286584,
+      "glb": "glb/05_seat_upper/manikin/M180_30.glb",
+      "glb_size": 21680
+    },
+    {
+      "id": "05_seat_upper/manikin/M180_40",
+      "name": "M180_40",
+      "file": "05_seat_upper/manikin/M180_40.stl",
+      "step": null,
+      "category": "manikin",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1200.91,
+        -711.0,
+        0.0
+      ],
+      "bbox_max": [
+        2373.38,
+        -204.0,
+        1229.19
+      ],
+      "size": [
+        1172.48,
+        507.0,
+        1229.19
+      ],
+      "triangles": 5616,
+      "size_bytes": 280884,
+      "glb": "glb/05_seat_upper/manikin/M180_40.glb",
+      "glb_size": 21372
     },
     {
       "id": "05_seat_upper/manikin/M50_00",
@@ -2187,19 +1863,19 @@
         0.0
       ],
       "bbox_max": [
-        2391.5,
+        2391.17,
         -218.0,
-        1322.0
+        1328.0
       ],
       "size": [
-        743.5,
+        743.17,
         479.0,
-        1322.0
+        1328.0
       ],
-      "triangles": 5604,
-      "size_bytes": 280284,
+      "triangles": 5600,
+      "size_bytes": 280084,
       "glb": "glb/05_seat_upper/manikin/M50_00.glb",
-      "glb_size": 21128
+      "glb_size": 21064
     },
     {
       "id": "05_seat_upper/manikin/M50_20",
@@ -2217,19 +1893,49 @@
         0.0
       ],
       "bbox_max": [
-        2374.5,
+        2374.17,
         -218.0,
-        1302.36
+        1308.36
       ],
       "size": [
-        900.83,
+        900.5,
         479.0,
-        1302.36
+        1308.36
       ],
       "triangles": 5644,
       "size_bytes": 282284,
       "glb": "glb/05_seat_upper/manikin/M50_20.glb",
-      "glb_size": 21380
+      "glb_size": 21260
+    },
+    {
+      "id": "05_seat_upper/manikin/M50_30",
+      "name": "M50_30",
+      "file": "05_seat_upper/manikin/M50_30.stl",
+      "step": null,
+      "category": "manikin",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1340.54,
+        -697.0,
+        0.0
+      ],
+      "bbox_max": [
+        2365.67,
+        -218.0,
+        1266.03
+      ],
+      "size": [
+        1025.13,
+        479.0,
+        1266.03
+      ],
+      "triangles": 5734,
+      "size_bytes": 286784,
+      "glb": "glb/05_seat_upper/manikin/M50_30.glb",
+      "glb_size": 21584
     },
     {
       "id": "05_seat_upper/manikin/M50_40",
@@ -2247,19 +1953,19 @@
         0.0
       ],
       "bbox_max": [
-        2357.5,
+        2357.17,
         -218.0,
-        1196.29
+        1202.29
       ],
       "size": [
-        1139.76,
+        1139.43,
         479.0,
-        1196.29
+        1202.29
       ],
       "triangles": 5644,
       "size_bytes": 282284,
       "glb": "glb/05_seat_upper/manikin/M50_40.glb",
-      "glb_size": 21412
+      "glb_size": 21340
     },
     {
       "id": "05_seat_upper/manikin/M95_00",
@@ -2277,19 +1983,19 @@
         0.0
       ],
       "bbox_max": [
-        2507.07,
+        2473.94,
         -196.0,
-        1371.0
+        1377.0
       ],
       "size": [
-        865.23,
+        832.1,
         523.0,
-        1371.0
+        1377.0
       ],
-      "triangles": 5600,
-      "size_bytes": 280084,
+      "triangles": 5576,
+      "size_bytes": 278884,
       "glb": "glb/05_seat_upper/manikin/M95_00.glb",
-      "glb_size": 21044
+      "glb_size": 20944
     },
     {
       "id": "05_seat_upper/manikin/M95_20",
@@ -2307,19 +2013,49 @@
         0.0
       ],
       "bbox_max": [
-        2490.07,
+        2456.94,
         -196.0,
-        1350.4
+        1356.4
       ],
       "size": [
-        1030.53,
+        997.39,
         523.0,
-        1350.4
+        1356.4
       ],
-      "triangles": 5652,
-      "size_bytes": 282684,
+      "triangles": 5628,
+      "size_bytes": 281484,
       "glb": "glb/05_seat_upper/manikin/M95_20.glb",
-      "glb_size": 21304
+      "glb_size": 21256
+    },
+    {
+      "id": "05_seat_upper/manikin/M95_30",
+      "name": "M95_30",
+      "file": "05_seat_upper/manikin/M95_30.stl",
+      "step": null,
+      "category": "manikin",
+      "hidden": true,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        1319.93,
+        -719.0,
+        0.0
+      ],
+      "bbox_max": [
+        2448.44,
+        -196.0,
+        1311.89
+      ],
+      "size": [
+        1128.51,
+        523.0,
+        1311.89
+      ],
+      "triangles": 5710,
+      "size_bytes": 285584,
+      "glb": "glb/05_seat_upper/manikin/M95_30.glb",
+      "glb_size": 21576
     },
     {
       "id": "05_seat_upper/manikin/M95_40",
@@ -2337,19 +2073,19 @@
         0.0
       ],
       "bbox_max": [
-        2473.07,
+        2439.94,
         -196.0,
-        1238.86
+        1244.86
       ],
       "size": [
-        1281.9,
+        1248.77,
         523.0,
-        1238.86
+        1244.86
       ],
-      "triangles": 5620,
-      "size_bytes": 281084,
+      "triangles": 5596,
+      "size_bytes": 279884,
       "glb": "glb/05_seat_upper/manikin/M95_40.glb",
-      "glb_size": 21252
+      "glb_size": 21280
     },
     {
       "id": "03_rails/harness_exit",
@@ -2502,276 +2238,140 @@
       "glb_size": 11044
     },
     {
-      "id": "06_bracket/RevE/T3/seat1_upper",
-      "name": "seat1_upper · 3T",
-      "file": "06_bracket/RevE/T3/seat1_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 1,
-      "bbox_min": [
-        1407.5,
-        144.5,
-        92.0
-      ],
-      "bbox_max": [
-        1977.5,
-        764.5,
-        937.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
-      "hifi": {
-        "variant": "T3",
-        "seat": 1
-      },
-      "glb": "glb/06_bracket/RevE/T3/seat1_upper.glb",
-      "glb_size": 92980
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat1_upper",
-      "name": "seat1_upper · 6T",
-      "file": "06_bracket/RevE/T6/seat1_upper.stl",
+      "id": "06_bracket/RevG1/T6/seat1_upper_trial",
+      "name": "seat1_upper_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat1_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 1,
       "bbox_min": [
-        1407.5,
-        144.5,
-        95.0
+        1468.98,
+        144.42,
+        87.97
       ],
       "bbox_max": [
-        1977.5,
-        764.5,
-        940.0
+        2038.98,
+        764.54,
+        1031.12
       ],
       "size": [
         570.0,
-        620.0,
-        845.0
+        620.12,
+        943.15
       ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
+      "triangles": 21452,
+      "size_bytes": 1072684,
       "hifi": {
         "variant": "T6",
         "seat": 1
       },
-      "glb": "glb/06_bracket/RevE/T6/seat1_upper.glb",
-      "glb_size": 92980
+      "glb": "glb/06_bracket/RevG1/T6/seat1_upper_trial.glb",
+      "glb_size": 71680
     },
     {
-      "id": "06_bracket/RevE/T3/seat2_upper",
-      "name": "seat2_upper · 3T",
-      "file": "06_bracket/RevE/T3/seat2_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 2,
-      "bbox_min": [
-        1407.5,
-        -767.5,
-        92.0
-      ],
-      "bbox_max": [
-        1977.5,
-        -147.5,
-        937.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
-      "hifi": {
-        "variant": "T3",
-        "seat": 2
-      },
-      "glb": "glb/06_bracket/RevE/T3/seat2_upper.glb",
-      "glb_size": 92980
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat2_upper",
-      "name": "seat2_upper · 6T",
-      "file": "06_bracket/RevE/T6/seat2_upper.stl",
+      "id": "06_bracket/RevG1/T6/seat2_upper_trial",
+      "name": "seat2_upper_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat2_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 2,
       "bbox_min": [
-        1407.5,
-        -767.5,
-        95.0
+        1468.98,
+        -767.58,
+        87.97
       ],
       "bbox_max": [
-        1977.5,
-        -147.5,
-        940.0
+        2038.98,
+        -147.46,
+        1031.12
       ],
       "size": [
         570.0,
-        620.0,
-        845.0
+        620.12,
+        943.15
       ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
+      "triangles": 21452,
+      "size_bytes": 1072684,
       "hifi": {
         "variant": "T6",
         "seat": 2
       },
-      "glb": "glb/06_bracket/RevE/T6/seat2_upper.glb",
-      "glb_size": 92980
+      "glb": "glb/06_bracket/RevG1/T6/seat2_upper_trial.glb",
+      "glb_size": 71680
     },
     {
-      "id": "06_bracket/RevE/T3/seat3_upper",
-      "name": "seat3_upper · 3T",
-      "file": "06_bracket/RevE/T3/seat3_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 3,
-      "bbox_min": [
-        416.5,
-        5.0,
-        89.0
-      ],
-      "bbox_max": [
-        986.5,
-        625.0,
-        934.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
-      "hifi": {
-        "variant": "T3",
-        "seat": 3
-      },
-      "glb": "glb/06_bracket/RevE/T3/seat3_upper.glb",
-      "glb_size": 92976
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat3_upper",
-      "name": "seat3_upper · 6T",
-      "file": "06_bracket/RevE/T6/seat3_upper.stl",
+      "id": "06_bracket/RevG1/T6/seat3_upper_trial",
+      "name": "seat3_upper_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat3_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 3,
       "bbox_min": [
-        416.5,
-        5.0,
-        92.0
+        416.48,
+        2.92,
+        97.97
       ],
       "bbox_max": [
-        986.5,
-        625.0,
-        937.0
+        986.48,
+        623.04,
+        1041.12
       ],
       "size": [
         570.0,
-        620.0,
-        845.0
+        620.12,
+        943.15
       ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
+      "triangles": 21316,
+      "size_bytes": 1065884,
       "hifi": {
         "variant": "T6",
         "seat": 3
       },
-      "glb": "glb/06_bracket/RevE/T6/seat3_upper.glb",
-      "glb_size": 92976
+      "glb": "glb/06_bracket/RevG1/T6/seat3_upper_trial.glb",
+      "glb_size": 71968
     },
     {
-      "id": "06_bracket/RevE/T3/seat4_upper",
-      "name": "seat4_upper · 3T",
-      "file": "06_bracket/RevE/T3/seat4_upper.stl",
-      "step": null,
-      "category": "seat",
-      "hidden": true,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "variant": "T3",
-      "seat": 4,
-      "bbox_min": [
-        416.5,
-        -625.0,
-        89.0
-      ],
-      "bbox_max": [
-        986.5,
-        -5.0,
-        934.0
-      ],
-      "size": [
-        570.0,
-        620.0,
-        845.0
-      ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
-      "hifi": {
-        "variant": "T3",
-        "seat": 4
-      },
-      "glb": "glb/06_bracket/RevE/T3/seat4_upper.glb",
-      "glb_size": 92976
-    },
-    {
-      "id": "06_bracket/RevE/T6/seat4_upper",
-      "name": "seat4_upper · 6T",
-      "file": "06_bracket/RevE/T6/seat4_upper.stl",
+      "id": "06_bracket/RevG1/T6/seat4_upper_trial",
+      "name": "seat4_upper_trial · 6T",
+      "file": "06_bracket/RevG1/T6/seat4_upper_trial.stl",
       "step": null,
       "category": "seat",
       "hidden": false,
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
       "variant": "T6",
       "seat": 4,
       "bbox_min": [
-        416.5,
-        -625.0,
-        92.0
+        416.48,
+        -623.08,
+        97.97
       ],
       "bbox_max": [
-        986.5,
-        -5.0,
-        937.0
+        986.48,
+        -2.96,
+        1041.12
       ],
       "size": [
         570.0,
-        620.0,
-        845.0
+        620.12,
+        943.15
       ],
-      "triangles": 29116,
-      "size_bytes": 1455884,
+      "triangles": 21174,
+      "size_bytes": 1058784,
       "hifi": {
         "variant": "T6",
         "seat": 4
       },
-      "glb": "glb/06_bracket/RevE/T6/seat4_upper.glb",
-      "glb_size": 92976
+      "glb": "glb/06_bracket/RevG1/T6/seat4_upper_trial.glb",
+      "glb_size": 71356
     },
     {
       "id": "05_seat_upper/seat_upper_max",
@@ -2832,644 +2432,146 @@
       "size_bytes": 1455884,
       "glb": "glb/05_seat_upper/seat_upper_upright.glb",
       "glb_size": 92972
-    },
-    {
-      "id": "sweep/RevE/T3/L_-100",
-      "name": "L_-100 · 3T",
-      "file": "sweep/RevE/T3/L_-100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1208.17,
-        -30.05,
-        92.0
-      ],
-      "bbox_max": [
-        2176.83,
-        938.83,
-        937.0
-      ],
-      "size": [
-        968.65,
-        968.88,
-        845.0
-      ],
-      "triangles": 16148,
-      "size_bytes": 807484,
-      "glb": "glb/sweep/RevE/T3/L_-100.glb",
-      "glb_size": 300176
-    },
-    {
-      "id": "sweep/RevE/T6/L_-100",
-      "name": "L_-100 · 6T",
-      "file": "sweep/RevE/T6/L_-100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1208.38,
-        -30.05,
-        95.0
-      ],
-      "bbox_max": [
-        2176.62,
-        938.62,
-        940.0
-      ],
-      "size": [
-        968.24,
-        968.67,
-        845.0
-      ],
-      "triangles": 15746,
-      "size_bytes": 787384,
-      "glb": "glb/sweep/RevE/T6/L_-100.glb",
-      "glb_size": 300176
-    },
-    {
-      "id": "sweep/RevE/T3/L_0",
-      "name": "L_0 · 3T",
-      "file": "sweep/RevE/T3/L_0.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1281.67,
-        43.67,
-        92.0
-      ],
-      "bbox_max": [
-        2103.33,
-        865.33,
-        937.0
-      ],
-      "size": [
-        821.65,
-        821.65,
-        845.0
-      ],
-      "triangles": 13049,
-      "size_bytes": 652534,
-      "glb": "glb/sweep/RevE/T3/L_0.glb",
-      "glb_size": 330328
-    },
-    {
-      "id": "sweep/RevE/T6/L_0",
-      "name": "L_0 · 6T",
-      "file": "sweep/RevE/T6/L_0.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1281.84,
-        43.84,
-        95.0
-      ],
-      "bbox_max": [
-        2103.16,
-        865.16,
-        940.0
-      ],
-      "size": [
-        821.33,
-        821.33,
-        845.0
-      ],
-      "triangles": 13442,
-      "size_bytes": 672184,
-      "glb": "glb/sweep/RevE/T6/L_0.glb",
-      "glb_size": 330328
-    },
-    {
-      "id": "sweep/RevE/T3/L_100",
-      "name": "L_100 · 3T",
-      "file": "sweep/RevE/T3/L_100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1211.44,
-        -26.56,
-        92.0
-      ],
-      "bbox_max": [
-        2173.56,
-        935.56,
-        937.0
-      ],
-      "size": [
-        962.11,
-        962.11,
-        845.0
-      ],
-      "triangles": 17183,
-      "size_bytes": 859234,
-      "glb": "glb/sweep/RevE/T3/L_100.glb",
-      "glb_size": 376876
-    },
-    {
-      "id": "sweep/RevE/T6/L_100",
-      "name": "L_100 · 6T",
-      "file": "sweep/RevE/T6/L_100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1211.09,
-        -26.91,
-        95.0
-      ],
-      "bbox_max": [
-        2173.92,
-        935.91,
-        940.0
-      ],
-      "size": [
-        962.83,
-        962.83,
-        845.0
-      ],
-      "triangles": 18000,
-      "size_bytes": 900084,
-      "glb": "glb/sweep/RevE/T6/L_100.glb",
-      "glb_size": 376876
-    },
-    {
-      "id": "sweep/RevE/T3/R_-100",
-      "name": "R_-100 · 3T",
-      "file": "sweep/RevE/T3/R_-100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1208.14,
-        -941.83,
-        92.0
-      ],
-      "bbox_max": [
-        2176.86,
-        26.83,
-        937.0
-      ],
-      "size": [
-        968.73,
-        968.65,
-        845.0
-      ],
-      "triangles": 15927,
-      "size_bytes": 796434,
-      "glb": "glb/sweep/RevE/T3/R_-100.glb",
-      "glb_size": 300176
-    },
-    {
-      "id": "sweep/RevE/T6/R_-100",
-      "name": "R_-100 · 6T",
-      "file": "sweep/RevE/T6/R_-100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1208.34,
-        -941.62,
-        95.0
-      ],
-      "bbox_max": [
-        2176.66,
-        26.62,
-        940.0
-      ],
-      "size": [
-        968.32,
-        968.24,
-        845.0
-      ],
-      "triangles": 15524,
-      "size_bytes": 776284,
-      "glb": "glb/sweep/RevE/T6/R_-100.glb",
-      "glb_size": 300176
-    },
-    {
-      "id": "sweep/RevE/T3/R_0",
-      "name": "R_0 · 3T",
-      "file": "sweep/RevE/T3/R_0.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1281.69,
-        -868.33,
-        92.0
-      ],
-      "bbox_max": [
-        2103.31,
-        -46.67,
-        937.0
-      ],
-      "size": [
-        821.63,
-        821.65,
-        845.0
-      ],
-      "triangles": 12897,
-      "size_bytes": 644934,
-      "glb": "glb/sweep/RevE/T3/R_0.glb",
-      "glb_size": 330328
-    },
-    {
-      "id": "sweep/RevE/T6/R_0",
-      "name": "R_0 · 6T",
-      "file": "sweep/RevE/T6/R_0.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1281.85,
-        -868.16,
-        95.0
-      ],
-      "bbox_max": [
-        2103.15,
-        -46.84,
-        940.0
-      ],
-      "size": [
-        821.3,
-        821.33,
-        845.0
-      ],
-      "triangles": 13330,
-      "size_bytes": 666584,
-      "glb": "glb/sweep/RevE/T6/R_0.glb",
-      "glb_size": 330328
-    },
-    {
-      "id": "sweep/RevE/T3/R_100",
-      "name": "R_100 · 3T",
-      "file": "sweep/RevE/T3/R_100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1211.41,
-        -938.56,
-        92.0
-      ],
-      "bbox_max": [
-        2173.59,
-        23.56,
-        937.0
-      ],
-      "size": [
-        962.19,
-        962.11,
-        845.0
-      ],
-      "triangles": 17233,
-      "size_bytes": 861734,
-      "glb": "glb/sweep/RevE/T3/R_100.glb",
-      "glb_size": 376876
-    },
-    {
-      "id": "sweep/RevE/T6/R_100",
-      "name": "R_100 · 6T",
-      "file": "sweep/RevE/T6/R_100.stl",
-      "step": null,
-      "category": "sweep",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1211.05,
-        -938.91,
-        95.0
-      ],
-      "bbox_max": [
-        2173.95,
-        23.91,
-        940.0
-      ],
-      "size": [
-        962.9,
-        962.83,
-        845.0
-      ],
-      "triangles": 18058,
-      "size_bytes": 902984,
-      "glb": "glb/sweep/RevE/T6/R_100.glb",
-      "glb_size": 376876
-    },
-    {
-      "id": "sweep/RevE/T3/wire_B02L",
-      "name": "wire_B02L · 3T",
-      "file": "sweep/RevE/T3/wire_B02L.stl",
-      "step": null,
-      "category": "wire",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1689.76,
-        449.7,
-        5.15
-      ],
-      "bbox_max": [
-        1870.17,
-        530.0,
-        94.65
-      ],
-      "size": [
-        180.41,
-        80.31,
-        89.5
-      ],
-      "triangles": 42,
-      "size_bytes": 2184,
-      "glb": "glb/sweep/RevE/T3/wire_B02L.glb",
-      "glb_size": 23292
-    },
-    {
-      "id": "sweep/RevE/T6/wire_B02L",
-      "name": "wire_B02L · 6T",
-      "file": "sweep/RevE/T6/wire_B02L.stl",
-      "step": null,
-      "category": "wire",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1689.76,
-        449.7,
-        5.15
-      ],
-      "bbox_max": [
-        1870.17,
-        530.0,
-        97.65
-      ],
-      "size": [
-        180.41,
-        80.31,
-        92.5
-      ],
-      "triangles": 42,
-      "size_bytes": 2184,
-      "glb": "glb/sweep/RevE/T6/wire_B02L.glb",
-      "glb_size": 23252
-    },
-    {
-      "id": "sweep/RevE/T3/wire_B02R",
-      "name": "wire_B02R · 3T",
-      "file": "sweep/RevE/T3/wire_B02R.stl",
-      "step": null,
-      "category": "wire",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 3T 안",
-      "variant": "T3",
-      "seat": null,
-      "bbox_min": [
-        1690.09,
-        -474.66,
-        6.99
-      ],
-      "bbox_max": [
-        1880.26,
-        -454.98,
-        94.47
-      ],
-      "size": [
-        190.17,
-        19.68,
-        87.48
-      ],
-      "triangles": 18,
-      "size_bytes": 984,
-      "glb": "glb/sweep/RevE/T3/wire_B02R.glb",
-      "glb_size": 23076
-    },
-    {
-      "id": "sweep/RevE/T6/wire_B02R",
-      "name": "wire_B02R · 6T",
-      "file": "sweep/RevE/T6/wire_B02R.stl",
-      "step": null,
-      "category": "wire",
-      "hidden": true,
-      "note": "2열 회전 범위 · Rev E · 6T 안",
-      "variant": "T6",
-      "seat": null,
-      "bbox_min": [
-        1690.09,
-        -474.66,
-        6.99
-      ],
-      "bbox_max": [
-        1880.26,
-        -455.07,
-        97.47
-      ],
-      "size": [
-        190.17,
-        19.6,
-        90.48
-      ],
-      "triangles": 18,
-      "size_bytes": 984,
-      "glb": "glb/sweep/RevE/T6/wire_B02R.glb",
-      "glb_size": 23152
     }
   ],
   "drawings": [
     {
-      "name": "06_RevE_T3.pdf",
-      "file": "drawings/RevE/T3/06_RevE_T3.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 395828
+      "name": "06_RevG1_T6.pdf",
+      "file": "drawings/RevG1/06_RevG1_T6.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지",
+      "size_bytes": 955421
     },
     {
-      "name": "B02L_RevE_T3.dxf",
-      "file": "drawings/RevE/T3/B02L_RevE_T3.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 350901
+      "name": "B02L_RevG1_T6.dxf",
+      "file": "drawings/RevG1/T6/B02L_RevG1_T6.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 813492
     },
     {
-      "name": "B02L_RevE_T3.pdf",
-      "file": "drawings/RevE/T3/B02L_RevE_T3.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 71297
+      "name": "B02L_RevG1_T6.pdf",
+      "file": "drawings/RevG1/T6/B02L_RevG1_T6.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 159386
     },
     {
-      "name": "B02R_RevE_T3.dxf",
-      "file": "drawings/RevE/T3/B02R_RevE_T3.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 351045
+      "name": "B02L_RevG1_T6_flat.dxf",
+      "file": "drawings/RevG1/T6/B02L_RevG1_T6_flat.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 32514
     },
     {
-      "name": "B02R_RevE_T3.pdf",
-      "file": "drawings/RevE/T3/B02R_RevE_T3.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 71226
+      "name": "B02R_RevG1_T6.dxf",
+      "file": "drawings/RevG1/T6/B02R_RevG1_T6.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 812204
     },
     {
-      "name": "B03-A_RevE_T3.dxf",
-      "file": "drawings/RevE/T3/B03-A_RevE_T3.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 71664
+      "name": "B02R_RevG1_T6.pdf",
+      "file": "drawings/RevG1/T6/B02R_RevG1_T6.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 159691
     },
     {
-      "name": "B03-A_RevE_T3.pdf",
-      "file": "drawings/RevE/T3/B03-A_RevE_T3.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 47975
+      "name": "B02R_RevG1_T6_flat.dxf",
+      "file": "drawings/RevG1/T6/B02R_RevG1_T6_flat.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 32560
     },
     {
-      "name": "B03-B_RevE_T3.dxf",
-      "file": "drawings/RevE/T3/B03-B_RevE_T3.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 71720
+      "name": "B03L_RevG1_T6.dxf",
+      "file": "drawings/RevG1/T6/B03L_RevG1_T6.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 1082952
     },
     {
-      "name": "B03-B_RevE_T3.pdf",
-      "file": "drawings/RevE/T3/B03-B_RevE_T3.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 47992
+      "name": "B03L_RevG1_T6.pdf",
+      "file": "drawings/RevG1/T6/B03L_RevG1_T6.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 175824
     },
     {
-      "name": "B03L_RevE_T3.dxf",
-      "file": "drawings/RevE/T3/B03L_RevE_T3.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 488228
+      "name": "B03L_RevG1_T6_flat.dxf",
+      "file": "drawings/RevG1/T6/B03L_RevG1_T6_flat.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 33234
     },
     {
-      "name": "B03L_RevE_T3.pdf",
-      "file": "drawings/RevE/T3/B03L_RevE_T3.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 81201
+      "name": "B03R_RevG1_T6.dxf",
+      "file": "drawings/RevG1/T6/B03R_RevG1_T6.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 1081746
     },
     {
-      "name": "B03R_RevE_T3.dxf",
-      "file": "drawings/RevE/T3/B03R_RevE_T3.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 488461
+      "name": "B03R_RevG1_T6.pdf",
+      "file": "drawings/RevG1/T6/B03R_RevG1_T6.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 175963
     },
     {
-      "name": "B03R_RevE_T3.pdf",
-      "file": "drawings/RevE/T3/B03R_RevE_T3.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 3T 안",
-      "size_bytes": 81202
+      "name": "B03R_RevG1_T6_flat.dxf",
+      "file": "drawings/RevG1/T6/B03R_RevG1_T6_flat.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 34094
     },
     {
-      "name": "06_RevE_T6.pdf",
-      "file": "drawings/RevE/T6/06_RevE_T6.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 397471
+      "name": "G05_assembly.dxf",
+      "file": "drawings/RevG1/T6/G05_assembly.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 92309
     },
     {
-      "name": "B02L_RevE_T6.dxf",
-      "file": "drawings/RevE/T6/B02L_RevE_T6.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 351375
+      "name": "G05_assembly.pdf",
+      "file": "drawings/RevG1/T6/G05_assembly.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 112262
     },
     {
-      "name": "B02L_RevE_T6.pdf",
-      "file": "drawings/RevE/T6/B02L_RevE_T6.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 71699
+      "name": "G06_limits.dxf",
+      "file": "drawings/RevG1/T6/G06_limits.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 39536
     },
     {
-      "name": "B02R_RevE_T6.dxf",
-      "file": "drawings/RevE/T6/B02R_RevE_T6.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 351408
+      "name": "G06_limits.pdf",
+      "file": "drawings/RevG1/T6/G06_limits.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 97861
     },
     {
-      "name": "B02R_RevE_T6.pdf",
-      "file": "drawings/RevE/T6/B02R_RevE_T6.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 71860
+      "name": "G07_marks.dxf",
+      "file": "drawings/RevG1/T6/G07_marks.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 48949
     },
     {
-      "name": "B03-A_RevE_T6.dxf",
-      "file": "drawings/RevE/T6/B03-A_RevE_T6.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 71666
+      "name": "G07_marks.pdf",
+      "file": "drawings/RevG1/T6/G07_marks.pdf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 81437
     },
     {
-      "name": "B03-A_RevE_T6.pdf",
-      "file": "drawings/RevE/T6/B03-A_RevE_T6.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 47973
+      "name": "B02L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "file": "drawings/RevG1/T6/laser/B02L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 27643
     },
     {
-      "name": "B03-B_RevE_T6.dxf",
-      "file": "drawings/RevE/T6/B03-B_RevE_T6.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 71722
+      "name": "B02R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "file": "drawings/RevG1/T6/laser/B02R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 27681
     },
     {
-      "name": "B03-B_RevE_T6.pdf",
-      "file": "drawings/RevE/T6/B03-B_RevE_T6.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 47991
+      "name": "B03L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "file": "drawings/RevG1/T6/laser/B03L_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 28028
     },
     {
-      "name": "B03L_RevE_T6.dxf",
-      "file": "drawings/RevE/T6/B03L_RevE_T6.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 487702
-    },
-    {
-      "name": "B03L_RevE_T6.pdf",
-      "file": "drawings/RevE/T6/B03L_RevE_T6.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 81532
-    },
-    {
-      "name": "B03R_RevE_T6.dxf",
-      "file": "drawings/RevE/T6/B03R_RevE_T6.dxf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 487456
-    },
-    {
-      "name": "B03R_RevE_T6.pdf",
-      "file": "drawings/RevE/T6/B03R_RevE_T6.pdf",
-      "note": "Rev E · 일체 절곡판 · 검토용(가공 보류) · 6T 안",
-      "size_bytes": 81481
+      "name": "B03R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "file": "drawings/RevG1/T6/laser/B03R_RevG1_T6_SS400_6T_Q1_CUT.dxf",
+      "note": "Rev G1 · 시제작(위치 기록용) · 탑승·주행 금지 · 6T 안",
+      "size_bytes": 28580
     }
   ],
   "downloads": [
@@ -3477,114 +2579,230 @@
       "group": "고정밀 시트 (05 Blender)",
       "items": [
         {
-          "name": "seat_upper_detail.glb",
-          "file": "05_seat_upper/hifi/seat_upper_detail.glb",
-          "size_bytes": 20114104,
-          "note": "상세(원본, 20MB)"
+          "name": "seat_upper_L.glb",
+          "file": "05_seat_upper/hifi/seat_upper_L.glb",
+          "size_bytes": 4439928,
+          "note": "경량 L(차량 왼쪽 자리, LCD Y+270)"
         },
         {
-          "name": "seat_upper_web.glb",
-          "file": "05_seat_upper/hifi/seat_upper_web.glb",
-          "size_bytes": 4351536,
-          "note": "경량 원본(재질·노드 포함)"
+          "name": "seat_upper_R.glb",
+          "file": "05_seat_upper/hifi/seat_upper_R.glb",
+          "size_bytes": 4439864,
+          "note": "경량 R(차량 오른쪽 자리, LCD Y−270)"
         },
         {
-          "name": "seat_upper_upright.stl",
-          "file": "05_seat_upper/hifi/seat_upper_upright.stl",
-          "size_bytes": 1253184,
+          "name": "seat_upper_L_detail.glb",
+          "file": "05_seat_upper/hifi/seat_upper_L_detail.glb",
+          "size_bytes": 20290228,
+          "note": "상세 L(원본, 20MB)"
+        },
+        {
+          "name": "seat_upper_R_detail.glb",
+          "file": "05_seat_upper/hifi/seat_upper_R_detail.glb",
+          "size_bytes": 20290148,
+          "note": "상세 R(원본, 20MB)"
+        },
+        {
+          "name": "seat_upper_L.stl",
+          "file": "05_seat_upper/hifi/seat_upper_L.stl",
+          "size_bytes": 1072684,
           "note": ""
         },
         {
-          "name": "seat_upper_20.stl",
-          "file": "05_seat_upper/hifi/seat_upper_20.stl",
-          "size_bytes": 1285584,
+          "name": "seat_upper_R.stl",
+          "file": "05_seat_upper/hifi/seat_upper_R.stl",
+          "size_bytes": 1072684,
           "note": ""
         },
         {
-          "name": "seat_upper_max.stl",
-          "file": "05_seat_upper/hifi/seat_upper_max.stl",
-          "size_bytes": 1305784,
+          "name": "seat_upper_L_20.stl",
+          "file": "05_seat_upper/hifi/seat_upper_L_20.stl",
+          "size_bytes": 1085184,
           "note": ""
         },
         {
-          "name": "seat_upper_extended.stl",
-          "file": "05_seat_upper/hifi/seat_upper_extended.stl",
-          "size_bytes": 1232684,
+          "name": "seat_upper_R_20.stl",
+          "file": "05_seat_upper/hifi/seat_upper_R_20.stl",
+          "size_bytes": 1085184,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_L_30.stl",
+          "file": "05_seat_upper/hifi/seat_upper_L_30.stl",
+          "size_bytes": 1211184,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_R_30.stl",
+          "file": "05_seat_upper/hifi/seat_upper_R_30.stl",
+          "size_bytes": 1211184,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_L_max.stl",
+          "file": "05_seat_upper/hifi/seat_upper_L_max.stl",
+          "size_bytes": 1217384,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_R_max.stl",
+          "file": "05_seat_upper/hifi/seat_upper_R_max.stl",
+          "size_bytes": 1217384,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_L_extended.stl",
+          "file": "05_seat_upper/hifi/seat_upper_L_extended.stl",
+          "size_bytes": 1050884,
+          "note": ""
+        },
+        {
+          "name": "seat_upper_R_extended.stl",
+          "file": "05_seat_upper/hifi/seat_upper_R_extended.stl",
+          "size_bytes": 1050884,
           "note": ""
         },
         {
           "name": "seat_extended_trial.glb",
           "file": "05_seat_upper/hifi/seat_extended_trial.glb",
-          "size_bytes": 4351596,
+          "size_bytes": 4351716,
           "note": "레그레스트 72° 가정본(검토용)"
         },
         {
           "name": "row2_with_lower.glb",
           "file": "05_seat_upper/hifi/row2_with_lower.glb",
-          "size_bytes": 4425600,
+          "size_bytes": 4425720,
           "note": ""
         },
         {
           "name": "row3_with_lower.glb",
           "file": "05_seat_upper/hifi/row3_with_lower.glb",
-          "size_bytes": 4451036,
+          "size_bytes": 4451156,
           "note": ""
         },
         {
           "name": "row3L_with_lower.glb",
           "file": "05_seat_upper/hifi/row3L_with_lower.glb",
-          "size_bytes": 4451036,
+          "size_bytes": 4451156,
           "note": ""
         }
       ]
+    },
+    {
+      "group": "Rev G1 시제작 자료 · 양산 템플릿 · PET 전사판 (탑승·주행 금지)",
+      "items": [
+        {
+          "name": "06_RevG1_prototype.zip",
+          "file": "g1/06_RevG1_prototype.zip",
+          "size_bytes": 16445680,
+          "note": "도면 묶음(전체 zip)"
+        },
+        {
+          "name": "06_RevG1_T6.pdf",
+          "file": "g1/06_RevG1_T6.pdf",
+          "size_bytes": 955421,
+          "note": "시제품 A3 7쪽"
+        },
+        {
+          "name": "G07_marks.pdf",
+          "file": "g1/G07_marks.pdf",
+          "size_bytes": 81437,
+          "note": "G07 기록표(전사표) PDF"
+        },
+        {
+          "name": "G07_marks.dxf",
+          "file": "g1/G07_marks.dxf",
+          "size_bytes": 48949,
+          "note": "G07 기록표(전사표) DXF"
+        },
+        {
+          "name": "marks_blank.csv",
+          "file": "g1/marks_blank.csv",
+          "size_bytes": 478,
+          "note": "빈 XY 기록 CSV"
+        },
+        {
+          "name": "example.csv",
+          "file": "g1/example.csv",
+          "size_bytes": 904,
+          "note": "공칭 예시 CSV(프로그램 시험 전용)"
+        },
+        {
+          "name": "B02L_XY_frame.dxf",
+          "file": "g1/transfer/B02L_XY_frame.dxf",
+          "size_bytes": 46684,
+          "note": "투명 PET 1T 전사판(창판) DXF"
+        },
+        {
+          "name": "B02R_XY_frame.dxf",
+          "file": "g1/transfer/B02R_XY_frame.dxf",
+          "size_bytes": 46684,
+          "note": "투명 PET 1T 전사판(창판) DXF"
+        },
+        {
+          "name": "B03L_XY_frame.dxf",
+          "file": "g1/transfer/B03L_XY_frame.dxf",
+          "size_bytes": 47825,
+          "note": "투명 PET 1T 전사판(창판) DXF"
+        },
+        {
+          "name": "B03R_XY_frame.dxf",
+          "file": "g1/transfer/B03R_XY_frame.dxf",
+          "size_bytes": 47799,
+          "note": "투명 PET 1T 전사판(창판) DXF"
+        },
+        {
+          "name": "XY_slider.dxf",
+          "file": "g1/transfer/XY_slider.dxf",
+          "size_bytes": 19454,
+          "note": "투명 PET 1T 전사판(창판) DXF"
+        },
+        {
+          "name": "G1P_A_set.pdf",
+          "file": "g1/G1P_A_set.pdf",
+          "size_bytes": 735340,
+          "note": "양산 템플릿 A안 결합 도면(차량 M10)"
+        },
+        {
+          "name": "G1P_B_set.pdf",
+          "file": "g1/G1P_B_set.pdf",
+          "size_bytes": 735227,
+          "note": "양산 템플릿 B안 결합 도면(차량 M12)"
+        }
+      ],
+      "guide": {
+        "name": "양산 템플릿 사용법 (G07 전사표)",
+        "file": "guide_g1.html"
+      }
     }
   ],
   "hifi_seat": {
-    "glb": "hifi/seat_web.glb",
-    "glb_size": 947492,
+    "glbs": {
+      "L": "hifi/seat_L.glb",
+      "R": "hifi/seat_R.glb"
+    },
+    "glb_size": 1940104,
     "places": {
-      "T3": {
-        "1": [
-          1692.5,
-          454.5,
-          12
-        ],
-        "2": [
-          1692.5,
-          -457.5,
-          12
-        ],
-        "3": [
-          701.5,
-          315,
-          9
-        ],
-        "4": [
-          701.5,
-          -315,
-          9
-        ]
-      },
       "T6": {
         "1": [
-          1692.5,
+          1754,
           454.5,
-          15
+          8
         ],
         "2": [
-          1692.5,
+          1754,
           -457.5,
-          15
+          8
         ],
         "3": [
           701.5,
-          315,
-          12
+          313,
+          18
         ],
         "4": [
           701.5,
-          -315,
-          12
+          -313,
+          18
         ]
       }
     },
@@ -3592,6 +2810,6 @@
     "scale": 1000,
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
-  "initial_bytes": 2979932,
-  "glb_total_bytes": 8411092
+  "initial_bytes": 3353212,
+  "glb_total_bytes": 4565116
 }
