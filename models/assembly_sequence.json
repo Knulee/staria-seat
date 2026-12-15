@@ -1560,6 +1560,50 @@
      "spec_match": false,
      "note": "8.8·아연·DIN 933 일치 계열이나 M6×20 옵션 직접 확인 못함, DIN 933 전나사(KS B 1002 아님)"
     }
+   ],
+   "SPH_M10_C10.5_D12": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "구면 와셔 C형 DIN 6319 K0729.105 (d1 10.5, 마일드스틸 케이스하드닝)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303930047/?HissuCode=K0729.105",
+     "price": "1,680원(VAT 별도)",
+     "unit": "낱개(20개 단위 가격 별도)",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "C 10.5: d2 21, h 4.0, 정적 볼트 하중 26kN 확인(Elesa/Misumi 표). D형 시트(d1 12, d3 21, h 4.2 → 합 6.5mm)는 Halder 23050 시리즈 별도 형번(미스미 Halder https://kr.misumi-ec.com/vona2/detail/221006318014/ , 한 쌍 조립높이 6.5mm 일치)"
+    },
+    {
+     "shop": "나비엠알오 Halder",
+     "product_name": "구면 와셔 원추형 씨트 K09077441 (G형 d2 12, 열처리강)",
+     "url": "https://www.navimro.com/p/K09077441/",
+     "price": "6,149원",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: G형(확대 외경 30)이지 D형 12(외경 21)가 아님. D 12 시트는 별도 형번"
+    }
+   ],
+   "SPH_M12_C13_D14.2": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "구면 와셔 C형 DIN 6319 K0729 (d1 13 스테인리스)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303930047/?HissuCode=K0729.105",
+     "price": "8,820원(3개 최소, 스테인리스)",
+     "unit": "3개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "M12 C 13 은 스테인리스(최소 3개)만 확인, 강(경화) 사양은 형번 문의. d2 24, h 4.6, 38kN"
+    },
+    {
+     "shop": "한국미스미 GANTER",
+     "product_name": "스테인리스 스틸 구형 와셔 GN6319 6319-13-C",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221304553982/?HissuCode=6319-13-C",
+     "price": "2,170원",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "스테인리스(연질) 사양이라 정적 38kN 경화강 사양과 다름"
+    }
    ]
   },
   "links": {

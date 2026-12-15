@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T01:02:13",
+  "generated": "2026-12-16T01:15:11",
   "unit": "mm",
   "parts": [
     {
@@ -843,13 +843,13 @@
         1167.0,
         46.5
       ],
-      "triangles": 137642,
-      "size_bytes": 6882184,
-      "display_triangles": 24510,
+      "triangles": 137656,
+      "size_bytes": 6882884,
+      "display_triangles": 24574,
       "orig": "orig/03_rails/rail_fixed_unused.stl",
       "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
       "glb": "glb/03_rails/rail_fixed_unused.glb",
-      "glb_size": 386280
+      "glb_size": 386984
     },
     {
       "id": "03_rails/rail_fixed_used",
@@ -876,13 +876,13 @@
         1341.0,
         43.5
       ],
-      "triangles": 274150,
-      "size_bytes": 13707584,
-      "display_triangles": 46848,
+      "triangles": 274102,
+      "size_bytes": 13705184,
+      "display_triangles": 46947,
       "orig": "orig/03_rails/rail_fixed_used.stl",
       "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본",
       "glb": "glb/03_rails/rail_fixed_used.glb",
-      "glb_size": 753288
+      "glb_size": 754220
     },
     {
       "id": "02_interior/interior_carpet",
@@ -2811,6 +2811,6 @@
     "scale": 1000,
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
-  "initial_bytes": 3353212,
-  "glb_total_bytes": 4754904
+  "initial_bytes": 3354848,
+  "glb_total_bytes": 4756540
 }
