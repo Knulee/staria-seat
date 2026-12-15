@@ -114,3 +114,16 @@ table.ch-t { display:table; width:auto; font-size:12px; margin:4px 0; } table.ch
 .ing-t td.num { text-align:right; white-space:nowrap; }
 @media (max-width: 760px) { #ingDock { left:6px; right:6px; bottom:6px; } }
 [hidden] { display:none !important; }
+
+/* 체결부품 */
+#fxLabels { position:absolute; inset:0; pointer-events:none; overflow:hidden; }
+.fx-label { position:absolute; transform:translate(-50%,-100%); background:rgba(255,47,160,.92); color:#fff; font-size:11px; padding:1px 5px; border-radius:4px; white-space:nowrap; }
+#fxTip { position:absolute; z-index:8; max-width:300px; background:var(--panel); color:var(--fg); border:1px solid var(--line); border-radius:8px; padding:8px 10px; font-size:12px; line-height:1.4; box-shadow:0 3px 12px rgba(0,0,0,.35); pointer-events:none; }
+#fxTip.pin { pointer-events:auto; }
+#fxTip a { color:var(--acc); }
+.warn-t { color:#d9822b; }
+.fx-t { display:table; width:100%; font-size:11px; border-collapse:collapse; }
+.fx-t thead { display:table-header-group; } .fx-t tbody { display:table-row-group; }
+.fx-t tr { display:table-row; border:0; margin:0; padding:0; }
+.fx-t th, .fx-t td { display:table-cell; border:1px solid var(--line); padding:2px 4px; vertical-align:top; text-align:left; }
+.fx-t td.num { text-align:right; }

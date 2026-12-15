@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:29:43",
+  "generated": "2026-12-16T00:50:23",
   "unit": "mm",
   "parts": [
     {
@@ -273,10 +273,10 @@
         21.79,
         35.2
       ],
-      "triangles": 2282,
-      "size_bytes": 114184,
+      "triangles": 7244,
+      "size_bytes": 362284,
       "glb": "glb/09_fasteners/FB_M10x1.25x25.glb",
-      "glb_size": 9284
+      "glb_size": 24600
     },
     {
       "id": "09_fasteners/FB_M10x1.25x30",
@@ -303,10 +303,10 @@
         21.79,
         40.2
       ],
-      "triangles": 2282,
-      "size_bytes": 114184,
+      "triangles": 7244,
+      "size_bytes": 362284,
       "glb": "glb/09_fasteners/FB_M10x1.25x30.glb",
-      "glb_size": 9384
+      "glb_size": 24656
     },
     {
       "id": "09_fasteners/FB_M10x1.25x35",
@@ -333,10 +333,10 @@
         21.79,
         45.2
       ],
-      "triangles": 2282,
-      "size_bytes": 114184,
+      "triangles": 7244,
+      "size_bytes": 362284,
       "glb": "glb/09_fasteners/FB_M10x1.25x35.glb",
-      "glb_size": 9172
+      "glb_size": 24216
     },
     {
       "id": "09_fasteners/FB_M12x1.25x30",
@@ -363,10 +363,10 @@
         26.39,
         42.2
       ],
-      "triangles": 2282,
-      "size_bytes": 114184,
+      "triangles": 7104,
+      "size_bytes": 355284,
       "glb": "glb/09_fasteners/FB_M12x1.25x30.glb",
-      "glb_size": 9140
+      "glb_size": 24196
     },
     {
       "id": "09_fasteners/FB_M12x1.25x35",
@@ -393,10 +393,10 @@
         26.39,
         47.2
       ],
-      "triangles": 2282,
-      "size_bytes": 114184,
+      "triangles": 7104,
+      "size_bytes": 355284,
       "glb": "glb/09_fasteners/FB_M12x1.25x35.glb",
-      "glb_size": 9216
+      "glb_size": 24068
     },
     {
       "id": "09_fasteners/FW_M10",
@@ -513,10 +513,10 @@
         17.0,
         36.4
       ],
-      "triangles": 1526,
-      "size_bytes": 76384,
+      "triangles": 6454,
+      "size_bytes": 322784,
       "glb": "glb/09_fasteners/HB_M10x1.25x30.glb",
-      "glb_size": 6652
+      "glb_size": 21952
     },
     {
       "id": "09_fasteners/HB_M10x1.25x35",
@@ -543,10 +543,10 @@
         17.0,
         41.4
       ],
-      "triangles": 1526,
-      "size_bytes": 76384,
+      "triangles": 6454,
+      "size_bytes": 322784,
       "glb": "glb/09_fasteners/HB_M10x1.25x35.glb",
-      "glb_size": 6580
+      "glb_size": 21940
     },
     {
       "id": "09_fasteners/HB_M12x1.75x30",
@@ -573,10 +573,10 @@
         19.0,
         37.5
       ],
-      "triangles": 1526,
-      "size_bytes": 76384,
+      "triangles": 6272,
+      "size_bytes": 313684,
       "glb": "glb/09_fasteners/HB_M12x1.75x30.glb",
-      "glb_size": 6592
+      "glb_size": 21388
     },
     {
       "id": "09_fasteners/HB_M12x1.75x35",
@@ -603,10 +603,10 @@
         19.0,
         42.5
       ],
-      "triangles": 1526,
-      "size_bytes": 76384,
+      "triangles": 6272,
+      "size_bytes": 313684,
       "glb": "glb/09_fasteners/HB_M12x1.75x35.glb",
-      "glb_size": 6532
+      "glb_size": 21260
     },
     {
       "id": "09_fasteners/HB_M6x1.0x20",
@@ -633,10 +633,10 @@
         10.0,
         24.0
       ],
-      "triangles": 1526,
-      "size_bytes": 76384,
+      "triangles": 9262,
+      "size_bytes": 463184,
       "glb": "glb/09_fasteners/HB_M6x1.0x20.glb",
-      "glb_size": 6552
+      "glb_size": 30440
     },
     {
       "id": "09_fasteners/HN_M12x1.75",
@@ -663,10 +663,10 @@
         19.0,
         10.8
       ],
-      "triangles": 1524,
-      "size_bytes": 76284,
+      "triangles": 4170,
+      "size_bytes": 208584,
       "glb": "glb/09_fasteners/HN_M12x1.75.glb",
-      "glb_size": 7044
+      "glb_size": 15164
     },
     {
       "id": "09_fasteners/HN_M6x1.0",
@@ -693,10 +693,10 @@
         10.0,
         5.2
       ],
-      "triangles": 1524,
-      "size_bytes": 76284,
+      "triangles": 5904,
+      "size_bytes": 295284,
       "glb": "glb/09_fasteners/HN_M6x1.0.glb",
-      "glb_size": 7056
+      "glb_size": 20732
     },
     {
       "id": "09_fasteners/LW_M10",
@@ -783,10 +783,10 @@
         19.0,
         12.0
       ],
-      "triangles": 1782,
-      "size_bytes": 89184,
+      "triangles": 4416,
+      "size_bytes": 220884,
       "glb": "glb/09_fasteners/NY_M12x1.75.glb",
-      "glb_size": 7488
+      "glb_size": 15472
     },
     {
       "id": "09_fasteners/SW_M12",
@@ -2665,25 +2665,25 @@
         {
           "name": "seat_extended_trial.glb",
           "file": "05_seat_upper/hifi/seat_extended_trial.glb",
-          "size_bytes": 4351716,
+          "size_bytes": 4439920,
           "note": "레그레스트 72° 가정본(검토용)"
         },
         {
           "name": "row2_with_lower.glb",
           "file": "05_seat_upper/hifi/row2_with_lower.glb",
-          "size_bytes": 4425720,
+          "size_bytes": 5215552,
           "note": ""
         },
         {
           "name": "row3_with_lower.glb",
           "file": "05_seat_upper/hifi/row3_with_lower.glb",
-          "size_bytes": 4451156,
+          "size_bytes": 5188928,
           "note": ""
         },
         {
           "name": "row3L_with_lower.glb",
           "file": "05_seat_upper/hifi/row3L_with_lower.glb",
-          "size_bytes": 4451156,
+          "size_bytes": 5188656,
           "note": ""
         }
       ]
@@ -2811,5 +2811,5 @@
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
   "initial_bytes": 3353212,
-  "glb_total_bytes": 4565116
+  "glb_total_bytes": 4754508
 }

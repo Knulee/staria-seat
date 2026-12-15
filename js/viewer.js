@@ -8,6 +8,7 @@ import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
 import { loadManifest, CAT, fmt, banner } from './common.js';
 import { initAssembly } from './assembly.js';
 import { initIngress } from './ingress.js';
+import { initFasteners } from './fasteners.js';
 const frameHooks = [];
 const modes = [];   // 조립 순서 / 승하차: 한 번에 하나만 켜짐
 
@@ -341,5 +342,5 @@ renderer.domElement.addEventListener('pointerup', e => {
 });
 
 (function loop(now) { requestAnimationFrame(loop); frameHooks.forEach(f => f(now || performance.now())); controls.update(); renderer.render(scene, camera); })();
-initAssembly({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes, seatCtl, loadHifiBase }).then(() => initIngress({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes, seatCtl, loadHifiBase })).catch(e => console.error('assembly/ingress', e));
+initAssembly({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes, seatCtl, loadHifiBase }).then(() => initIngress({ scene, camera, controls, items, seatGroups, man, frameHooks, ensure, modes, seatCtl, loadHifiBase })).then(() => initFasteners({ scene, camera, renderer, items, man, frameHooks, ensure, modes })).catch(e => console.error('assembly/ingress', e));
 window.__viewer = { scene, camera, controls, items, seatGroups, THREE, seatCtl };
