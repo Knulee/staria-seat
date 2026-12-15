@@ -118,8 +118,7 @@ async function history() {
     try {
       const r = await fetch(`${s}/${CHAT.outTopic}/json?poll=1&since=12h`);
       const t = await r.text();
-      for (const l of t.split('
-')) { if (!l.trim()) continue; const d = parseEv(l); if (d) onOut(d); }
+      for (const l of t.split('\n')) { if (!l.trim()) continue; const d = parseEv(l); if (d) onOut(d); }
     } catch (e) { /* 이 서버 오프라인 */ }
   }));
 }
