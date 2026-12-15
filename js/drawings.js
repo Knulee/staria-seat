@@ -14,18 +14,23 @@ function renderTree(filter = '') {
   const q = filter.trim().toLowerCase();
   const t = $('dTree'); t.innerHTML = '';
   for (const s of sets.slice().reverse()) {
+    if (s.compare_only) continue;   // 직전 리비전은 비교 전용(목록에 표시하지 않음)
     const fs = s.files.filter(f => !q || (f.name + ' ' + f.part + ' ' + f.variant).toLowerCase().includes(q));
     if (!fs.length) continue;
-    const d = document.createElement('details'); d.open = s.latest || !!q;
-    d.innerHTML = `<summary><b>${esc(s.label)}</b> <span class="dim">${fs.length}개${s.latest ? ' · 최신' : ''}${s.dxf_included ? '' : ' · PDF만'}</span></summary>`;
-    const box = document.createElement('div'); box.className = 'd-files';
-    for (const f of fs) {
-      const a = document.createElement('a'); a.href = '#'; a.className = 'd-file'; a.dataset.f = f.file;
-      a.innerHTML = `<span class="d-k dk-${f.kind}">${f.kind.toUpperCase()}</span> ${esc(f.name)} <span class="dim">${(f.size_bytes / 1024).toFixed(0)} KB</span>`;
-      a.onclick = (e) => { e.preventDefault(); openFile(f); };
-      box.appendChild(a);
+    const hd = document.createElement('div'); hd.className = 'd-rev'; hd.innerHTML = `<b>${esc(s.label)}</b> <span class="dim">현재 리비전 · ${fs.length}개</span>`; t.appendChild(hd);
+    for (const c of (s.cats || [{ id: 'all', label: '도면' }])) {
+      const cf = fs.filter(f => (f.cat || 'all') === c.id); if (!cf.length) continue;
+      const d = document.createElement('details'); d.open = c.id !== 'ref' || !!q;
+      d.innerHTML = `<summary><b>${esc(c.label)}</b> <span class="dim">${cf.length}</span></summary>`;
+      const box = document.createElement('div'); box.className = 'd-files';
+      for (const f of cf) {
+        const a = document.createElement('a'); a.href = '#'; a.className = 'd-file'; a.dataset.f = f.file;
+        a.innerHTML = `<span class="d-k dk-${f.kind}">${f.kind.toUpperCase()}</span> ${esc(f.name)} <span class="dim">${(f.size_bytes / 1024).toFixed(0)} KB</span>`;
+        a.onclick = (e) => { e.preventDefault(); openFile(f); };
+        box.appendChild(a);
+      }
+      d.appendChild(box); t.appendChild(d);
     }
-    d.appendChild(box); t.appendChild(d);
   }
   if (!t.children.length) t.innerHTML = '<p class="dim">도면이 없습니다.</p>';
 }
@@ -46,7 +51,7 @@ function addPane(f, label) {
 
 let current = null, cmpFile = null;
 function candidates(f) {
-  const sameKind = allFiles.filter(x => x.rev !== f.rev && x.kind === f.kind && x.part === f.part);
+  const sameKind = allFiles.filter(x => x.rev !== f.rev && x.kind === f.kind && x.part === f.part && (x.cat === f.cat || !x.cat));
   const exact = sameKind.filter(x => x.variant === f.variant);
   const ordered = (exact.length ? exact : sameKind).slice().sort((a, b) => (a.rev < b.rev ? 1 : -1));
   const older = ordered.filter(x => revIndex(x.rev) < revIndex(f.rev));

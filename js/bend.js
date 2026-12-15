@@ -33,7 +33,9 @@ export async function initBend(ctx) {
       <ol id="bendList"></ol>
       <div id="bendInfo" style="font-size:12px"></div>
     </div></div>`;
-  $('side').prepend(sec);
+  let internal = document.getElementById('internalSec');
+  if (!internal) { internal = document.createElement('details'); internal.id = 'internalSec'; internal.innerHTML = '<summary>⚙ 내부 검증 (기본 숨김)</summary><div id="internalBody"></div>'; $('side').appendChild(internal); }
+  sec.open = false; $('internalBody').appendChild(sec);   // 절곡 순서 시뮬레이션은 내부 검증 항목으로(메뉴 맨 뒤, 접힘)
   $('bendNote').textContent = data.process + ' · ' + [data.material, data.t && data.t + 'T', data.Ri != null && 'Ri' + data.Ri].filter(Boolean).join(' ') + ' · 06 ' + data.rev + ' 단계 데이터(시제작 위치 맞춤 전용 · 강도 미달)';
   const dock = document.createElement('div'); dock.id = 'bendDock'; dock.className = 'asmdock2'; dock.hidden = true;
   dock.innerHTML = `<div class="asm-ctl"><button id="bPrev" title="이전 단계">⏮</button><button id="bPlay" title="재생/일시정지">▶</button><button id="bNext" title="다음 단계">⏭</button>
