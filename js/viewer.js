@@ -3,6 +3,8 @@ import { OrbitControls } from 'three/addons/controls/OrbitControls.js';
 import { STLLoader } from 'three/addons/loaders/STLLoader.js';
 import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
+import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
+import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
 import { loadManifest, CAT, fmt, banner } from './common.js';
 import { initAssembly } from './assembly.js';
 import { initIngress } from './ingress.js';
@@ -58,6 +60,7 @@ const man = await loadManifest();
 banner(man);
 const stlLoader = new STLLoader();
 const gltfLoader = new GLTFLoader(); gltfLoader.setMeshoptDecoder(MeshoptDecoder);
+const dracoLoader = new DRACOLoader(); dracoLoader.setDecoderPath('./vendor/three/libs/draco/gltf/'); gltfLoader.setDRACOLoader(dracoLoader);
 const T0 = performance.now();
 window.__loadStats = { firstMeshMs: null, defaultDoneMs: null, bytes: 0, parts: 0 };
 
@@ -100,7 +103,9 @@ async function fetchGeometry(p) {
   if (p.glb) {
     const buf = await fetchBuf(man.base + p.glb, p.glb_size);
     const gltf = await new Promise((res, rej) => gltfLoader.parse(buf, '', res, rej));
-    return bake(gltf.scene);
+    if (p.rich) return gltf;    // 고정밀 GLB: 재질·노드 그대로
+    const g = bake(gltf.scene);
+    return p.category === 'seat' ? toCreasedNormals(g, Math.PI / 5) : g;   // 시트는 곡면이라 30° 이하 모서리만 부드럽게
   }
   const buf = await fetchBuf(man.base + p.file, p.size_bytes);
   return stlLoader.parse(buf);
@@ -111,17 +116,21 @@ const sizeOf = (p) => p.glb_size || p.size_bytes || 0;
 for (const p of man.parts) {
   const cat = CAT[p.category] ? p.category : 'other';
   const mat = new THREE.MeshStandardMaterial({
-    color: CAT[cat].color, metalness: 0.1, roughness: 0.75, side: THREE.DoubleSide, flatShading: true,
+    color: CAT[cat].color, metalness: cat === 'seat' ? 0.05 : 0.1, roughness: CAT[cat].rough ?? 0.75, side: THREE.DoubleSide, flatShading: cat !== 'seat' && !p.rich,
     transparent: true, opacity: CAT[cat].opacity ?? 1, clippingPlanes: [], depthWrite: (CAT[cat].opacity ?? 1) >= 1,
   });
-  const mesh = new THREE.Mesh(new THREE.BufferGeometry(), mat);
+  const mesh = p.rich ? new THREE.Group() : new THREE.Mesh(new THREE.BufferGeometry(), mat);
+  if (p.rich) mesh.material = mat;   // UI 코드 호환용(투명도 슬라이더는 고정밀 GLB 에는 적용 안 됨)
   mesh.visible = false;
   groupFor(p).add(mesh);
   const it = { part: p, mesh, cat, loaded: false, want: !p.hidden, promise: null };
   it.load = () => it.promise ||= (async () => {
     prog.need += sizeOf(p); prog.active++; showProg();
     try {
-      it.mesh.geometry = await fetchGeometry(p); it.loaded = true;
+      const res = await fetchGeometry(p);
+      if (p.rich) { it.mesh.add(res.scene); it.gltf = res; it.nodes = {}; res.scene.traverse(o => { if (o.name) it.nodes[o.name] = o; }); buildNodeUI(it); }
+      else it.mesh.geometry = res;
+      it.loaded = true;
       window.__loadStats.parts++;
       if (window.__loadStats.firstMeshMs == null) window.__loadStats.firstMeshMs = Math.round(performance.now() - T0);
       if (it.want) it.mesh.visible = true;
@@ -130,6 +139,19 @@ for (const p of man.parts) {
   })();
   items.push(it);
   if (!p.hidden) bounds.union(new THREE.Box3(new THREE.Vector3(...p.bbox_min), new THREE.Vector3(...p.bbox_max)));
+}
+// 고정밀 GLB 노드 피벗 조작 UI (이름에 pivot/tilt/head/swivel/recline/arm/rotate 가 들어간 노드)
+function buildNodeUI(it) {
+  const names = Object.keys(it.nodes).filter(n => /pivot|tilt|head|swivel|recline|arm|rotate|seat_back|back/i.test(n));
+  if (!names.length) return;
+  const box = document.createElement('div'); box.className = 'node-ui';
+  box.innerHTML = `<b>${it.part.name} 노드 조작</b>` + names.map((n, i) => `<div class="row"><span class="n" title="${n}">${n}</span><select data-i="${i}"><option>X</option><option>Y</option><option selected>Z</option></select><input type="range" min="-180" max="180" value="0" data-i="${i}"><span class="dim" data-v="${i}">0°</span></div>`).join('');
+  box.querySelectorAll('input[type=range]').forEach(r => {
+    const node = it.nodes[names[+r.dataset.i]], base = node.rotation.clone(), sel = box.querySelector(`select[data-i="${r.dataset.i}"]`);
+    r.oninput = () => { node.rotation.copy(base); node.rotation[sel.value.toLowerCase()] += r.value * Math.PI / 180; box.querySelector(`[data-v="${r.dataset.i}"]`).textContent = r.value + '°'; };
+    sel.onchange = r.oninput;
+  });
+  $('parts').prepend(box);
 }
 function setShow(it, v) {
   it.want = v;

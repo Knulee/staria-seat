@@ -18,9 +18,9 @@ export async function initIngress(ctx) {
     <p class="dim" id="ingNote"></p>
     <div id="ingOpts" hidden>
       <div class="row"><span class="dim" style="width:48px">체형</span><select id="ingSize"></select></div>
-      <div class="row"><span class="dim" style="width:48px">보기</span><select id="ingKind"><option value="path">승차 동작 (재생)</option><option value="static">정지 착석 (마네킹 STL)</option></select></div>
-      <div class="row" id="ingPathRow"><span class="dim" style="width:48px">경로</span><select id="ingPath"><option value="forward">${PATH_KO.forward}</option><option value="door">${PATH_KO.door}</option></select></div>
-      <div class="row" id="ingTiltRow" hidden><span class="dim" style="width:48px">틸트</span><select id="ingTilt"><option value="0">0° (직립)</option><option value="20">20°</option><option value="40">40° (최대 기댐)</option></select></div>
+      <div class="row"><span class="dim" style="width:48px">보기</span><select id="ingKind"><option value="static" selected>정지 착석 (마네킹 STL)</option><option value="path">승차 동작 (재생)</option></select></div>
+      <div class="row" id="ingPathRow" hidden><span class="dim" style="width:48px">경로</span><select id="ingPath"><option value="forward">${PATH_KO.forward}</option><option value="door">${PATH_KO.door}</option></select></div>
+      <div class="row" id="ingTiltRow"><span class="dim" style="width:48px">틸트</span><select id="ingTilt"><option value="0">0° (직립)</option><option value="20">20°</option><option value="40">40° (최대 기댐)</option></select></div>
       <label><input type="checkbox" id="ingManual"> 시트 회전 직접 조절</label>
       <div class="row"><input type="range" id="ingYaw" min="-180" max="180" step="1" value="0"><span id="ingYawV" class="dim">0°</span></div>
       <div class="row"><span class="dim" style="width:48px">슬라이드</span><input type="range" id="ingSlide" min="-100" max="100" step="5" value="0"><span id="ingSlideV" class="dim">0</span></div>
@@ -78,8 +78,8 @@ export async function initIngress(ctx) {
     saved.groups = [...seatGroups.values()].map(g => [g, g.position.x]); seatGroups.forEach(g => { g.position.x = 0; });
     on = true; root.visible = true; dock.hidden = false; $('ingOpts').hidden = false;
     $('ingMode').textContent = '■ 착석·승하차 모드 끄기'; $('ingMode').classList.add('on');
-    tPos = 0; kinds(); render(true);
-    camera.position.set(900, -2300, 1500); controls.target.set(1750, -450, 600); controls.update();
+    tPos = 0; kinds(); await ensure([staticId()]); render(true);
+    camera.position.set(900, -2000, 1300); controls.target.set(1850, -450, 600); controls.update();
   }
   function leave() {
     playing = false; $('ingPlay').textContent = '▶'; on = false; root.visible = false; dock.hidden = true; $('ingOpts').hidden = true;

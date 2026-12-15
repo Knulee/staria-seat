@@ -22,7 +22,7 @@ export const CAT = {
   fixed_used: { name: '고정 브라켓 (사용)', color: 0xc8503c },
   fixed_unused: { name: '고정 브라켓 (미사용)', color: 0x8a8f94, opacity: 0.35 },
   sweep: { name: '2열 회전 범위 (Rev C1, 단순화·반투명)', color: 0xb05fd0, opacity: 0.25 },
-  seat: { name: '시트', color: 0x3f7fd0 },
+  seat: { name: '시트 (검정 가죽)', color: 0x2a2a2f, rough: 0.45 },
   bracket: { name: '시트 하부·브라켓 (Rev C · 검토용)', color: 0x4fb286 },
   fastener: { name: 'KS 체결부품 (09, 조립 순서용)', color: 0xb8bcc2 },
   wire: { name: '배선 경로 (Rev E)', color: 0xff2fa0 },
