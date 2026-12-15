@@ -24,6 +24,7 @@ export const CAT = {
   sweep: { name: '2열 회전 범위 (Rev C1, 단순화·반투명)', color: 0xb05fd0, opacity: 0.25 },
   seat: { name: '시트', color: 0x3f7fd0 },
   bracket: { name: '시트 하부·브라켓 (Rev C · 검토용)', color: 0x4fb286 },
+  fastener: { name: 'KS 체결부품 (09, 조립 순서용)', color: 0xb8bcc2 },
   other: { name: '기타', color: 0x8bbf6a },
 };
 export const fmt = (v) => Number(v).toLocaleString('ko-KR', { maximumFractionDigits: 1 });

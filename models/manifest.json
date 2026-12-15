@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T23:03:54",
+  "generated": "2026-12-15T23:10:20",
   "unit": "mm",
   "parts": [
     {
@@ -955,6 +955,398 @@
       "size_bytes": 312284
     },
     {
+      "id": "09_fasteners/FB_M10x1.25x25",
+      "name": "FB_M10x1.25x25",
+      "file": "09_fasteners/FB_M10x1.25x25.stl",
+      "step": "09_fasteners/FB_M10x1.25x25.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09) · 차량 쪽 나사 규격 가정 — 실물 확인 필요",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.9,
+        -10.9,
+        -25.0
+      ],
+      "bbox_max": [
+        10.9,
+        10.9,
+        10.2
+      ],
+      "size": [
+        21.8,
+        21.79,
+        35.2
+      ],
+      "triangles": 2282,
+      "size_bytes": 114184
+    },
+    {
+      "id": "09_fasteners/FB_M10x1.25x30",
+      "name": "FB_M10x1.25x30",
+      "file": "09_fasteners/FB_M10x1.25x30.stl",
+      "step": "09_fasteners/FB_M10x1.25x30.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09) · 차량 쪽 나사 규격 가정 — 실물 확인 필요",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.9,
+        -10.9,
+        -30.0
+      ],
+      "bbox_max": [
+        10.9,
+        10.9,
+        10.2
+      ],
+      "size": [
+        21.8,
+        21.79,
+        40.2
+      ],
+      "triangles": 2282,
+      "size_bytes": 114184
+    },
+    {
+      "id": "09_fasteners/FB_M12x1.25x30",
+      "name": "FB_M12x1.25x30",
+      "file": "09_fasteners/FB_M12x1.25x30.stl",
+      "step": "09_fasteners/FB_M12x1.25x30.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09) · 차량 쪽 나사 규격 가정 — 실물 확인 필요",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -13.2,
+        -13.2,
+        -30.0
+      ],
+      "bbox_max": [
+        13.2,
+        13.2,
+        12.2
+      ],
+      "size": [
+        26.4,
+        26.39,
+        42.2
+      ],
+      "triangles": 2282,
+      "size_bytes": 114184
+    },
+    {
+      "id": "09_fasteners/FB_M12x1.25x35",
+      "name": "FB_M12x1.25x35",
+      "file": "09_fasteners/FB_M12x1.25x35.stl",
+      "step": "09_fasteners/FB_M12x1.25x35.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09) · 차량 쪽 나사 규격 가정 — 실물 확인 필요",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -13.2,
+        -13.2,
+        -35.0
+      ],
+      "bbox_max": [
+        13.2,
+        13.2,
+        12.2
+      ],
+      "size": [
+        26.4,
+        26.39,
+        47.2
+      ],
+      "triangles": 2282,
+      "size_bytes": 114184
+    },
+    {
+      "id": "09_fasteners/FW_M10",
+      "name": "FW_M10",
+      "file": "09_fasteners/FW_M10.stl",
+      "step": "09_fasteners/FW_M10.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.0,
+        -10.0,
+        0.0
+      ],
+      "bbox_max": [
+        10.0,
+        10.0,
+        2.0
+      ],
+      "size": [
+        20.0,
+        19.99,
+        2.0
+      ],
+      "triangles": 1008,
+      "size_bytes": 50484
+    },
+    {
+      "id": "09_fasteners/FW_M12",
+      "name": "FW_M12",
+      "file": "09_fasteners/FW_M12.stl",
+      "step": "09_fasteners/FW_M12.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -12.0,
+        -12.0,
+        0.0
+      ],
+      "bbox_max": [
+        12.0,
+        12.0,
+        2.5
+      ],
+      "size": [
+        24.0,
+        23.99,
+        2.5
+      ],
+      "triangles": 1008,
+      "size_bytes": 50484
+    },
+    {
+      "id": "09_fasteners/FW_M6",
+      "name": "FW_M6",
+      "file": "09_fasteners/FW_M6.stl",
+      "step": "09_fasteners/FW_M6.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -6.0,
+        -6.0,
+        0.0
+      ],
+      "bbox_max": [
+        6.0,
+        6.0,
+        1.6
+      ],
+      "size": [
+        12.0,
+        12.0,
+        1.6
+      ],
+      "triangles": 1008,
+      "size_bytes": 50484
+    },
+    {
+      "id": "09_fasteners/HB_M12x1.75x30",
+      "name": "HB_M12x1.75x30",
+      "file": "09_fasteners/HB_M12x1.75x30.stl",
+      "step": "09_fasteners/HB_M12x1.75x30.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.97,
+        -9.5,
+        -30.0
+      ],
+      "bbox_max": [
+        10.97,
+        9.5,
+        7.5
+      ],
+      "size": [
+        21.94,
+        19.0,
+        37.5
+      ],
+      "triangles": 1526,
+      "size_bytes": 76384
+    },
+    {
+      "id": "09_fasteners/HB_M12x1.75x35",
+      "name": "HB_M12x1.75x35",
+      "file": "09_fasteners/HB_M12x1.75x35.stl",
+      "step": "09_fasteners/HB_M12x1.75x35.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.97,
+        -9.5,
+        -35.0
+      ],
+      "bbox_max": [
+        10.97,
+        9.5,
+        7.5
+      ],
+      "size": [
+        21.94,
+        19.0,
+        42.5
+      ],
+      "triangles": 1526,
+      "size_bytes": 76384
+    },
+    {
+      "id": "09_fasteners/HB_M6x1.0x20",
+      "name": "HB_M6x1.0x20",
+      "file": "09_fasteners/HB_M6x1.0x20.stl",
+      "step": "09_fasteners/HB_M6x1.0x20.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -5.77,
+        -5.0,
+        -20.0
+      ],
+      "bbox_max": [
+        5.77,
+        5.0,
+        4.0
+      ],
+      "size": [
+        11.55,
+        10.0,
+        24.0
+      ],
+      "triangles": 1526,
+      "size_bytes": 76384
+    },
+    {
+      "id": "09_fasteners/HN_M12x1.75",
+      "name": "HN_M12x1.75",
+      "file": "09_fasteners/HN_M12x1.75.stl",
+      "step": "09_fasteners/HN_M12x1.75.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.97,
+        -9.5,
+        0.0
+      ],
+      "bbox_max": [
+        10.97,
+        9.5,
+        10.8
+      ],
+      "size": [
+        21.94,
+        19.0,
+        10.8
+      ],
+      "triangles": 1524,
+      "size_bytes": 76284
+    },
+    {
+      "id": "09_fasteners/HN_M6x1.0",
+      "name": "HN_M6x1.0",
+      "file": "09_fasteners/HN_M6x1.0.stl",
+      "step": "09_fasteners/HN_M6x1.0.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -5.77,
+        -5.0,
+        0.0
+      ],
+      "bbox_max": [
+        5.77,
+        5.0,
+        5.2
+      ],
+      "size": [
+        11.55,
+        10.0,
+        5.2
+      ],
+      "triangles": 1524,
+      "size_bytes": 76284
+    },
+    {
+      "id": "09_fasteners/NY_M12x1.75",
+      "name": "NY_M12x1.75",
+      "file": "09_fasteners/NY_M12x1.75.stl",
+      "step": "09_fasteners/NY_M12x1.75.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.97,
+        -9.5,
+        0.0
+      ],
+      "bbox_max": [
+        10.97,
+        9.5,
+        12.0
+      ],
+      "size": [
+        21.94,
+        19.0,
+        12.0
+      ],
+      "triangles": 1782,
+      "size_bytes": 89184
+    },
+    {
+      "id": "09_fasteners/SW_M12",
+      "name": "SW_M12",
+      "file": "09_fasteners/SW_M12.stl",
+      "step": "09_fasteners/SW_M12.step",
+      "category": "fastener",
+      "hidden": true,
+      "note": "KS 체결부품 (09)",
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -10.55,
+        -10.55,
+        0.0
+      ],
+      "bbox_max": [
+        10.54,
+        10.55,
+        3.0
+      ],
+      "size": [
+        21.09,
+        21.09,
+        3.0
+      ],
+      "triangles": 992,
+      "size_bytes": 49684
+    },
+    {
       "id": "03_rails/rail_fixed_unused",
       "name": "rail_fixed_unused",
       "file": "03_rails/rail_fixed_unused.stl",
@@ -1056,18 +1448,18 @@
       "seat": null,
       "bbox_min": [
         1302.0,
-        698.0,
-        1119.0
+        735.0,
+        1180.0
       ],
       "bbox_max": [
         2296.0,
-        790.0,
-        1209.0
+        820.0,
+        1215.0
       ],
       "size": [
         994.0,
-        92.0,
-        90.0
+        85.0,
+        35.0
       ],
       "triangles": 524,
       "size_bytes": 26284
@@ -1084,21 +1476,52 @@
       "seat": null,
       "bbox_min": [
         1302.0,
-        -790.0,
-        1119.0
+        -820.0,
+        1180.0
       ],
       "bbox_max": [
         2296.0,
-        -698.0,
-        1209.0
+        -735.0,
+        1215.0
       ],
       "size": [
         994.0,
-        92.0,
-        90.0
+        85.0,
+        35.0
       ],
       "triangles": 524,
       "size_bytes": 26284
+    },
+    {
+      "id": "02_interior/interior_fixtures",
+      "name": "interior_fixtures",
+      "file": "02_interior/interior_fixtures.stl",
+      "step": "02_interior/interior_fixtures.step",
+      "category": "interior",
+      "hidden": false,
+      "note": null,
+      "variant": null,
+      "seat": null,
+      "bbox_min": [
+        -73.5,
+        -842.0,
+        46.0
+      ],
+      "bbox_max": [
+        3060.0,
+        842.0,
+        1376.0
+      ],
+      "size": [
+        3133.5,
+        1684.0,
+        1330.0
+      ],
+      "triangles": 277380,
+      "size_bytes": 13869084,
+      "display_triangles": 46112,
+      "orig": "orig/02_interior/interior_fixtures.stl",
+      "display_note": "표시용 단순화본 (셀 1.5mm), 다운로드는 원본"
     },
     {
       "id": "02_interior/interior_front_backrest_L",
@@ -1307,22 +1730,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -172.31,
-        -790.0,
-        1209.0
+        -173.0,
+        -820.0,
+        1215.0
       ],
       "bbox_max": [
-        2608.66,
-        790.0,
-        1371.95
+        2610.0,
+        820.0,
+        1403.0
       ],
       "size": [
-        2780.97,
-        1580.0,
-        162.95
+        2783.0,
+        1640.0,
+        188.0
       ],
-      "triangles": 3988,
-      "size_bytes": 199484
+      "triangles": 7464,
+      "size_bytes": 373284
     },
     {
       "id": "02_interior/interior_inspection",
@@ -1364,21 +1787,21 @@
       "seat": null,
       "bbox_min": [
         2296.0,
-        686.0,
+        735.0,
         0.0
       ],
       "bbox_max": [
-        2440.0,
-        861.0,
-        1209.0
+        2450.0,
+        924.0,
+        1215.0
       ],
       "size": [
-        144.0,
-        175.0,
-        1209.0
+        154.0,
+        189.0,
+        1215.0
       ],
-      "triangles": 788,
-      "size_bytes": 39484
+      "triangles": 1580,
+      "size_bytes": 79084
     },
     {
       "id": "02_interior/interior_pillar_B_R",
@@ -1392,21 +1815,21 @@
       "seat": null,
       "bbox_min": [
         2296.0,
-        -861.0,
+        -924.0,
         0.0
       ],
       "bbox_max": [
-        2440.0,
-        -686.0,
-        1209.0
+        2450.0,
+        -735.0,
+        1215.0
       ],
       "size": [
-        144.0,
-        175.0,
-        1209.0
+        154.0,
+        189.0,
+        1215.0
       ],
-      "triangles": 788,
-      "size_bytes": 39484
+      "triangles": 1580,
+      "size_bytes": 79084
     },
     {
       "id": "02_interior/interior_pillar_C_L",
@@ -1419,22 +1842,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1135.0,
-        655.0,
+        871.0,
+        734.0,
         0.0
       ],
       "bbox_max": [
         1302.0,
-        830.0,
-        1209.0
+        875.0,
+        1215.0
       ],
       "size": [
-        167.0,
-        175.0,
-        1209.0
+        431.0,
+        141.0,
+        1215.0
       ],
-      "triangles": 788,
-      "size_bytes": 39484
+      "triangles": 19096,
+      "size_bytes": 954884
     },
     {
       "id": "02_interior/interior_pillar_C_R",
@@ -1447,22 +1870,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        1135.0,
-        -830.0,
+        871.0,
+        -875.0,
         0.0
       ],
       "bbox_max": [
         1302.0,
-        -655.0,
-        1209.0
+        -734.0,
+        1215.0
       ],
       "size": [
-        167.0,
-        175.0,
-        1209.0
+        431.0,
+        141.0,
+        1215.0
       ],
-      "triangles": 788,
-      "size_bytes": 39484
+      "triangles": 19096,
+      "size_bytes": 954884
     },
     {
       "id": "02_interior/interior_pillar_D_L",
@@ -1475,22 +1898,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -108.0,
-        560.0,
+        -153.0,
+        633.0,
         0.0
       ],
       "bbox_max": [
-        36.0,
-        735.0,
-        1209.0
+        50.0,
+        817.0,
+        1215.0
       ],
       "size": [
-        144.0,
-        175.0,
-        1209.0
+        203.0,
+        184.0,
+        1215.0
       ],
-      "triangles": 788,
-      "size_bytes": 39484
+      "triangles": 2568,
+      "size_bytes": 128484
     },
     {
       "id": "02_interior/interior_pillar_D_R",
@@ -1503,22 +1926,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -108.0,
-        -735.0,
+        -153.0,
+        -817.0,
         0.0
       ],
       "bbox_max": [
-        36.0,
-        -560.0,
-        1209.0
+        50.0,
+        -633.0,
+        1215.0
       ],
       "size": [
-        144.0,
-        175.0,
-        1209.0
+        203.0,
+        184.0,
+        1215.0
       ],
-      "triangles": 788,
-      "size_bytes": 39484
+      "triangles": 2568,
+      "size_bytes": 128484
     },
     {
       "id": "02_interior/interior_quarter_trim_L",
@@ -1537,16 +1960,16 @@
       ],
       "bbox_max": [
         1135.0,
-        852.0,
-        612.0
+        858.0,
+        756.0
       ],
       "size": [
         1084.0,
-        129.0,
-        612.0
+        135.0,
+        756.0
       ],
-      "triangles": 9524,
-      "size_bytes": 476284
+      "triangles": 6204,
+      "size_bytes": 310284
     },
     {
       "id": "02_interior/interior_quarter_trim_R",
@@ -1560,21 +1983,21 @@
       "seat": null,
       "bbox_min": [
         51.0,
-        -852.0,
+        -858.0,
         0.0
       ],
       "bbox_max": [
         1135.0,
         -723.0,
-        612.0
+        756.0
       ],
       "size": [
         1084.0,
-        129.0,
-        612.0
+        135.0,
+        756.0
       ],
-      "triangles": 9524,
-      "size_bytes": 476284
+      "triangles": 6204,
+      "size_bytes": 310284
     },
     {
       "id": "02_interior/interior_tail_scuff",
@@ -1659,398 +2082,6 @@
       ],
       "triangles": 21556,
       "size_bytes": 1077884
-    },
-    {
-      "id": "09_fasteners/FB_M10x1.25x25",
-      "name": "FB_M10x1.25x25",
-      "file": "09_fasteners/FB_M10x1.25x25.stl",
-      "step": "09_fasteners/FB_M10x1.25x25.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.9,
-        -10.9,
-        -25.0
-      ],
-      "bbox_max": [
-        10.9,
-        10.9,
-        10.2
-      ],
-      "size": [
-        21.8,
-        21.79,
-        35.2
-      ],
-      "triangles": 2282,
-      "size_bytes": 114184
-    },
-    {
-      "id": "09_fasteners/FB_M10x1.25x30",
-      "name": "FB_M10x1.25x30",
-      "file": "09_fasteners/FB_M10x1.25x30.stl",
-      "step": "09_fasteners/FB_M10x1.25x30.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.9,
-        -10.9,
-        -30.0
-      ],
-      "bbox_max": [
-        10.9,
-        10.9,
-        10.2
-      ],
-      "size": [
-        21.8,
-        21.79,
-        40.2
-      ],
-      "triangles": 2282,
-      "size_bytes": 114184
-    },
-    {
-      "id": "09_fasteners/FB_M12x1.25x30",
-      "name": "FB_M12x1.25x30",
-      "file": "09_fasteners/FB_M12x1.25x30.stl",
-      "step": "09_fasteners/FB_M12x1.25x30.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -13.2,
-        -13.2,
-        -30.0
-      ],
-      "bbox_max": [
-        13.2,
-        13.2,
-        12.2
-      ],
-      "size": [
-        26.4,
-        26.39,
-        42.2
-      ],
-      "triangles": 2282,
-      "size_bytes": 114184
-    },
-    {
-      "id": "09_fasteners/FB_M12x1.25x35",
-      "name": "FB_M12x1.25x35",
-      "file": "09_fasteners/FB_M12x1.25x35.stl",
-      "step": "09_fasteners/FB_M12x1.25x35.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -13.2,
-        -13.2,
-        -35.0
-      ],
-      "bbox_max": [
-        13.2,
-        13.2,
-        12.2
-      ],
-      "size": [
-        26.4,
-        26.39,
-        47.2
-      ],
-      "triangles": 2282,
-      "size_bytes": 114184
-    },
-    {
-      "id": "09_fasteners/FW_M10",
-      "name": "FW_M10",
-      "file": "09_fasteners/FW_M10.stl",
-      "step": "09_fasteners/FW_M10.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.0,
-        -10.0,
-        0.0
-      ],
-      "bbox_max": [
-        10.0,
-        10.0,
-        2.0
-      ],
-      "size": [
-        20.0,
-        19.99,
-        2.0
-      ],
-      "triangles": 1008,
-      "size_bytes": 50484
-    },
-    {
-      "id": "09_fasteners/FW_M12",
-      "name": "FW_M12",
-      "file": "09_fasteners/FW_M12.stl",
-      "step": "09_fasteners/FW_M12.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -12.0,
-        -12.0,
-        0.0
-      ],
-      "bbox_max": [
-        12.0,
-        12.0,
-        2.5
-      ],
-      "size": [
-        24.0,
-        23.99,
-        2.5
-      ],
-      "triangles": 1008,
-      "size_bytes": 50484
-    },
-    {
-      "id": "09_fasteners/FW_M6",
-      "name": "FW_M6",
-      "file": "09_fasteners/FW_M6.stl",
-      "step": "09_fasteners/FW_M6.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -6.0,
-        -6.0,
-        0.0
-      ],
-      "bbox_max": [
-        6.0,
-        6.0,
-        1.6
-      ],
-      "size": [
-        12.0,
-        12.0,
-        1.6
-      ],
-      "triangles": 1008,
-      "size_bytes": 50484
-    },
-    {
-      "id": "09_fasteners/HB_M12x1.75x30",
-      "name": "HB_M12x1.75x30",
-      "file": "09_fasteners/HB_M12x1.75x30.stl",
-      "step": "09_fasteners/HB_M12x1.75x30.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.97,
-        -9.5,
-        -30.0
-      ],
-      "bbox_max": [
-        10.97,
-        9.5,
-        7.5
-      ],
-      "size": [
-        21.94,
-        19.0,
-        37.5
-      ],
-      "triangles": 1526,
-      "size_bytes": 76384
-    },
-    {
-      "id": "09_fasteners/HB_M12x1.75x35",
-      "name": "HB_M12x1.75x35",
-      "file": "09_fasteners/HB_M12x1.75x35.stl",
-      "step": "09_fasteners/HB_M12x1.75x35.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.97,
-        -9.5,
-        -35.0
-      ],
-      "bbox_max": [
-        10.97,
-        9.5,
-        7.5
-      ],
-      "size": [
-        21.94,
-        19.0,
-        42.5
-      ],
-      "triangles": 1526,
-      "size_bytes": 76384
-    },
-    {
-      "id": "09_fasteners/HB_M6x1.0x20",
-      "name": "HB_M6x1.0x20",
-      "file": "09_fasteners/HB_M6x1.0x20.stl",
-      "step": "09_fasteners/HB_M6x1.0x20.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -5.77,
-        -5.0,
-        -20.0
-      ],
-      "bbox_max": [
-        5.77,
-        5.0,
-        4.0
-      ],
-      "size": [
-        11.55,
-        10.0,
-        24.0
-      ],
-      "triangles": 1526,
-      "size_bytes": 76384
-    },
-    {
-      "id": "09_fasteners/HN_M12x1.75",
-      "name": "HN_M12x1.75",
-      "file": "09_fasteners/HN_M12x1.75.stl",
-      "step": "09_fasteners/HN_M12x1.75.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.97,
-        -9.5,
-        0.0
-      ],
-      "bbox_max": [
-        10.97,
-        9.5,
-        10.8
-      ],
-      "size": [
-        21.94,
-        19.0,
-        10.8
-      ],
-      "triangles": 1524,
-      "size_bytes": 76284
-    },
-    {
-      "id": "09_fasteners/HN_M6x1.0",
-      "name": "HN_M6x1.0",
-      "file": "09_fasteners/HN_M6x1.0.stl",
-      "step": "09_fasteners/HN_M6x1.0.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -5.77,
-        -5.0,
-        0.0
-      ],
-      "bbox_max": [
-        5.77,
-        5.0,
-        5.2
-      ],
-      "size": [
-        11.55,
-        10.0,
-        5.2
-      ],
-      "triangles": 1524,
-      "size_bytes": 76284
-    },
-    {
-      "id": "09_fasteners/NY_M12x1.75",
-      "name": "NY_M12x1.75",
-      "file": "09_fasteners/NY_M12x1.75.stl",
-      "step": "09_fasteners/NY_M12x1.75.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.97,
-        -9.5,
-        0.0
-      ],
-      "bbox_max": [
-        10.97,
-        9.5,
-        12.0
-      ],
-      "size": [
-        21.94,
-        19.0,
-        12.0
-      ],
-      "triangles": 1782,
-      "size_bytes": 89184
-    },
-    {
-      "id": "09_fasteners/SW_M12",
-      "name": "SW_M12",
-      "file": "09_fasteners/SW_M12.stl",
-      "step": "09_fasteners/SW_M12.step",
-      "category": "other",
-      "hidden": false,
-      "note": null,
-      "variant": null,
-      "seat": null,
-      "bbox_min": [
-        -10.55,
-        -10.55,
-        0.0
-      ],
-      "bbox_max": [
-        10.54,
-        10.55,
-        3.0
-      ],
-      "size": [
-        21.09,
-        21.09,
-        3.0
-      ],
-      "triangles": 992,
-      "size_bytes": 49684
     },
     {
       "id": "03_rails/harness_exit",
@@ -2315,22 +2346,22 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -569.08,
+        -585.48,
         -310.0,
         80.0
       ],
       "bbox_max": [
         285.0,
         310.0,
-        900.91
+        940.95
       ],
       "size": [
-        854.08,
+        870.48,
         620.0,
-        820.91
+        860.95
       ],
-      "triangles": 81826,
-      "size_bytes": 4091384
+      "triangles": 30034,
+      "size_bytes": 1501784
     },
     {
       "id": "05_seat_upper/seat_upper_upright",
@@ -2357,8 +2388,8 @@
         620.0,
         845.0
       ],
-      "triangles": 83080,
-      "size_bytes": 4154084
+      "triangles": 29116,
+      "size_bytes": 1455884
     },
     {
       "id": "sweep/RevD/T3/L_front",

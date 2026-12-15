@@ -42,10 +42,33 @@ export async function initAssembly(ctx) {
   const hexR = (af) => af / Math.sqrt(3);
   const bolts = [];
   let order = 0;
+  const geo = (id) => { const it = id && byId.get(id); return it ? it.mesh.geometry : null; };
+  const zext = (g) => { g.computeBoundingBox(); return g.boundingBox; };
+  const mk = (g, mat) => new THREE.Mesh(g, mat);
   seq.steps.forEach((s, si) => {
     let k = 0;
     for (const bs of s.bolts) {
-      const f = seq.fasteners[bs.fastener].model;
+      const F = seq.fasteners[bs.fastener];
+      if (seq.real_fasteners && F.bolt && geo(F.bolt)) {
+        for (const at of bs.at) {
+          const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
+          const gw = geo(F.washer), gn = geo(F.nut);
+          const wt = gw ? zext(gw).max.z : 0, nh = gn ? zext(gn).max.z : 0;
+          const washer = gw ? mk(gw, mWash()) : null;
+          const bolt = new THREE.Group(); bolt.add(mk(geo(F.bolt), mBolt())); bolt.userData.baseZ = wt;
+          const zb = (bs.stack_bottom_z ?? 0) - at[2];
+          const washer2 = gw && gn ? mk(gw, mWash()) : null;
+          const nut = gn ? mk(gn, mNut()) : null;
+          if (washer2) { washer2.userData.baseZ = zb - wt; }
+          if (nut) { nut.userData.baseZ = zb - wt - nh; }
+          bolt.position.z = wt;
+          [washer, bolt, washer2, nut].forEach(o => { if (o) g.add(o); });
+          boltRoot.add(g);
+          bolts.push({ g, washer, bolt, washer2, nut, si, k: k++, wt, real: true, zb, spec: bs, F });
+        }
+        continue;
+      }
+      const f = F.model;
       const L = bs.length || f.length;
       for (const at of bs.at) {
         const g = new THREE.Group(); g.position.set(at[0], at[1], at[2]);
@@ -183,7 +206,8 @@ export async function initAssembly(ctx) {
         it.mesh.matrix.copy(partMatrix(spec, e, centerOf(spec.id), th, side ? seq.rotation.pivots[side] : null));
         const ghost = !shown && o.ghost;
         it.mesh.visible = shown || ghost;
-        setMat(it, ghost ? 0.12 : 1, shown && si === cur && lastStepActive && !o.exp);
+        const xr = s.xray && !o.exp && u >= s.partDur && t < s.e;
+        setMat(it, ghost ? 0.12 : xr ? 0.3 : 1, shown && si === cur && lastStepActive && !o.exp);
         if (ghost) it.mesh.matrix.copy(partMatrix({ ...spec, explode: [0, 0, 0] }, 1, centerOf(spec.id), 0, null));
       }
     });
@@ -208,6 +232,16 @@ export async function initAssembly(ctx) {
       b.g.visible = seen || (o.ghost && false);
       b.g.scale.setScalar(big);
       if (!b.g.visible) continue;
+      if (b.real) {
+        const wq = easeOut(clamp(q / 0.25)), be = easeOut(clamp((q - 0.2) / 0.8)), nq = easeOut(clamp((q - 0.55) / 0.45));
+        if (b.washer) { b.washer.position.z = 90 * (1 - wq); b.washer.visible = o.exp || q > 0.02 || b.si < cur; }
+        b.bolt.position.z = b.wt + 110 * (1 - be); b.bolt.rotation.z = -(1 - be) * Math.PI * 8; b.bolt.visible = o.exp || q > 0.15 || b.si < cur;
+        if (b.washer2) { b.washer2.position.z = b.washer2.userData.baseZ - 90 * (1 - nq); b.washer2.visible = o.exp || q > 0.5 || b.si < cur; }
+        if (b.nut) { b.nut.position.z = b.nut.userData.baseZ - 90 * (1 - nq); b.nut.rotation.z = (1 - nq) * Math.PI * 6; b.nut.visible = o.exp || q > 0.5 || b.si < cur; }
+        const hotR = b.si === cur && lastStepActive && !o.exp;
+        b.bolt.children[0].material.emissive.setHex(hotR ? 0xff7a00 : 0x000000);
+        continue;
+      }
       const wq = easeOut(clamp(q / 0.3)), bq = clamp((q - 0.2) / 0.8), be = easeOut(bq), nq = easeOut(clamp((q - 0.55) / 0.45));
       if (b.washer) b.washer.position.z = 90 * (1 - wq);
       b.bolt.position.z = 110 * (1 - be) + (b.washer ? 0 : 0);
@@ -224,7 +258,13 @@ export async function initAssembly(ctx) {
     // UI 갱신
     $('asmTitle').textContent = S.title; $('asmDesc').textContent = S.desc;
     const specs = [...new Set(S.bolts.map(b => b.fastener))].map(k => {
-      const f = seq.fasteners[k], bl = S.bolts.filter(b => b.fastener === k), n = bl.reduce((a, b) => a + b.at.length, 0);
+      const f = seq.fasteners[k];
+      if (f.items) {
+        const n = S.bolts.filter(b => b.fastener === k).reduce((a, b) => a + b.at.length, 0);
+        const its = f.items.map(i => `${i.desc} [${i.standard}${i.grade ? ' · ' + i.grade : ''}]${i.qty_per > 1 ? ' ×' + i.qty_per : ''}`).join(' + ');
+        return `${f.label} ×${n}자리: ${its} · 체결 토크 ${f.torque}${f.assumed ? ' · ⚠ ' + f.assumed_text : ''}`;
+      }
+      const bl = S.bolts.filter(b => b.fastener === k), n = bl.reduce((a, b) => a + b.at.length, 0);
       const size = f.size.replace('{L}', bl[0].length);
       return `${f.bolt} ${size} ${f.grade} (${f.std}) ×${n} · ${f.washer ? f.washer + ' · ' : ''}${f.nut ? f.nut + ' · ' : ''}체결 토크 ${f.torque}${f.tentative ? ' · KS 부품 확정 전(임시)' : ''}`;
     });
