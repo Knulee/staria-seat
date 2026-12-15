@@ -128,13 +128,13 @@
     "finish": "아연도금"
    },
    "alt": {
-    "bolt": "09_fasteners/FB_M12x1.25x40",
-    "short": "M12×1.25×40 10.9",
-    "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L40 — 차량 링너트가 M12일 경우 대안",
+    "bolt": "09_fasteners/FB_M12x1.25x35",
+    "short": "M12×1.25×35 10.9",
+    "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L35 — 차량 링너트가 M12일 경우 대안",
     "standard": "DIN 6921 / ISO 4162",
     "grade": "10.9",
     "finish": "아연도금",
-    "label": "M12×1.25×40 · 10.9 · 6각 플랜지(DIN 6921형)",
+    "label": "M12×1.25×35 · 10.9 · 6각 플랜지(DIN 6921형)",
     "torque": "90~100 N·m (9.2~10.2 kgf·m)"
    },
    "assumed": true,
@@ -885,7 +885,6 @@
   "09_fasteners/FB_M10x1.25x35",
   "09_fasteners/FB_M10x1.25x40",
   "09_fasteners/FB_M12x1.25x35",
-  "09_fasteners/FB_M12x1.25x40",
   "09_fasteners/FW_M10",
   "09_fasteners/FW_M12",
   "09_fasteners/HB_M10x1.5x30",
@@ -1082,13 +1081,13 @@
     "torque": "45~55 N·m (4.6~5.6 kgf·m)",
     "short": "M10×1.25×40 10.9",
     "alt": {
-     "bolt": "09_fasteners/FB_M12x1.25x40",
-     "short": "M12×1.25×40 10.9",
-     "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L40 — 차량 링너트가 M12일 경우 대안",
+     "bolt": "09_fasteners/FB_M12x1.25x35",
+     "short": "M12×1.25×35 10.9",
+     "desc": "6각 플랜지 볼트 M12×1.25(가는나사) L35 — 차량 링너트가 M12일 경우 대안",
      "standard": "DIN 6921 / ISO 4162",
      "grade": "10.9",
      "finish": "아연도금",
-     "label": "M12×1.25×40 · 10.9 · 6각 플랜지(DIN 6921형)",
+     "label": "M12×1.25×35 · 10.9 · 6각 플랜지(DIN 6921형)",
      "torque": "90~100 N·m (9.2~10.2 kgf·m)"
     },
     "assumed": true,
@@ -1454,28 +1453,6 @@
      "note": "차이: 피치 1.5, 머리 dk21·s14·k10 동일"
     }
    ],
-   "FB_M12x1.25x40": [
-    {
-     "shop": "AliExpress",
-     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M12x1.25 (길이 옵션)",
-     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
-     "price": "₩5,670/5개",
-     "unit": "5개",
-     "checked_date": "2026-12-16",
-     "spec_match": true,
-     "note": "M12×1.25·10.9·아연, 길이 40 옵션 선택. KS 아님"
-    },
-    {
-     "shop": "한국미스미 SUNCO",
-     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M12-xx (M12 L40 여부 미확인)",
-     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
-     "price": "421원~",
-     "unit": "낱개",
-     "checked_date": "2026-12-16",
-     "spec_match": false,
-     "note": "차이: 피치 1.75, 길이 40 존재 미확인"
-    }
-   ],
    "HB_M12x1.75x30": [
     {
      "shop": "유진볼트(bolt365)",
@@ -1691,7 +1668,7 @@
      "unit": "5개",
      "checked_date": "2026-12-16",
      "spec_match": true,
-     "note": "길이 35 옵션 선택"
+     "note": "길이 35 옵션 선택 — B안 16개 전량(06 RevG6.2). 5개 단위 → 4봉(20개, 예비 4)"
     },
     {
      "shop": "한국미스미 SUNCO",
