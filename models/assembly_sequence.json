@@ -1222,6 +1222,346 @@
     "assumed_text": "구조 하중 제외 · 3열 Φ8 소구멍 용도 불명"
    }
   ],
+  "buy": {
+   "HB_M12x1.75x30": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M12*30 (1봉지:50개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786514",
+     "price": "9,900원(+배송 4,000)",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "품명에 M12·길이30·10.9 명시. 피치(보통나사)·KS·도금은 페이지 미표기 → 구매 전 문의"
+    }
+   ],
+   "HB_M12x1.75x35": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M12*35 (1봉지:50개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786513",
+     "price": "10,600원(+배송 4,000)",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "동일(M12·길이35·10.9 명시, 피치·KS 미표기)"
+    }
+   ],
+   "HB_M10x1.25x30": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M10*30 (1봉지:50개)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786493",
+     "price": "6,700원",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 보통나사 M10×1.5 로 추정(가는나사 1.25 아님). 가는나사 10.9 6각볼트는 국내 소량 판매처 미확인 → 대체: 플랜지 볼트 FB_M10x1.25 사용 권장"
+    }
+   ],
+   "HB_M10x1.25x35": [
+    {
+     "shop": "유진볼트(bolt365)",
+     "product_name": "고장력(10.9) 육각 볼트 M10*35 (1봉지:50개)(나사부길이:26)",
+     "url": "https://m.bolt365.com/goods/goods_view.php?goodsNo=186786492",
+     "price": "7,400원",
+     "unit": "50개/봉",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.5(추정), 부분나사(나사부 26)"
+    }
+   ],
+   "FB_M10x1.25x25": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M10x1.25/M12x1.25 (3-20개)",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩1,357~(옵션별, 5개 ₩5,670)",
+     "unit": "3~20개 옵션",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M10×1.25·10.9·아연 확인, 길이 20~100mm 5mm 단위 옵션(설명). KS 아님(JIS/DIN계), 머리 치수 미표기, 해외배송"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M10-25",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~96,247원(형번별)",
+     "unit": "낱개 1개~",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 보통나사 M10×1.5(미터 일반 나사), 머리 dk21·s14·k10 은 모델과 동일, 표면 3가 화이트/블랙"
+    }
+   ],
+   "FB_M10x1.25x30": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M10x1.25 (길이 옵션)",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩1,357~",
+     "unit": "3~20개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "FB_M10x1.25x25 와 동일 상품, 길이 30 옵션 선택"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M10-30",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.5"
+    }
+   ],
+   "FB_M10x1.25x35": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M10x1.25 (길이 옵션)",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩1,357~",
+     "unit": "3~20개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "길이 35 옵션 선택"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M10-35",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.5"
+    }
+   ],
+   "FB_M12x1.25x30": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M12x1.25 5PCS",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩5,670/5개",
+     "unit": "5개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M12×1.25·10.9·아연 확인, 길이 옵션. KS 아님, 머리 치수 미표기"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M12-xx",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.75, M12 머리 dk25·s17·k11.5 (모델과 근접)"
+    }
+   ],
+   "FB_M12x1.25x35": [
+    {
+     "shop": "AliExpress",
+     "product_name": "아연 미세 나사 플랜지 육각 볼트 10.9 M12x1.25 5PCS",
+     "url": "https://ko.aliexpress.com/item/1005005751390827.html",
+     "price": "₩5,670/5개",
+     "unit": "5개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "길이 35 옵션 선택"
+    },
+    {
+     "shop": "한국미스미 SUNCO",
+     "product_name": "플랜지 볼트 10.9 (2종) HXNAFA-ST3W-M12-xx",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221006200799/",
+     "price": "421원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.75"
+    }
+   ],
+   "NY_M12x1.75": [
+    {
+     "shop": "미스미 LOCKFASTENER",
+     "product_name": "나일론 너트 (1종) NN1-M12(피치 1.75 옵션)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221000608504/",
+     "price": "860원~(형번별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "피치 1.75 옵션 존재하나 M12·강도 10종 표기는 페이지에서 확인 못함(형번표에 M6·M10 확인), 도금 광택 크로메이트"
+    },
+    {
+     "shop": "이파츠(eleparts) 동화볼트",
+     "product_name": "철나이론너트(아연도금) M12",
+     "url": "https://m.eleparts.co.kr/goods/view?no=40588",
+     "price": "100개 단위(가격은 옵션 선택 시 표시)",
+     "unit": "100개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치·강도 종별 미표기(보통 1종), 100개 단위"
+    },
+    {
+     "shop": "쿠팡",
+     "product_name": "소량낱개 나일론너트 M12 (1.25P)",
+     "url": "https://www.coupang.com/vp/products/4386785953",
+     "price": "₩150",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 피치 1.25(가는나사)라 M12×1.75 용 아님"
+    }
+   ],
+   "HN_M12x1.75": [
+    {
+     "shop": "볼트집",
+     "product_name": "철 육각너트 (M12 옵션)",
+     "url": "https://boltzip.com/product/%EC%B2%A0-%EC%9C%A1%EA%B0%81%EB%84%88%ED%8A%B8/70/category/1/display/2/",
+     "price": "40원~",
+     "unit": "소량 낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "철 아연도금(백색/천연색), 피치·너트 강도(1종/10종)·KS 미표기 → 문의 필요; 10종(고강도)은 국내 소량 판매처 미확인"
+    }
+   ],
+   "HN_M6x1.0": [
+    {
+     "shop": "볼트집",
+     "product_name": "철 육각너트 (M6 옵션)",
+     "url": "https://boltzip.com/product/%EC%B2%A0-%EC%9C%A1%EA%B0%81%EB%84%88%ED%8A%B8/70/category/1/display/2/",
+     "price": "20원~",
+     "unit": "소량 낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "강도 종류·KS 미표기"
+    }
+   ],
+   "FW_M12": [
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 (옵션: 천연색 M12x32x3T 등)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "100개 등",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 옵션에 KS 중형 M12 13/24/2.5 없음(OD 27·30·32·40…). 최근접: 미스미 평와셔(JIS B 1256, KS와 거의 호환)"
+    },
+    {
+     "shop": "한국미스미",
+     "product_name": "평와셔 (스틸/스텐)",
+     "url": "https://kr.misumi-ec.com/vona2/detail/110300252910/",
+     "price": "170원~",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "M12 13/24/2.5 형번 개별 확인 못함, JIS B 1256 (KS 호환 문의 필요)"
+    }
+   ],
+   "FW_M10": [
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 (옵션: 천연색 M10x25x1.5T, M10x28x2T)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "200개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: M10 10.5/20/2 는 없음(OD 25·28). 근접 M10x28x2T"
+    }
+   ],
+   "FW_M6": [
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 (옵션: 천연색 M6x20x1.6T)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "500개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: OD 20 (모델 12). 소형 M6x14x1T 있음(1개 단위, 두께 1)"
+    }
+   ],
+   "LW_M10": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "외경이 큰 와셔 DIN 9021 (K1150) M10",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303939697/",
+     "price": "750원~(규격별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "DIN 9021 M10(10.5/30/2.5), 스틸 아연도금 옵션. KS 아님"
+    },
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 천연색 M10x30x3T (200개)",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "200개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 두께 3(모델 2.5), 대형와셔로 사용 가능"
+    }
+   ],
+   "LW_M12": [
+    {
+     "shop": "한국미스미 Kipp",
+     "product_name": "외경이 큰 와셔 DIN 9021 (K1150) M12",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221303939697/",
+     "price": "750원~(규격별)",
+     "unit": "낱개",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "DIN 9021 M12(13.5/37/3), 스틸 아연도금 옵션"
+    },
+    {
+     "shop": "볼트집",
+     "product_name": "평와셔 철 천연색 M12x40x3T",
+     "url": "https://boltzip.com/product/%ED%8F%89%EC%99%80%EC%85%94-%EC%B2%A0/86/category/28/display/1/",
+     "price": "10원~",
+     "unit": "1개",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: OD 40 (모델 37)"
+    }
+   ],
+   "SW_M12": [
+    {
+     "shop": "볼트집",
+     "product_name": "스프링 와셔 철 M12(1000개)",
+     "url": "https://boltzip.com/product/%EC%8A%A4%ED%94%84%EB%A7%81-%EC%99%80%EC%85%94/88/category/28/display/1/",
+     "price": "10원~",
+     "unit": "1000개 옵션",
+     "checked_date": "2026-12-16",
+     "spec_match": true,
+     "note": "M12 스프링와셔 철. KS B 1324 표기·치수 미표기, 1000개 단위"
+    }
+   ],
+   "HB_M6x1.0x20": [
+    {
+     "shop": "한국미스미 신진화스너",
+     "product_name": "육각 볼트 M6-20",
+     "url": "https://kr.misumi-ec.com/vona2/detail/221005179041/?HissuCode=M6-20",
+     "price": "3,339원(팩)",
+     "unit": "팩 단위",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "차이: 강도등급 미표기(8.8 아님), 팩 단위"
+    },
+    {
+     "shop": "나비엠알오",
+     "product_name": "고장력 육각 볼트 (Steel 8.8, 아연백색, DIN 933) 규격 전체보기",
+     "url": "https://www.navimro.com/p/K45509199/",
+     "price": "페이지 대표규격(M24) 12,990원",
+     "unit": "규격별",
+     "checked_date": "2026-12-16",
+     "spec_match": false,
+     "note": "8.8·아연·DIN 933 일치 계열이나 M6×20 옵션 직접 확인 못함, DIN 933 전나사(KS B 1002 아님)"
+    }
+   ]
+  },
   "links": {
    "HB": [
     {

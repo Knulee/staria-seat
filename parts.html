@@ -29,6 +29,7 @@ const root = document.getElementById('list');
 for (const c of Object.keys(CAT)) {
   const ps = groups[c]; if (!ps) continue;
   const h = document.createElement('h2'); h.textContent = `${CAT[c].name} (${ps.length})`; root.appendChild(h);
+  if (c === 'bracket') { const wb = document.createElement('div'); wb.className = 'warn-b'; wb.textContent = m.warning || '⚠ 절곡 불가 확인 — Rev G3(직선 독립 탭·고강도 햇 단면) 작업 중, 참고용'; root.appendChild(wb); }
   const t = document.createElement('table');
   t.innerHTML = '<thead><tr><th>이름</th><th>치수 X×Y×Z (mm)</th><th>삼각형</th><th>다운로드</th></tr></thead>';
   const tb = document.createElement('tbody');

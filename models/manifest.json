@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T00:50:23",
+  "generated": "2026-12-16T01:02:13",
   "unit": "mm",
   "parts": [
     {
@@ -259,24 +259,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -10.9,
-        -10.9,
+        -10.5,
+        -10.5,
         -25.0
       ],
       "bbox_max": [
-        10.9,
-        10.9,
-        10.2
+        10.5,
+        10.5,
+        10.0
       ],
       "size": [
-        21.8,
-        21.79,
-        35.2
+        21.0,
+        20.99,
+        35.0
       ],
       "triangles": 7244,
       "size_bytes": 362284,
       "glb": "glb/09_fasteners/FB_M10x1.25x25.glb",
-      "glb_size": 24600
+      "glb_size": 24500
     },
     {
       "id": "09_fasteners/FB_M10x1.25x30",
@@ -289,24 +289,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -10.9,
-        -10.9,
+        -10.5,
+        -10.5,
         -30.0
       ],
       "bbox_max": [
-        10.9,
-        10.9,
-        10.2
+        10.5,
+        10.5,
+        10.0
       ],
       "size": [
-        21.8,
-        21.79,
-        40.2
+        21.0,
+        20.99,
+        40.0
       ],
       "triangles": 7244,
       "size_bytes": 362284,
       "glb": "glb/09_fasteners/FB_M10x1.25x30.glb",
-      "glb_size": 24656
+      "glb_size": 24512
     },
     {
       "id": "09_fasteners/FB_M10x1.25x35",
@@ -319,24 +319,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -10.9,
-        -10.9,
+        -10.5,
+        -10.5,
         -35.0
       ],
       "bbox_max": [
-        10.9,
-        10.9,
-        10.2
+        10.5,
+        10.5,
+        10.0
       ],
       "size": [
-        21.8,
-        21.79,
-        45.2
+        21.0,
+        20.99,
+        45.0
       ],
       "triangles": 7244,
       "size_bytes": 362284,
       "glb": "glb/09_fasteners/FB_M10x1.25x35.glb",
-      "glb_size": 24216
+      "glb_size": 24320
     },
     {
       "id": "09_fasteners/FB_M12x1.25x30",
@@ -349,24 +349,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -13.2,
-        -13.2,
+        -12.5,
+        -12.5,
         -30.0
       ],
       "bbox_max": [
-        13.2,
-        13.2,
-        12.2
+        12.5,
+        12.5,
+        11.5
       ],
       "size": [
-        26.4,
-        26.39,
-        42.2
+        25.0,
+        24.99,
+        41.5
       ],
-      "triangles": 7104,
-      "size_bytes": 355284,
+      "triangles": 7210,
+      "size_bytes": 360584,
       "glb": "glb/09_fasteners/FB_M12x1.25x30.glb",
-      "glb_size": 24196
+      "glb_size": 24464
     },
     {
       "id": "09_fasteners/FB_M12x1.25x35",
@@ -379,24 +379,24 @@
       "variant": null,
       "seat": null,
       "bbox_min": [
-        -13.2,
-        -13.2,
+        -12.5,
+        -12.5,
         -35.0
       ],
       "bbox_max": [
-        13.2,
-        13.2,
-        12.2
+        12.5,
+        12.5,
+        11.5
       ],
       "size": [
-        26.4,
-        26.39,
-        47.2
+        25.0,
+        24.99,
+        46.5
       ],
-      "triangles": 7104,
-      "size_bytes": 355284,
+      "triangles": 7210,
+      "size_bytes": 360584,
       "glb": "glb/09_fasteners/FB_M12x1.25x35.glb",
-      "glb_size": 24068
+      "glb_size": 24336
     },
     {
       "id": "09_fasteners/FW_M10",
@@ -2574,6 +2574,7 @@
       "size_bytes": 28580
     }
   ],
+  "warning": "⚠ 절곡 불가 확인 — Rev G3(직선 독립 탭·고강도 햇 단면) 작업 중, 참고용",
   "downloads": [
     {
       "group": "고정밀 시트 (05 Blender)",
@@ -2811,5 +2812,5 @@
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
   "initial_bytes": 3353212,
-  "glb_total_bytes": 4754508
+  "glb_total_bytes": 4754904
 }

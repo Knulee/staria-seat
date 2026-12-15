@@ -5,7 +5,7 @@ import { GLTFLoader } from 'three/addons/loaders/GLTFLoader.js';
 import { MeshoptDecoder } from 'three/addons/libs/meshopt_decoder.module.js';
 import { DRACOLoader } from 'three/addons/loaders/DRACOLoader.js';
 import { toCreasedNormals } from 'three/addons/utils/BufferGeometryUtils.js';
-import { loadManifest, CAT, fmt, banner } from './common.js';
+import { loadManifest, CAT, fmt, banner, BRACKET_WARN } from './common.js';
 import { initAssembly } from './assembly.js';
 import { initIngress } from './ingress.js';
 import { initFasteners } from './fasteners.js';
@@ -252,6 +252,7 @@ setView('iso');
 const partsEl = $('parts');
 for (const c of Object.keys(CAT)) {
   const its = items.filter(i => i.cat === c); if (!its.length) continue;
+  if (c === 'bracket') { const wb = document.createElement('div'); wb.className = 'warn-b'; wb.textContent = man.warning || BRACKET_WARN; partsEl.appendChild(wb); }
   const head = document.createElement('div');
   head.innerHTML = `<div class="row" style="margin-top:6px"><label style="margin:0;flex:1"><input type="checkbox" ${its.every(i => i.part.hidden) ? '' : 'checked'}> <span class="sw" style="background:#${CAT[c].color.toString(16)}"></span> <b>${CAT[c].name}</b></label>
     <input type="range" min="5" max="100" value="${Math.round((CAT[c].opacity ?? 1) * 100)}" title="투명도"></div>`;

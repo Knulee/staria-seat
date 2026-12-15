@@ -15,6 +15,7 @@ export async function loadManifest() {
   return { parts: [], base: '', label: '없음', sample: false };
 }
 
+export const BRACKET_WARN = '⚠ 절곡 불가 확인 — Rev G3(직선 독립 탭·고강도 햇 단면) 작업 중, 참고용';
 export const CAT = {
   interior: { name: '차량 실내', color: 0x9aa7b4 },
   rail: { name: '큰 레일', color: 0xe0a030 },
@@ -55,6 +56,7 @@ export function initChrome() {
   const n = document.createElement('div'); n.id = 'notice';
   n.textContent = '※ 치수는 실측 전 가정값을 포함합니다.';
   h.after(n);
+  const w = document.createElement('div'); w.id = 'bracketWarn'; w.textContent = BRACKET_WARN; n.after(w);
 }
 initChrome();
 import('./chat.js').catch(() => { /* 서버 없이 열었을 때 등: 대화창 생략 */ });

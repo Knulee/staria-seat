@@ -9,7 +9,7 @@ export async function initFasteners(ctx) {
   let seq;
   try { const r = await fetch(man.base + 'assembly_sequence.json', { cache: 'no-cache' }); if (!r.ok) return; seq = await r.json(); } catch (e) { return; }
   if (!seq.fastener_ui) return;
-  const ui = seq.fastener_ui, byId = new Map(items.map(i => [i.part.id, i]));
+  const ui = seq.fastener_ui, buy = ui.buy || {}, byId = new Map(items.map(i => [i.part.id, i]));
   const geo = (id) => { const it = id && byId.get(id); return it && it.loaded ? it.mesh.geometry : null; };
   const zext = (g) => { g.computeBoundingBox(); return g.boundingBox; };
 
@@ -81,16 +81,23 @@ export async function initFasteners(ctx) {
   const labelBox = document.createElement('div'); labelBox.id = 'fxLabels'; labelBox.hidden = true; view.appendChild(labelBox);
   const tip = document.createElement('div'); tip.id = 'fxTip'; tip.hidden = true; view.appendChild(tip);
 
+  const buyHtml = (id) => {
+    const code = String(id).replace('09_fasteners/', ''), l = buy[code];
+    if (!l || !l.length) return `<div class="fx-buy dim">${esc(code)}: 구매처 미확인</div>`;
+    return l.map(x => `<div class="fx-buy"><b>${esc(code)}</b> <a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.shop)} · ${esc(String(x.product_name).slice(0, 40))}</a> ${esc(x.price || '')}${x.unit ? ' · ' + esc(x.unit) : ''}`
+      + (x.spec_match === false ? `<div class="fx-alt">대체품: ${esc(String(x.note || '').replace(/^차이:\s*/, '차이 '))}</div>` : (x.note ? `<div class="dim">${esc(x.note)}</div>` : '')) + `<span class="dim"> (확인 ${esc(x.checked_date || '')})</span></div>`).join('');
+  };
   function tableHtml() {
     const A = ui.rows.map(r => {
       const parts = r.parts.map(p => `${esc(p.id)} ×${p.qty}`).join('<br>');
       const alt = r.alt ? `<br><span class="dim">B안: ${esc(r.alt.short)} · ${esc(r.alt.torque)}</span>` : '';
       return `<tr class="${r.optional ? 'dim' : ''}"><td>${esc(r.name)}</td><td>${esc(r.side)}</td><td>${parts}</td><td class="num">${r.qty}</td><td>${esc(r.short)}${r.assumed ? ' <b class="warn-t">추정(대안 M12)</b>' : ''}${alt}</td><td>${esc(r.torque)}</td></tr>`;
     }).join('');
-    const links = Object.entries(ui.links).map(([k, a]) => `<div><b>${k}</b> ` + a.map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.name.slice(0, 28))}${x.price ? ' · ' + esc(x.price) : ''}</a>`).join(' · ') + '</div>').join('');
+    const ids = [...new Set(ui.rows.flatMap(r => r.parts.map(p => p.id)).concat(ui.rows.map(r => r.alt && r.alt.bolt.replace('09_fasteners/', '')).filter(Boolean)))];
+    const links = ids.map(buyHtml).join('');
     return `<table class="fx-t"><thead><tr><th>자리</th><th>구분</th><th>조합·수량</th><th>볼트 수</th><th>규격·강도</th><th>토크</th></tr></thead><tbody>${A}</tbody></table>
       <p class="dim">${esc(ui.plans.A)} / ${esc(ui.plans.B)}. 출처: ${esc(ui.readme)} (${esc(ui.bom_status)}). 와셔·너트는 볼트 1개당 수량 × 볼트 수. 3열 Φ8 소구멍 M6은 선택품이라 3D에는 표시하지 않았습니다.</p>
-      <details><summary>구매 링크 (09 README)</summary>${links}</details>`;
+      <details open><summary>구매 링크 (09 bom.yaml buy · spec_match)</summary>${links}</details>`;
   }
   $('fxTblBtn').onclick = () => { const t = $('fxTable'); if (t.hidden) { t.innerHTML = tableHtml(); t.hidden = false; $('fxTblBtn').textContent = '체결부품 표 닫기'; } else { t.hidden = true; $('fxTblBtn').textContent = '체결부품 표 보기'; } };
   $('fxShow').onchange = () => { showFx = $('fxShow').checked; };
@@ -106,13 +113,12 @@ export async function initFasteners(ctx) {
     const bolt = a ? { ...F.bolt_info, label: a.label, desc: a.desc, standard: a.standard, grade: a.grade, finish: a.finish } : F.bolt_info;
     const torque = a ? a.torque : F.torque;
     const parts = F.items.filter(i => !/^(HB|FB)_/.test(i.id)).map(i => `${esc(i.label || i.desc)} ×${i.qty_per}/볼트`).join('<br>');
-    const lk = (code) => (ui.links[code] || []).map(x => `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer">${esc(x.name.slice(0, 24))}</a>`).join(' · ');
-    const code = /^HB/.test((a ? F.alt.bolt : F.bolt).split('/')[1]) ? 'HB' : 'FB';
+    const buyIds = [a ? F.alt.bolt : F.bolt, F.washer, F.nut].filter(Boolean);
     return `<b>${esc(info.short)}</b>${info.alt ? ' <span class="dim">(B안 대안)</span>' : ''}<br>
       ${esc(bolt.label || '')}<br>${esc(bolt.desc)}<br>강도 <b>${esc(bolt.grade)}</b> · 표준 ${esc(bolt.standard)}<br>표면처리 ${esc(bolt.finish || '—')}<br>
       수량 이 자리 ${info.count}개 · 전체 ${total}개 (${esc(F.label)})<br>체결 토크 <b>${esc(torque)}</b>
       ${F.assumed ? `<br><b class="warn-t">⚠ ${esc(F.assumed_text)}</b>` : ''}${parts ? '<br><span class="dim">동반: </span>' + parts : ''}
-      ${linksOn ? `<br>구매: ${lk(code) || '—'}` : '<br><span class="dim">탭하면 구매 링크</span>'}`;
+      ${linksOn ? '<br>구매:' + buyIds.map(buyHtml).join('') : '<br><span class="dim">탭하면 구매 링크</span>'}`;
   }
   const hit = (e) => {
     const r = renderer.domElement.getBoundingClientRect();
