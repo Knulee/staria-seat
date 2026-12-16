@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-16T05:11:01",
+  "generated": "2026-12-16T22:20:27",
   "unit": "mm",
   "parts": [
     {
@@ -2830,12 +2830,12 @@
       "bbox_min": [
         1376.0,
         217.0,
-        61.5
+        45.5
       ],
       "bbox_max": [
         1764.0,
         615.0,
-        93.5
+        77.5
       ],
       "size": [
         388.0,
@@ -2860,12 +2860,12 @@
       "bbox_min": [
         1376.0,
         -615.0,
-        63.5
+        47.5
       ],
       "bbox_max": [
         1764.0,
         -217.0,
-        95.5
+        79.5
       ],
       "size": [
         388.0,
@@ -2890,12 +2890,12 @@
       "bbox_min": [
         387.7,
         37.5,
-        66.5
+        50.0
       ],
       "bbox_max": [
         837.7,
         494.0,
-        103.5
+        87.0
       ],
       "size": [
         450.0,
@@ -2905,7 +2905,7 @@
       "triangles": 4724,
       "size_bytes": 236284,
       "glb": "glb/05_seat_upper/lower/seat3_lower.glb",
-      "glb_size": 15860
+      "glb_size": 15864
     },
     {
       "id": "05_seat_upper/lower/seat4_lower",
@@ -2920,12 +2920,12 @@
       "bbox_min": [
         387.7,
         -494.0,
-        68.5
+        52.0
       ],
       "bbox_max": [
         837.7,
         -37.5,
-        105.5
+        89.0
       ],
       "size": [
         450.0,
@@ -2935,7 +2935,7 @@
       "triangles": 4724,
       "size_bytes": 236284,
       "glb": "glb/05_seat_upper/lower/seat4_lower.glb",
-      "glb_size": 15796
+      "glb_size": 15800
     }
   ],
   "drawings": [
@@ -3745,6 +3745,6 @@
     "scale": 1000,
     "note": "05 Blender GLB(m, Y-up) → mm·Z-up 변환. 배치: 결합면 중심(seat_center) − 로컬 80mm"
   },
-  "initial_bytes": 2944300,
-  "glb_total_bytes": 4036552
+  "initial_bytes": 2944308,
+  "glb_total_bytes": 4036560
 }
