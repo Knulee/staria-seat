@@ -1,7 +1,7 @@
 {
  "version": 2,
  "status": "draft",
- "source": "06 RevG6.1 · T6 · 09 체결부품",
+ "source": "06 RevG6.3 · T6 · 09 체결부품",
  "variant": "T6",
  "real_fasteners": true,
  "notice": "06 Rev G1(시제작·위치 기록용·탑승·주행 금지)·09 KS 체결부품 기준입니다. 차량 쪽 나사 M10×1.25 는 가정이라 실물 확인이 필요합니다. 가공·장착 보류.",
@@ -311,7 +311,7 @@
    "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevG6.1/T6/B02L",
+     "id": "06_bracket/RevG6.3/T6/B02L",
      "place": [
       0,
       0,
@@ -381,7 +381,7 @@
    "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevG6.1/T6/B02R",
+     "id": "06_bracket/RevG6.3/T6/B02R",
      "place": [
       0,
       0,
@@ -461,7 +461,7 @@
    "desc": "일체 절곡판(G1: 좌우 장공, 3열 날개 없음)을 고정 브라켓 위에 놓고, 절곡 탭의 링 구멍에 플랜지 볼트를 51° 경사로 차량 링너트에 체결합니다(체결 중 판 반투명). 위치는 06 Rev G1 값입니다.",
    "parts": [
     {
-     "id": "06_bracket/RevG6.1/T6/B03L",
+     "id": "06_bracket/RevG6.3/T6/B03L",
      "place": [
       0,
       0,
@@ -475,7 +475,7 @@
      "rotz": 0
     },
     {
-     "id": "06_bracket/RevG6.1/T6/B03R",
+     "id": "06_bracket/RevG6.3/T6/B03R",
      "place": [
       0,
       0,
@@ -745,7 +745,7 @@
    "desc": "시트 상부(4개 동일)를 하부 위에 올립니다.",
    "parts": [
     {
-     "id": "06_bracket/RevG6.1/T6/seat1_upper_trial",
+     "id": "06_bracket/RevG6.3/T6/seat1_upper_trial",
      "place": [
       0,
       0,
@@ -759,7 +759,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevG6.1/T6/seat2_upper_trial",
+     "id": "06_bracket/RevG6.3/T6/seat2_upper_trial",
      "place": [
       0,
       0,
@@ -773,7 +773,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevG6.1/T6/seat3_upper_trial",
+     "id": "06_bracket/RevG6.3/T6/seat3_upper_trial",
      "place": [
       0,
       0,
@@ -787,7 +787,7 @@
      "rotz": 60
     },
     {
-     "id": "06_bracket/RevG6.1/T6/seat4_upper_trial",
+     "id": "06_bracket/RevG6.3/T6/seat4_upper_trial",
      "place": [
       0,
       0,
@@ -898,11 +898,11 @@
  "rotation": {
   "left": [
    "05_seat_upper/lower/seat1_lower",
-   "06_bracket/RevG6.1/T6/seat1_upper_trial"
+   "06_bracket/RevG6.3/T6/seat1_upper_trial"
   ],
   "right": [
    "05_seat_upper/lower/seat2_lower",
-   "06_bracket/RevG6.1/T6/seat2_upper_trial"
+   "06_bracket/RevG6.3/T6/seat2_upper_trial"
   ],
   "pivots": {
    "L": [
